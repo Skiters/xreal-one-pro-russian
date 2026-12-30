@@ -7,6 +7,6 @@
 Готовый файл XREAL-One-OnePro-RU-Pilot1.9.1.bin находится в выпуске 0.7.0:
 https://github.com/Skiters/xreal-one-pro-russian/releases/tag/v0.7.0
 
-Приложения для Windows и Mac перечислены в таблице загрузок: https://github.com/Skiters/xreal-one-pro-russian#readme
+Приложения для Windows и Mac перечислены в таблице загрузок: https://github.com/Skiters/xreal-one-pro-russian/blob/main/docs/SYSTEM-603.md
 
-Для 1S нужен отдельный BIN 1S. Совместимость и установка описаны в основном README проекта.
+Для 1S нужен отдельный BIN 1S. Совместимость и установка описаны там же.
