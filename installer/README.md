@@ -1,5 +1,7 @@
 # Building XREAL Updater
 
+> Covers the 0.7 packages for system 603. The current release is [Liquid Glass 0.9.9.8](../README.md) for system 714; its sources are not in this repository yet.
+
 Windows stable release: 0.7.2. The current Windows entry point opens the new three-section preview. To build the preview EXE on Windows, run `./installer/build.ps1 -PreviewOnly` in PowerShell. The standalone output is `outputs/windows-preview/XREAL-Updater-Windows-Preview.exe`; users select a model-specific BIN separately. The published universal Mac DMG is version 0.7.1 (build 2) for macOS 13 and later. Building the current sources produces version 0.7.2.
 
 Portable EXE; separate model-specific BINs. End-user instructions: [project README](../README.md).
