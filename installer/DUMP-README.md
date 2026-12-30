@@ -13,7 +13,7 @@
 - [XREAL XBX a01](https://xreal.com.ru/products/xbx-a01)
 - [XREAL Aura](https://xreal.com.ru/products/aura)
 
-[Скачать сборщик для Windows x64 (ZIP)](https://raw.githubusercontent.com/Skiters/xreal-one-pro-russian/feat/russian-menu-font-fix/installer/XREAL-Dump-0.1-Windows.zip). Распакуйте ZIP. SHA256 архива — `6c4583577e4d327f5394c859bd0e9047195d25043e563ce2d59d630eed959d49`.
+[Скачать сборщик для Windows x64 (ZIP)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/apps-0.7.2/XREAL-Dump-0.1-Windows.zip). Распакуйте ZIP. SHA256 архива — `6c4583577e4d327f5394c859bd0e9047195d25043e563ce2d59d630eed959d49`.
 
 **Как передать результат.** [Откройте заявку в проекте](https://github.com/Skiters/xreal-one-pro-russian/issues/new). В заголовке укажите модель и версию Pilot, если она известна. В сообщении напишите, штатная ли прошивка, увидел ли сборщик очки и завершилось ли чтение. Если хотите поделиться дампом, приложите ZIP с проверенными вами файлами или ссылку на него. Заявки публичны. Можно прислать только проверенный `report.json`, убрав личные данные, или просто описать ошибку обнаружения. Серийный номер не нужен.
 

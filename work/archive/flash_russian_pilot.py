@@ -1,8 +1,9 @@
 import argparse,json,hashlib,time,zipfile,io,datetime
 from pathlib import Path
+import sys;sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import xreal_usb_probe as transport
 
-BASE=Path(__file__).resolve().parent.parent
+BASE=Path(__file__).resolve().parents[2]
 OUT=BASE/'outputs/xreal-russian-firmware'
 parser=argparse.ArgumentParser();parser.add_argument('--flash',action='store_true');args=parser.parse_args()
 manifest=json.loads((OUT/'package-manifest.json').read_text())

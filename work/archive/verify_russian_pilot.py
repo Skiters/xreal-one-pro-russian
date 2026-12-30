@@ -1,7 +1,8 @@
 import time,json,zipfile,io,hashlib,datetime
 from pathlib import Path
+import sys;sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from xreal_usb_probe import Probe
-BASE=Path(__file__).resolve().parent.parent;OUT=BASE/'outputs/xreal-russian-firmware'
+BASE=Path(__file__).resolve().parents[2];OUT=BASE/'outputs/xreal-russian-firmware'
 expected=zipfile.ZipFile(BASE/'work/update-analysis/pilot-russian.zip')
 names=['pilot/resource/osd_language.csv','pilot/resource/font/MiSans_Medium_Multi.ttf','pilot/resource/font/MiSans_Bold_Multi.ttf','pilot/checksums.sha256','pilot/bin/libnr_osd.so']
 result={'verified_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'files':[]}

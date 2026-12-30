@@ -1,6 +1,6 @@
 import sys,io,struct,json,csv,zipfile,hashlib
 from pathlib import Path
-BASE=Path(__file__).resolve().parent.parent
+BASE=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(BASE/'work/elfdeps'))
 import lief
 from elftools.elf.elffile import ELFFile

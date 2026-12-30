@@ -1,6 +1,6 @@
 import sys,io,struct,json
 from pathlib import Path
-BASE=Path(__file__).resolve().parent.parent;sys.path.insert(0,str(BASE/'work/elfdeps'))
+BASE=Path(__file__).resolve().parents[2];sys.path.insert(0,str(BASE/'work/elfdeps'))
 from elftools.elf.elffile import ELFFile
 from unicorn import Uc,UC_ARCH_ARM64,UC_MODE_ARM
 from unicorn.arm64_const import *

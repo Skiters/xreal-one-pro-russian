@@ -31,6 +31,8 @@ Preview проверен на Windows без записи: самотест с �
 
 ## Какую прошивку выбрать
 
+> **Только для системы 15.1.03.603.** Все прошивки из таблицы собраны для системной версии **15.1.03.603_20260914**. На очки с системой **15.1.03.714** их не ставьте: сборки для неё здесь пока нет. Версию показывает раздел «Диагностика» в XREAL Updater.
+
 | Очки и задача | Прошивка | Что проверено |
 |---|---|---|
 | **One Pro X1112010**, попробовать последние изменения HDR и Real3D | [Pilot 2.0, экспериментальная 0.7.1](https://github.com/Skiters/xreal-one-pro-russian/releases/download/one-pro-hdr-0.7.1/XREAL-One-Pro-Pilot2-RU-HDR-0.7.1.bin) | Установлена на X1112010. После перезапуска совпали все 54 файла. Плавность этой сборки на видеосигнале ещё предстоит измерить. |
@@ -41,7 +43,7 @@ Preview проверен на Windows без записи: самотест с �
 
 ## Для каких очков нужны дампы
 
-Для восьми моделей из каталога пока собираем данные: XREAL 1 Pro+, XREAL Air, XREAL Air 2, XREAL Air 2 Pro, XREAL Air 2 Ultra, ROG XREAL R1, XREAL XBX a01, XREAL Aura. Если у вас одна из этих моделей, откройте раздел сбора дампа в XREAL Updater или скачайте [отдельный XREAL Dump для Windows x64](https://raw.githubusercontent.com/Skiters/xreal-one-pro-russian/feat/russian-menu-font-fix/installer/XREAL-Dump-0.1-Windows.zip). Программа пробует прочитать файлы через USB. Возможность чтения зависит от интерфейса конкретных очков. Если устройство не появилось в списке, укажите модель в обращении. [Инструкция и отправка результата](https://github.com/Skiters/xreal-one-pro-russian/blob/feat/russian-menu-font-fix/installer/DUMP-README.md).
+Для восьми моделей из каталога пока собираем данные: XREAL 1 Pro+, XREAL Air, XREAL Air 2, XREAL Air 2 Pro, XREAL Air 2 Ultra, ROG XREAL R1, XREAL XBX a01, XREAL Aura. Если у вас одна из этих моделей, откройте раздел сбора дампа в XREAL Updater или скачайте [отдельный XREAL Dump для Windows x64](https://github.com/Skiters/xreal-one-pro-russian/releases/download/apps-0.7.2/XREAL-Dump-0.1-Windows.zip). Программа пробует прочитать файлы через USB. Возможность чтения зависит от интерфейса конкретных очков. Если устройство не появилось в списке, укажите модель в обращении. [Инструкция и отправка результата](https://github.com/Skiters/xreal-one-pro-russian/blob/main/installer/DUMP-README.md).
 
 ## Что изменилось в экспериментальной One Pro 0.7.1
 
@@ -68,6 +70,21 @@ Preview проверен на Windows без записи: самотест с �
 
 Для разбора ошибки приложите просматриваемый текстовый отчёт с этапом, сообщением и хешем BIN. Для сообщения о качестве изображения укажите модель, сборку, источник видео, выбранный режим и что вы увидели. [Создать обращение](https://github.com/Skiters/xreal-one-pro-russian/issues/new).
 
+## Вклад форка davnozdu
+
+Владелец форка [davnozdu/xreal-one-pro-russian](https://github.com/davnozdu/xreal-one-pro-russian) — [@davnozdu](https://github.com/davnozdu). Спасибо за исследования и проверки на One Pro **X1112011**.
+
+**Что мы использовали**
+
+- **Пауза при отрисовке меню.** davnozdu нашёл, что Pilot ждёт после каждой полосы экрана (`display_buffer_render_interval_ms`), и [убрал эту паузу](https://github.com/davnozdu/xreal-one-pro-russian/blob/perf/upstream-hardening/firmware/perf_build.py). Мы применили эту находку в сборке для системы 714. Она ещё не опубликована.
+- **Проверка на X1112011.** davnozdu установил сборку с нашими таймерами меню 16 мс, сверил 54 файла из 54 и сообщил, что на глаз меню быстрее не стало ([отзыв в PR №1](https://github.com/Skiters/xreal-one-pro-russian/pull/1)).
+
+**Что изучали для сравнения.** Вывод изображения и широкие режимы в [xreal-launcher](https://github.com/davnozdu/xreal-launcher), декодирование видео в [xreal-one-pro-player](https://github.com/davnozdu/xreal-one-pro-player). Код из них в прошивку не входит.
+
+**Что появилось в форке раньше.** Предзагрузку таблицы AI HDR и подробные замеры времени кадра davnozdu опубликовал до нашей версии 0.7.1. У нас это отдельная реализация.
+
+**Что пока не включено.** Новые ядра AI HDR, перенастройка цвета и сглаживание Real3D Pro+ из [PR №1](https://github.com/Skiters/xreal-one-pro-russian/pull/1). В опубликованных здесь прошивках их нет.
+
 ## Техническое описание
 
-[Сборка установщика](https://github.com/Skiters/xreal-one-pro-russian/blob/feat/russian-menu-font-fix/installer/README.md) · [Сборка Pilot и тесты](https://github.com/Skiters/xreal-one-pro-russian/blob/feat/russian-menu-font-fix/firmware/README.md) · [Сравнение алгоритмов Real3D](https://github.com/Skiters/xreal-one-pro-russian/blob/feat/russian-menu-font-fix/firmware/REAL3D-COMPARISON.md) · [История проверок](https://github.com/Skiters/xreal-one-pro-russian/blob/feat/russian-menu-font-fix/firmware/VALIDATION.md).
+[Сборка установщика](https://github.com/Skiters/xreal-one-pro-russian/blob/main/installer/README.md) · [Сборка Pilot и тесты](https://github.com/Skiters/xreal-one-pro-russian/blob/main/firmware/README.md) · [Сравнение алгоритмов Real3D](https://github.com/Skiters/xreal-one-pro-russian/blob/main/firmware/REAL3D-COMPARISON.md) · [История проверок](https://github.com/Skiters/xreal-one-pro-russian/blob/main/firmware/VALIDATION.md).

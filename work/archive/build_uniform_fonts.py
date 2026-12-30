@@ -2,7 +2,7 @@
 import csv, copy, hashlib, io, json, re, struct, sys, zipfile
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent.parent
+BASE = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(BASE/'work/elfdeps'), str(BASE/'work/fontdeps')]
 import lief
 from elftools.elf.elffile import ELFFile

@@ -1,6 +1,6 @@
 import sys,io,zipfile,csv,json,copy,hashlib,re
 from pathlib import Path
-BASE=Path(__file__).resolve().parent.parent
+BASE=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(BASE/'work/fontdeps'))
 from fontTools.ttLib import TTFont
 from fontTools import subset

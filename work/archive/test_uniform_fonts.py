@@ -1,6 +1,6 @@
 import sys, io, struct, json, hashlib, zipfile
 from pathlib import Path
-BASE=Path(__file__).resolve().parent.parent
+BASE=Path(__file__).resolve().parents[2]
 sys.path[:0]=[str(BASE/'work/elfdeps'),str(BASE/'work/fontdeps')]
 from elftools.elf.elffile import ELFFile
 from unicorn import Uc,UC_ARCH_ARM64,UC_MODE_ARM
