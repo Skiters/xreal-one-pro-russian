@@ -13,7 +13,7 @@
 | **One Pro X1112010** | **[Liquid Glass 0.9.9.8 (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.8/XREAL-Updater-0.9.9.8-macOS-arm64.dmg)** | Работает на одной паре очков |
 | **One, 1S, One Pro X1112011** | [Liquid Glass 0.9.9.8 для One и 1S](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.8-one-1s-untested) | **Не тестировалось на очках** |
 
-Нужны система **15.1.03.714_20261119**, заводской Pilot 2.1 и Mac с Apple Silicon на macOS 12 или новее. Версии для Windows пока нет. Для системы 603 есть [прежние сборки](docs/SYSTEM-603.md), на 714 их ставить нельзя.
+Нужны система **15.1.03.714_20261119**, заводской Pilot 2.1 и Mac с Apple Silicon на macOS 12 или новее. Установщики для Windows и Linux выйдут в начале января 2027 года. Для системы 603 есть [прежние сборки](docs/SYSTEM-603.md), на 714 их ставить нельзя.
 
 > Сборки экспериментальные. Если очки не загрузятся и перестанут определяться по USB, восстановить их может не получиться.
 
