@@ -2,13 +2,30 @@
 
 Проект переводит экранное меню очков на русский. Русский занимает место польского языка, английский остаётся доступен. Для One и One Pro есть также варианты на базе Pilot 2.0 с дополнительной обработкой изображения. Установка меняет компонент Pilot. Системная прошивка, DSP и калибровки очков сохраняются.
 
+## Новое: Liquid Glass 0.9.9.8 для системы 714
+
+Новое меню для **One Pro X1112010** на Pilot 2.1: девять разделов, стеклянные панели с преломлением видео, экран 21:9 со следованием за головой, пять уровней изгиба, AI HDR и тест частоты.
+
+| Главное меню | Широкий экран 21:9 |
+|---|---|
+| ![Главное меню Liquid Glass](docs/images/menu.png) | ![Страница 21:9](docs/images/ultrawide.png) |
+
+*Снимки сделаны на компьютере из кода 0.9.9.8, а не через линзы.*
+
+**[Скачать установщик для Mac (DMG, прошивка внутри)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.8/XREAL-Updater-0.9.9.8-macOS-arm64.dmg)** · **[Все снимки, описание работы и установка](https://github.com/Skiters/xreal-one-pro-russian/blob/main/docs/LIQUID-GLASS.md)**
+
+Нужны система **15.1.03.714_20261119** и Mac с Apple Silicon. Сборка экспериментальная, проверена на одной паре очков. Версии для Windows пока нет.
+
 ## Приложения для Windows и Mac
+
+Приложения из таблицы 0.7.x работают со сборками для системы 603. Для 714 нужен установщик 0.9.9.8.
 
 | Платформа | Что скачать | Как открыть |
 |---|---|---|
 | Windows x64, новый интерфейс | [XREAL Updater Windows Preview (EXE)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/windows-preview-0.7.2/XREAL-Updater-Windows-Preview.exe) | Три раздела: «Прошивка», «Диагностика», «Дамп устройства». В компактном окне раздел выбирается сверху. |
 | Windows x64, стабильная версия | [XREAL Updater 0.7.2 (EXE)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/apps-0.7.2/XREAL-Russian-Updater-0.7.2.exe) | Запустите EXE. В главном окне доступны установка, проверка без записи, диагностика и «Собрать дамп устройства…». |
 | macOS 13 Ventura и новее · Intel и Apple Silicon | [XREAL Updater 0.7.1 Universal (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/macos-universal-0.7.1/XREAL-Updater-Universal-macOS13.dmg) | Откройте образ и перетащите XREAL Updater в «Программы». В приложении доступны прошивка, диагностика и сбор дампа. |
+| macOS 12 и новее · Apple Silicon, для системы 714 | [XREAL Updater 0.9.9.8 (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.8/XREAL-Updater-0.9.9.8-macOS-arm64.dmg) | Откройте образ. Прошивка Liquid Glass уже на диске. |
 | Windows x64, только сбор дампа | [XREAL Dump 0.1 (ZIP)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/apps-0.7.2/XREAL-Dump-0.1-Windows.zip) | Распакуйте ZIP и запустите отдельный EXE. |
 
 Универсальный DMG подписан локально (ad hoc), без нотарификации Apple. Проверены обе архитектуры приложения и встроенных библиотек. Самотест выполнен на Apple Silicon. Запуск на физическом Intel Mac и прошивка очков этой сборкой ещё не проверены. [Контрольная сумма DMG (SHA-256)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/macos-universal-0.7.1/XREAL-Updater-Universal-macOS13.dmg.sha256).
@@ -31,7 +48,7 @@ Preview проверен на Windows без записи: самотест с �
 
 ## Какую прошивку выбрать
 
-> **Только для системы 15.1.03.603.** Все прошивки из таблицы собраны для системной версии **15.1.03.603_20260914**. На очки с системой **15.1.03.714** их не ставьте: сборки для неё здесь пока нет. Версию показывает раздел «Диагностика» в XREAL Updater.
+> **Только для системы 15.1.03.603.** Все прошивки из таблицы собраны для системной версии **15.1.03.603_20260914**. На очки с системой **15.1.03.714** их не ставьте. Для One Pro X1112010 с 714 есть [Liquid Glass 0.9.9.8](https://github.com/Skiters/xreal-one-pro-russian/blob/main/docs/LIQUID-GLASS.md). Версию показывает раздел «Диагностика» в XREAL Updater.
 
 | Очки и задача | Прошивка | Что проверено |
 |---|---|---|
@@ -62,7 +79,7 @@ Preview проверен на Windows без записи: самотест с �
 3. Нажмите кнопку установки и оставьте кабель подключённым до окончания проверки. После передачи и перезапуска программа считывает файлы с устройства и сравнивает контрольные суммы.
 4. Подключите очки к источнику видео. Выберите русский в меню языков. При проверке AI HDR сравните одну движущуюся сцену с SDR. Для Real3D проверьте глубину на ближних и дальних предметах и возврат в обычный режим.
 
-Поддерживаемая системная версия — **15.1.03.603_20260914**. Для One и One Pro установщик распознаёт Pilot **1.9.1.20260914175625** и **2.0.0.20260920102250**, для 1S — первую из них. Windows EXE распространяется без цифровой подписи. Хеш последнего экспериментального BIN доступен на [странице экспериментального выпуска](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/one-pro-hdr-0.7.1). Для файлов прошивок 0.7.0 используйте [контрольные суммы базового выпуска](https://github.com/Skiters/xreal-one-pro-russian/releases/download/v0.7.0/SHA256SUMS.txt).
+Для сборок из таблицы выше нужна системная версия **15.1.03.603_20260914**. Для One и One Pro установщик распознаёт Pilot **1.9.1.20260914175625** и **2.0.0.20260920102250**, для 1S — первую из них. Windows EXE распространяется без цифровой подписи. Хеш последнего экспериментального BIN доступен на [странице экспериментального выпуска](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/one-pro-hdr-0.7.1). Для файлов прошивок 0.7.0 используйте [контрольные суммы базового выпуска](https://github.com/Skiters/xreal-one-pro-russian/releases/download/v0.7.0/SHA256SUMS.txt).
 
 ## Если что-то пошло не так
 
@@ -76,7 +93,7 @@ Preview проверен на Windows без записи: самотест с �
 
 **Что мы использовали**
 
-- **Пауза при отрисовке меню.** davnozdu нашёл, что Pilot ждёт после каждой полосы экрана (`display_buffer_render_interval_ms`), и [убрал эту паузу](https://github.com/davnozdu/xreal-one-pro-russian/blob/perf/upstream-hardening/firmware/perf_build.py). Мы применили эту находку в сборке для системы 714. Она ещё не опубликована.
+- **Пауза при отрисовке меню.** davnozdu нашёл, что Pilot ждёт после каждой полосы экрана (`display_buffer_render_interval_ms`), и [убрал эту паузу](https://github.com/davnozdu/xreal-one-pro-russian/blob/perf/upstream-hardening/firmware/perf_build.py). Мы применили эту находку в [Liquid Glass для системы 714](https://github.com/Skiters/xreal-one-pro-russian/blob/main/docs/LIQUID-GLASS.md).
 - **Проверка на X1112011.** davnozdu установил сборку с нашими таймерами меню 16 мс, сверил 54 файла из 54 и сообщил, что на глаз меню быстрее не стало ([отзыв в PR №1](https://github.com/Skiters/xreal-one-pro-russian/pull/1)).
 
 **Что изучали для сравнения.** Вывод изображения и широкие режимы в [xreal-launcher](https://github.com/davnozdu/xreal-launcher), декодирование видео в [xreal-one-pro-player](https://github.com/davnozdu/xreal-one-pro-player). Код из них в прошивку не входит.

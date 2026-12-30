@@ -6,6 +6,7 @@
 !/installer/
 /installer/__pycache__/
 !/firmware/
+!/docs/
 /firmware/**/__pycache__/
 !/work/
 !/outputs/
