@@ -1,6 +1,6 @@
 # Pilot adapters and model packages — 0.7.0
 
-> Covers the 0.7 packages for system 603. The current release is [Liquid Glass 0.9.9.8](../README.md) for system 714; its sources are not in this repository yet.
+> Covers the 0.7 packages for system 603. The current release is [Liquid Glass 0.9.9.9](../README.md) for system 714; its sources are not in this repository yet.
 
 The baseline 0.7.0 One Pro release payload is the exact user-confirmed rc7 BIN. One remains an experimental Pilot port. 1S uses stock Pilot 1.9.1 with language resources only. These are not new SoC/DSP firmwares.
 Closed XREAL binaries are pinned inputs. The reproducible part is our adapter
