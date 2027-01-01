@@ -4,6 +4,10 @@
 !/.gitattributes
 !/README.md
 !/installer/
+!/mac/
+/mac/build/
+/mac/stage/
+!/.github/
 /installer/__pycache__/
 !/firmware/
 !/docs/

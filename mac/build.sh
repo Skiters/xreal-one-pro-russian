@@ -1,37 +1,36 @@
 #!/bin/bash
-set -eu
-root="$(cd "$(dirname "$0")/.." && pwd)"
-dest="${1:?provide an empty output directory}"
-export XREAL_MAC_ARCH="${2:-arm64}"
-case "$XREAL_MAC_ARCH" in
-    arm64|universal2) ;;
-    *) echo "Expected arm64 or universal2" >&2; exit 1 ;;
-esac
-mkdir -p "$dest"
-dest="$(cd "$dest" && pwd)"
-app="$dest/XREAL Updater.app"
-if [[ -e "$app" ]]; then echo "Output app already exists" >&2; exit 1; fi
-temporary="$(mktemp -d)"
-trap 'rm -rf "$temporary"' EXIT
-app="$temporary/XREAL Updater.app"
-"${PYTHON:-python3}" -m PyInstaller --distpath "$temporary/dist" --workpath "$temporary/build" "$root/mac-worker.spec"
-mkdir -p "$app/Contents/"{MacOS,Helpers,Resources}
-ditto "$temporary/dist/XREAL Updater.app" "$app/Contents/Helpers/Engine.app"
-cp "$app/Contents/Helpers/Engine.app/Contents/Info.plist" "$app/Contents/Info.plist"
-cp "$app/Contents/Helpers/Engine.app/Contents/Resources/icon-windowed.icns" "$app/Contents/Resources/"
-/usr/libexec/PlistBuddy -c 'Set :CFBundleIdentifier local.xreal.russian-updater.native' "$app/Contents/Info.plist"
-/usr/libexec/PlistBuddy -c 'Set :CFBundleVersion 2' "$app/Contents/Info.plist"
-executable="$app/Contents/MacOS/XREAL Updater"
-if [[ "$XREAL_MAC_ARCH" == universal2 ]]; then
-    for arch in arm64 x86_64; do
-        swiftc -O -target "${arch}-apple-macos13.0" "$root"/mac/*.swift -o "$temporary/ui-$arch"
-    done
-    lipo -create "$temporary/ui-arm64" "$temporary/ui-x86_64" -output "$executable"
-    "${PYTHON:-python3}" "$root/mac/check_universal.py" "$app"
-else
-    swiftc -O -target arm64-apple-macos12.0 "$root"/mac/*.swift -o "$executable"
-fi
+# Native app, Swift only. ./build.sh <version> -> stage/XREAL Updater.app (Apple Silicon + Intel, macOS 12+)
+set -euo pipefail
+cd "$(dirname "$0")"
+version="${1:?version}"
+# Signed outside Documents: Finder attributes there break the signature.
+tmp="$(mktemp -d)"; trap 'rm -rf "$tmp"' EXIT
+app="$tmp/XREAL Updater.app"
+mkdir -p build stage "$app/Contents/MacOS" "$app/Contents/Resources"
+for arch in arm64 x86_64; do
+    swiftc -O -whole-module-optimization -target "$arch-apple-macos12.0" Sources/*.swift App/*.swift -o "build/app-$arch"
+done
+lipo -create build/app-arm64 build/app-x86_64 -output "$app/Contents/MacOS/XREAL Updater"
+strip -x "$app/Contents/MacOS/XREAL Updater"
+cp Resources/catalog.json Resources/AppIcon.icns "$app/Contents/Resources/"
+cat > "$app/Contents/Info.plist" <<P
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleDevelopmentRegion</key><string>ru</string>
+<key>CFBundleExecutable</key><string>XREAL Updater</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundleIdentifier</key><string>local.xreal.russian-updater.native</string>
+<key>CFBundleName</key><string>XREAL Updater</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>$version</string>
+<key>CFBundleVersion</key><string>3</string>
+<key>LSMinimumSystemVersion</key><string>12.0</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>
+P
 xattr -cr "$app"
 codesign --force --sign - "$app"
 codesign --verify --strict --deep "$app"
-ditto --noextattr "$app" "$dest/XREAL Updater.app"
+rm -rf "stage/XREAL Updater.app"
+ditto --noextattr --norsrc "$app" "stage/XREAL Updater.app"

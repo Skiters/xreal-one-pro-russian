@@ -1,8 +1,8 @@
-# Building XREAL Updater
+# Building XREAL Updater for Windows
 
-> Covers the 0.7 packages for system 603. The current release is [Liquid Glass 0.9.9.9](../README.md) for system 714; its sources are not in this repository yet.
+> Covers the 0.7 packages for system 603. The current release is [Liquid Glass 0.9.9.9](../README.md) for system 714; the sources of its Mac updater are in [mac](../mac/README.md), the firmware sources are not in this repository yet.
 
-Windows stable release: 0.7.2. The current Windows entry point opens the new three-section preview. To build the preview EXE on Windows, run `./installer/build.ps1 -PreviewOnly` in PowerShell. The standalone output is `outputs/windows-preview/XREAL-Updater-Windows-Preview.exe`; users select a model-specific BIN separately. The published universal Mac DMG is version 0.7.1 (build 2) for macOS 13 and later. Building the current sources produces version 0.7.2.
+Windows stable release: 0.7.2. The current Windows entry point opens the new three-section preview. To build the preview EXE on Windows, run `./installer/build.ps1 -PreviewOnly` in PowerShell. The standalone output is `outputs/windows-preview/XREAL-Updater-Windows-Preview.exe`; users select a model-specific BIN separately.
 
 Portable EXE; separate model-specific BINs. End-user instructions: [system 603 builds](../docs/SYSTEM-603.md).
 
@@ -33,33 +33,8 @@ The app disables flashing while diagnostics are running. Choosing a BIN, listing
 
 ## Device dump
 
-The Windows preview runs the read-only collector inside its device dump section. The standalone Windows dump tool is also available. The native Mac app exposes this operation through its local worker. See [dump contents and supported interfaces](DUMP-README.md).
+The Windows preview runs the read-only collector inside its device dump section. The standalone Windows dump tool is also available. The Mac app has the same section, implemented in Swift. See [dump contents and supported interfaces](DUMP-README.md).
 
-## Universal build for macOS 13 and later
+## macOS
 
-On an Apple Silicon build host with Xcode, Python 3 and uv, use a new environment directory and output directory:
-
-```sh
-python3 mac/prepare_universal.py work/universal-env
-PYTHON="$PWD/work/universal-env/env/bin/python" bash mac/build.sh dist-universal universal2
-```
-
-This builds the current branch for Intel and Apple Silicon. The build checks each Mach-O file for both architectures and compatible deployment targets. To create a disk image, add an Applications shortcut and package the output directory:
-
-```sh
-ln -s /Applications dist-universal/Applications
-hdiutil create -volname "XREAL Updater" -srcfolder dist-universal -format UDZO XREAL-Updater-Universal.dmg
-hdiutil verify XREAL-Updater-Universal.dmg
-```
-
-## Apple Silicon build for macOS 12 and later
-
-On an Apple Silicon Mac with the macOS SDK, Swift and Python 3.12 with Tk, run from the repository root:
-
-```sh
-python3 -m venv .venv
-.venv/bin/python -m pip install -r installer/requirements.txt
-PYTHON="$PWD/.venv/bin/python" bash mac/build.sh dist
-```
-
-The resulting application is `dist/XREAL Updater.app`. The macOS GitHub Actions workflow packages it in a DMG, mounts the image, verifies the ad-hoc signature and runs the bundled self-test.
+The Mac application is written in Swift and no longer uses this directory. Sources, build and tests: [mac](../mac/README.md). The Python-based Mac builds up to 0.7.2 remain in the Git history.

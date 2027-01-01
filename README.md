@@ -56,4 +56,4 @@
 
 ## Документация
 
-[Liquid Glass 0.9.9.9](docs/LIQUID-GLASS.md) · [Сборки для системы 603](docs/SYSTEM-603.md) · [Дамп для других моделей XREAL](installer/DUMP-README.md)
+[Liquid Glass 0.9.9.9](docs/LIQUID-GLASS.md) · [Сборки для системы 603](docs/SYSTEM-603.md) · [Дамп для других моделей XREAL](installer/DUMP-README.md) · [Исходники установщика для Mac](mac/README.md)

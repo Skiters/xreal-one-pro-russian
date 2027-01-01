@@ -43,9 +43,18 @@ final class WindowDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
     func applicationShouldTerminate(_ sender:NSApplication)->NSApplication.TerminateReply { mayClose() ? .terminateNow : .terminateCancel }
     func applicationShouldTerminateAfterLastWindowClosed(_ sender:NSApplication)->Bool { true }
 }
-if CommandLine.arguments.contains(where:{["--self-test","--check-device","--verify-device"].contains($0)}) {
-    let p = Process(); p.executableURL = engine; p.arguments = Array(CommandLine.arguments.dropFirst())
-    try p.run(); p.waitUntilExit(); exit(p.terminationStatus)
+/// For checks from a terminal: one JSON request on stdin, JSON lines on stdout.
+/// Same operations as the window; writing is left to the window.
+if CommandLine.arguments.contains("--json") {
+    setvbuf(stdout, nil, _IOLBF, 0)
+    func line(_ o: Object) { print(String(decoding: try! JSONSerialization.data(withJSONObject: o, options: [.sortedKeys, .withoutEscapingSlashes]), as: UTF8.self)) }
+    do {
+        guard let r = try JSONSerialization.jsonObject(with: FileHandle.standardInput.readDataToEndOfFile()) as? Object, r["op"] as? String != "update" else {
+            throw Failure("Запись доступна только из окна программы.")
+        }
+        line(try Updater(USB(), emit: line).perform(r).merging(["done": true]) { $1 })
+        exit(0)
+    } catch { line(["done": true, "error": error.localizedDescription]); exit(1) }
 }
 let app = NSApplication.shared
 let delegate = WindowDelegate()

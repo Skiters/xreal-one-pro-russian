@@ -1,0 +1,1161 @@
+{
+ "schema": 1,
+ "pilot": "2.1.0.20261111160643",
+ "soc": "15.1.03.714_20261119",
+ "models": [
+  {
+   "pid": 1078,
+   "sku": "X1112010",
+   "dsp": "15.A.01.103_20260710",
+   "name": "XREAL One Pro X1112010",
+   "group": "pro"
+  },
+  {
+   "pid": 1080,
+   "sku": null,
+   "dsp": "15.A.00.069_20241211",
+   "name": "XREAL One",
+   "group": "multi"
+  },
+  {
+   "pid": 1086,
+   "sku": null,
+   "dsp": "15.A.01.103_20260710",
+   "name": "XREAL 1S",
+   "group": "multi"
+  },
+  {
+   "pid": 1078,
+   "sku": "X1112011",
+   "dsp": "15.A.01.103_20260710",
+   "name": "XREAL One Pro X1112011",
+   "group": "multi"
+  }
+ ],
+ "stock": {
+  "key": "one-pro-21-stock",
+  "file": "pilot_2.1.0.20261111160643.bin",
+  "sha256": "e5bb4a1b7bac96d09c6a5816982ef97774cf47c7085f5f1482e207c78c8715f4",
+  "size": 92877334,
+  "manifest": "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884",
+  "files": {
+   "pilot/bin/libavcodec.so.60": "9f0a3996803edac6d6ab46d3cb99add7a470487b4fe35d4e056ff25c41c264fc",
+   "pilot/bin/libavdevice.so.60": "66e8bb384000e372611609374ccba9660b2b6ee4f1ee37cbacd61d21940ad9ee",
+   "pilot/bin/libavfilter.so.9": "27c0d017d3bf47f21aee43553c7054ea7fa8b28415ba5e3b9e4b918a0195ace9",
+   "pilot/bin/libavformat.so.60": "c6c188553c790621e165f89c6e07ce966c696573378ac6cfdf7bc5d18e6e3554",
+   "pilot/bin/libavutil.so.58": "bd53e4d7e554b8041abbfc55e609c9dab1b332fe975eb58e76cfe56abe0bc940",
+   "pilot/bin/libnr_driver.so": "c62ecf517085ddf9106699c8fd86651ac95efa5085361f8977e429f2daf16a33",
+   "pilot/bin/libnr_flinger.so": "29dde5bf876a9d430abe1823f02fbb581fe4154e1eebd2a2318672f1e9091fa9",
+   "pilot/bin/libnr_hand_tracking.so": "d25409348c975c1d54512db008af95a7f876fd141c06062967455963352f79b1",
+   "pilot/bin/libnr_image_post_processor.so": "6f5fccd69f47b2a783bf30ae56a33b5578e9bdcafcb636619ff9c67f54a456e6",
+   "pilot/bin/libnr_mono_depth.so": "744108ba0acc2c4741184e7209f84df8eebdc9606d822b70a39f5e05d4af23b4",
+   "pilot/bin/libnr_osd_asus_20th.so": "dc4fbe0a0b1a73e423594214abe84e8e7ca87dc42bd5ad500d9765bf6b1bb23e",
+   "pilot/bin/libnr_osd_asus.so": "5603f7c9d77247a956f3d318f9d3667712c3946534c996ff6649a0b073afeb45",
+   "pilot/bin/libnr_osd.so": "ba64ce852b177d420d61aed3d46465c06be1863104d35efca59ccefa73a65583",
+   "pilot/bin/libnr_perception.so": "46f680e93544660133129e3b47e229a62dc9f9927452e1c8c0448d982d396ce9",
+   "pilot/bin/libnr_util.so": "7759063370a49fba5d68999bd0c2b47013bb3ffaf4cee318e60a22949e98a3c5",
+   "pilot/bin/libswresample.so.4": "d27c50696317c90de1cc7507cd73ad3e17741fcb4224d922b40773eeb334dfed",
+   "pilot/bin/libswscale.so.7": "f866707d735720787c468a5f630d95e8116a4734bf1754d642d02920128f24f6",
+   "pilot/bin/libxr_codec.so": "ae489ca5e6aadf324d064a5e749d6ec831c2368ff9ab699204e1f52bfd465f62",
+   "pilot/bin/libxrlinux_codec.so": "891fbf43d135b852ebaea2047fee07c14b35644b99ffc91c60846b7cd8f352b6",
+   "pilot/bin/pilot": "33c4895f51b53ee3e06fa93572443bdcd6d422d9d7e5bcdea0333fa5e93e96be",
+   "pilot/bin/pilot_shell_agent": "8764568661c714ba904cc9d3a7e0d6237904ca9976e2cf325cc0c00e0b2ad7ab",
+   "pilot/bin/pilot_usb_driver": "3407aa1eab8e6bf9997251aa1a53e262fc7fdb38767417bc7ced8f0aa76d5940",
+   "pilot/conf/aura_headset_config.bin": "14a4ded4ff38adf33abfa77611df39007699e9ba8ec6f6eae053abc80d73e85c",
+   "pilot/conf/ec_cfg.json": "4ae0dfe5d3db5c211516995d5a6d78d7e67a54357eb74c1419312662b606fd93",
+   "pilot/conf/glasses_config_dummy.json": "21cfee1ec80815729a94e7cac4d225d3348dc26892b71bf496c1f624fb22c3aa",
+   "pilot/conf/pilot_default_config_gf.json": "54fcb80dad51b39d75aad06c8dae6818f22f7ee3923c23b2131d9781de445a26",
+   "pilot/conf/pilot_default_config_gina.json": "bcb470df20374d9641746babf56dd5008d92b1119b14c301e47ef315725cebb8",
+   "pilot/conf/pilot_default_config_gs.json": "1086bcd0a95222e1200c12bcb44200b96d35531810b74fdd619efdabc78babfd",
+   "pilot/conf/pilot_default_config_hebe.json": "5299507d83d2cbae0f18497c644684c4e9ff2c47320bc242504ab4d08834db51",
+   "pilot/conf/pilot_default_config_hisense.json": "c295a1b31463417d34684f25b72b5d2752721f986edbf748ef3d4b4826d97840",
+   "pilot/conf/pilot_default_config_hylla.json": "3dfbdc030ff4dbe90699133b79ba468af44663547ec96f04dd28d146249bab6e",
+   "pilot/conf/pilot_default_config.json": "7f9f94324659260d9aa6ad635bfe3fb9b84baa1b77dd3fabd3bccbc0707b0f47",
+   "pilot/conf/pilot_default_config_rog_20th.json": "9ab8f1e973d6954c88271fb8d9b0d3a8df11de6e27548bb29f73405444ed41a5",
+   "pilot/conf/pilot_default_config_rog.json": "1c38566788c57e2da776a9603d041584ddd90f4ea70c03fa87826affb9149849",
+   "pilot/conf/pilot_default_config_rog_x.json": "953d996acf92a423d4b3b16dbb976e583f368665d854b622e061cd6aa3387b77",
+   "pilot/pilot_version.txt": "2b6b1891f05575750a2a3e476725b9a4e166f12e0887ba8347087f5be7e949cc",
+   "pilot/resource_asus/audio/audio_and_ec.wav": "85f6e058cf89c410db386864fa792f0b4f985a985982a98541c2ce6d63ba305b",
+   "pilot/resource_asus/audio/camera_shutter_click.wav": "70c4c270a0102e581b86ea4d4f94d9a913a7598182182fbbe7c5d8ea0075a596",
+   "pilot/resource_asus/audio/fail_calibrate.wav": "9019e9aca4f1b6ceeb8ea92faaf1db7a2e2459b808665cdffd702067122e46b7",
+   "pilot/resource_asus/audio/finish_record.wav": "6b8609b719ef45bd6915b48bfb22b2f912b90cc089c00fed92e1a058c76f35e2",
+   "pilot/resource_asus/audio/menu_appear.wav": "6e29dc016a69369813d10ebf2260e40b1af46780cb7aa6e086d024bf08e7a276",
+   "pilot/resource_asus/audio/menu_disappear.wav": "de319a7d53103af5ee7318456f1ea30ed4f9cdeb34d49e2b8c9e3d8afab997c0",
+   "pilot/resource_asus/audio/perfect.wav": "f090e842545bec13f9307f4c9f35188c7c0b724cf79151e6f59722ea69a3ec1e",
+   "pilot/resource_asus/audio/pre_take_photo.wav": "b0b06f1bc0abda9865dbbf6919bc78c8bcb269d4877d44ef7b56e385a3878a9f",
+   "pilot/resource_asus/audio/reach_limit.wav": "a21e201b2889a6502b74e076965c011a2e3971bfb12d9c99f894a98e41529d9c",
+   "pilot/resource_asus/audio/space_mode_switch.wav": "a5addf5575c5911e5e99b417d0a15ef285ef649a6107d210fadf6289349dd3a2",
+   "pilot/resource_asus/audio/start_record.wav": "caf05a6c58d13aadae24b7fa3c3c1ed527c7613162deeb6e554bc90eb944ec05",
+   "pilot/resource_asus/audio/x_confirm.wav": "7103332d7cd31d5eb1b5ffb44ffbd543f65f2f2aa47b1c8ea4cea5e3c8198cff",
+   "pilot/resource_asus/font/MiSans_Bold_Multi.ttf": "1953ae85600759eb3031db78823a9c2a514810a1901696a819c431597bd537e8",
+   "pilot/resource_asus/font/MiSans_Medium_Multi.ttf": "7d536893694b15e2fe209be354fd93c9e8fc65219cc023cb23b25fbf67c070b0",
+   "pilot/resource_asus/osd_language.csv": "ec4bc704dc6073650f4dfbe5b565c1ddb130c99503786ba0c43c82a9ebc12698",
+   "pilot/resource/audio/audio_and_ec.wav": "85f6e058cf89c410db386864fa792f0b4f985a985982a98541c2ce6d63ba305b",
+   "pilot/resource/audio/camera_shutter_click.wav": "70c4c270a0102e581b86ea4d4f94d9a913a7598182182fbbe7c5d8ea0075a596",
+   "pilot/resource/audio/fail_calibrate.wav": "9019e9aca4f1b6ceeb8ea92faaf1db7a2e2459b808665cdffd702067122e46b7",
+   "pilot/resource/audio/finish_record.wav": "6b8609b719ef45bd6915b48bfb22b2f912b90cc089c00fed92e1a058c76f35e2",
+   "pilot/resource/audio/menu_appear.wav": "6e29dc016a69369813d10ebf2260e40b1af46780cb7aa6e086d024bf08e7a276",
+   "pilot/resource/audio/menu_disappear.wav": "de319a7d53103af5ee7318456f1ea30ed4f9cdeb34d49e2b8c9e3d8afab997c0",
+   "pilot/resource/audio/perfect.wav": "f090e842545bec13f9307f4c9f35188c7c0b724cf79151e6f59722ea69a3ec1e",
+   "pilot/resource/audio/pre_take_photo.wav": "b0b06f1bc0abda9865dbbf6919bc78c8bcb269d4877d44ef7b56e385a3878a9f",
+   "pilot/resource/audio/reach_limit.wav": "a21e201b2889a6502b74e076965c011a2e3971bfb12d9c99f894a98e41529d9c",
+   "pilot/resource/audio/space_mode_switch.wav": "a5addf5575c5911e5e99b417d0a15ef285ef649a6107d210fadf6289349dd3a2",
+   "pilot/resource/audio/start_record.wav": "caf05a6c58d13aadae24b7fa3c3c1ed527c7613162deeb6e554bc90eb944ec05",
+   "pilot/resource/audio/x_confirm.wav": "7103332d7cd31d5eb1b5ffb44ffbd543f65f2f2aa47b1c8ea4cea5e3c8198cff",
+   "pilot/resource/font/MiSans_Bold_Multi.ttf": "1953ae85600759eb3031db78823a9c2a514810a1901696a819c431597bd537e8",
+   "pilot/resource/font/MiSans_Medium_Multi.ttf": "7d536893694b15e2fe209be354fd93c9e8fc65219cc023cb23b25fbf67c070b0",
+   "pilot/resource/lut_3d_ai_hdr.cube": "00c7bb6ef0ac1b0c7e7a2b15c64bfa7289f80a581a30a7cf64d223b04741bed0",
+   "pilot/resource/lut_3d_movie.cube": "14658557cb04b9c3b17cea46840930350036235af567b168ecdf4cbcab4c6503",
+   "pilot/resource/osd_language.csv": "074b28eb6f1218b72025063afafe6a6fa4b6aea04a718b273edec5fe4776b715"
+  }
+ },
+ "packages": [
+  {
+   "key": "one-pro-21-en",
+   "title": "EN Travel",
+   "version": "",
+   "file": "OnePro-2.1-EN-Travel.bin",
+   "sha256": "b783abe0700cbd1264c30aee017985805abc8fea06e22270ce7a74a08365e8e2",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "5520ccce9395024756a50857146c3d48816297ccc9dd6033d526f9e036b917c8",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884"
+   ],
+   "manifest": "5d190daee4579695fadaee6133f03383419bce2e5621947487e81ecf1103fc32",
+   "changes": {
+    "pilot/bin/libnr_osd.so": "592b032f06df290967baabf27ff5fb69c10d4041f6eb8974ea47df60a81f50be",
+    "pilot/conf/pilot_default_config.json": "629caddcc5a30ab71a840e12d2119ed7e930950c5e94d5947c0e745f5cdd2379"
+   }
+  },
+  {
+   "key": "one-pro-21-glass",
+   "title": "Glass",
+   "version": "",
+   "file": "OnePro-2.1-Glass.bin",
+   "sha256": "2f5aea749bc4511d2c81d0352852a00a6b0050abdb93f3a19eb9be4d8c053e8c",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "5d190daee4579695fadaee6133f03383419bce2e5621947487e81ecf1103fc32",
+    "9a4177d1db2bc5963cf6860892f6cefa946e355a55085bd7c1c253067c9e6de8",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884"
+   ],
+   "manifest": "5520ccce9395024756a50857146c3d48816297ccc9dd6033d526f9e036b917c8",
+   "changes": {
+    "pilot/bin/libnr_osd.so": "e85ef95c8ead368043473b41ba5f9a8d9a143e16619a3c624e6de2d0e31ce05a",
+    "pilot/conf/pilot_default_config.json": "629caddcc5a30ab71a840e12d2119ed7e930950c5e94d5947c0e745f5cdd2379",
+    "pilot/resource/osd_language.csv": "a3d9585d6b8725d67fae148d579861408d02dcdee34659e85027d45ed488deff"
+   }
+  },
+  {
+   "key": "one-pro-21-prism",
+   "title": "Prism",
+   "version": "",
+   "file": "OnePro-2.1-Prism.bin",
+   "sha256": "f982a68ea459b3590e71e82c09977604cd807b558263fbd2c8ebb3578c30f754",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "0fccfa2be7d7af375b4bccad227e02ee90c2c5f3a6c36be7f9e50e5e67f84a21",
+    "5520ccce9395024756a50857146c3d48816297ccc9dd6033d526f9e036b917c8",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884"
+   ],
+   "manifest": "9a4177d1db2bc5963cf6860892f6cefa946e355a55085bd7c1c253067c9e6de8",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "953763c1afac6ea1ecf86616fec1403ded8d1f98a97c0fcfdc6a17f339ed6e5f",
+    "pilot/bin/libnr_osd.so": "0ffd0cd88b534f05f80254ed84f5b2ec0585974b4c6663b679d88973f3f02f5e",
+    "pilot/conf/pilot_default_config.json": "629caddcc5a30ab71a840e12d2119ed7e930950c5e94d5947c0e745f5cdd2379",
+    "pilot/resource/osd_language.csv": "a3d9585d6b8725d67fae148d579861408d02dcdee34659e85027d45ed488deff"
+   }
+  },
+  {
+   "key": "one-pro-21-clear",
+   "title": "Clear",
+   "version": "",
+   "file": "OnePro-2.1-Clear.bin",
+   "sha256": "0abcb5d423936be8b70e3a2a16cfc01836d693fab5b9dd8d571ab916ae366b28",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "08e08ab3e969d14d680f9a57f172ccab81d511dd3c54ae45b03b7229aa767323",
+    "9a4177d1db2bc5963cf6860892f6cefa946e355a55085bd7c1c253067c9e6de8",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884"
+   ],
+   "manifest": "0fccfa2be7d7af375b4bccad227e02ee90c2c5f3a6c36be7f9e50e5e67f84a21",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "953763c1afac6ea1ecf86616fec1403ded8d1f98a97c0fcfdc6a17f339ed6e5f",
+    "pilot/bin/libnr_osd.so": "5c454fca5bef18be0258ddcb93fa18b680ae5029c73d043c9f7608580e4c6e46",
+    "pilot/conf/pilot_default_config.json": "629caddcc5a30ab71a840e12d2119ed7e930950c5e94d5947c0e745f5cdd2379",
+    "pilot/resource/osd_language.csv": "a3d9585d6b8725d67fae148d579861408d02dcdee34659e85027d45ed488deff"
+   }
+  },
+  {
+   "key": "one-pro-21-vista",
+   "title": "Vista",
+   "version": "",
+   "file": "OnePro-2.1-Vista.bin",
+   "sha256": "f70d78fbc00f25b6fd550d24bea578395c6df3fec22358f534620366b25de230",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "0fccfa2be7d7af375b4bccad227e02ee90c2c5f3a6c36be7f9e50e5e67f84a21",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884",
+    "f399bb3819f0f6ca1afb3a51999ce2923a4a8b6ad69658a18d4b11d96c30a121"
+   ],
+   "manifest": "08e08ab3e969d14d680f9a57f172ccab81d511dd3c54ae45b03b7229aa767323",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "60940636bfe1cd74f57b8356d73526d6b3d6a9bb594698e0d1075e424f8e6365",
+    "pilot/bin/libnr_osd.so": "9642307e6ffc30e2e94bcdec68f3a2da5ae5b576b486f4c4711f4e83887f8423",
+    "pilot/bin/pilot": "47c193d8f8547d9ad0748740e2dae311e227d7027e5419b86ceef9e59c03f2fc",
+    "pilot/conf/pilot_default_config.json": "629caddcc5a30ab71a840e12d2119ed7e930950c5e94d5947c0e745f5cdd2379",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "e95cc28450df8966ba3497610615294e6e304512d6a41cf69ee3368dab6e2e77"
+   }
+  },
+  {
+   "key": "one-pro-21-liquid",
+   "title": "Liquid Glass",
+   "version": "",
+   "file": "OnePro-2.1-Liquid-Glass.bin",
+   "sha256": "0d6674bc99df616df11ea5d5e4ba01db19d7dbcf16c6c4d43735b8d365f0b889",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "08e08ab3e969d14d680f9a57f172ccab81d511dd3c54ae45b03b7229aa767323",
+    "270817e60cf09ffdbf3ad55cdb35b62cf26836525d38294c2ea7c706a933fb3b",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884"
+   ],
+   "manifest": "f399bb3819f0f6ca1afb3a51999ce2923a4a8b6ad69658a18d4b11d96c30a121",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "8954f02f9d4f11c17a60b7378a88a18a978aa5ab7ad4bef3ee05838e87368bb6",
+    "pilot/bin/libnr_osd.so": "ec53478bdad3db1c0329147f26d8e3ca80f12931714086f4a75d42dbe66fe346",
+    "pilot/bin/pilot": "47c193d8f8547d9ad0748740e2dae311e227d7027e5419b86ceef9e59c03f2fc",
+    "pilot/conf/pilot_default_config.json": "629caddcc5a30ab71a840e12d2119ed7e930950c5e94d5947c0e745f5cdd2379",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "e95cc28450df8966ba3497610615294e6e304512d6a41cf69ee3368dab6e2e77"
+   }
+  },
+  {
+   "key": "one-pro-21-lg91",
+   "title": "Liquid Glass 0.9.1",
+   "version": "0.9.1",
+   "file": "OnePro-2.1-Liquid-Glass-091.bin",
+   "sha256": "ae79bea1e6bbecf2c9fda668ae19c6b83376011e2524176b7cf360d9455a3533",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884",
+    "f399bb3819f0f6ca1afb3a51999ce2923a4a8b6ad69658a18d4b11d96c30a121",
+    "f92d55a388186fa9a98a6d61a64e87d1d28d43a9fac997ac991082d3f5c6fc01"
+   ],
+   "manifest": "270817e60cf09ffdbf3ad55cdb35b62cf26836525d38294c2ea7c706a933fb3b",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "8954f02f9d4f11c17a60b7378a88a18a978aa5ab7ad4bef3ee05838e87368bb6",
+    "pilot/bin/libnr_osd.so": "65ab275422440a93bcd04a74226d4225b72f5a0352e2db01cf7907d3fdca667a",
+    "pilot/bin/pilot": "47c193d8f8547d9ad0748740e2dae311e227d7027e5419b86ceef9e59c03f2fc",
+    "pilot/conf/pilot_default_config.json": "629caddcc5a30ab71a840e12d2119ed7e930950c5e94d5947c0e745f5cdd2379",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "e95cc28450df8966ba3497610615294e6e304512d6a41cf69ee3368dab6e2e77"
+   }
+  },
+  {
+   "key": "one-pro-21-lg92",
+   "title": "Liquid Glass 0.9.2",
+   "version": "0.9.2",
+   "file": "OnePro-2.1-Liquid-Glass-092.bin",
+   "sha256": "b1cad23019505fba7783251868d4125254b8f151f52a9f7e854f04da52d08455",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "270817e60cf09ffdbf3ad55cdb35b62cf26836525d38294c2ea7c706a933fb3b",
+    "a5a249c136c36278f68c84eeec43faffb20c82d1047a5acc6e37d1e074e72b5f",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884"
+   ],
+   "manifest": "f92d55a388186fa9a98a6d61a64e87d1d28d43a9fac997ac991082d3f5c6fc01",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "8954f02f9d4f11c17a60b7378a88a18a978aa5ab7ad4bef3ee05838e87368bb6",
+    "pilot/bin/libnr_osd.so": "e4de55fa24ced83616b721d1450e14212ed8cb22b69e2cb0cf680356a3309ccf",
+    "pilot/bin/pilot": "47c193d8f8547d9ad0748740e2dae311e227d7027e5419b86ceef9e59c03f2fc",
+    "pilot/conf/pilot_default_config.json": "ad8f4bc0b03508ec351f3c32f5f425bca3b7a5f02e7dbde966d95ab3f93a8faf",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg93",
+   "title": "Liquid Glass 0.9.3",
+   "version": "0.9.3",
+   "file": "OnePro-2.1-Liquid-Glass-093.bin",
+   "sha256": "e702447a46cb463e94c42797a94731c02ba089b3b097db9495e1fc76016f8605",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "270817e60cf09ffdbf3ad55cdb35b62cf26836525d38294c2ea7c706a933fb3b",
+    "a072b7158441edc46ce065521ae12fea3f6cf14b008da81b670991199b582e8f",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884",
+    "f92d55a388186fa9a98a6d61a64e87d1d28d43a9fac997ac991082d3f5c6fc01"
+   ],
+   "manifest": "a5a249c136c36278f68c84eeec43faffb20c82d1047a5acc6e37d1e074e72b5f",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "19d255eac5dd5a9329197ab739f6e514f1f008d82af82f2f89f505e6226f1747",
+    "pilot/bin/libnr_osd.so": "20de739caedbcdd9e34146e84fb3d63e294f60a36ae6dc02801bb15ad4762356",
+    "pilot/bin/pilot": "47c193d8f8547d9ad0748740e2dae311e227d7027e5419b86ceef9e59c03f2fc",
+    "pilot/conf/pilot_default_config.json": "ad8f4bc0b03508ec351f3c32f5f425bca3b7a5f02e7dbde966d95ab3f93a8faf",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg94",
+   "title": "Liquid Glass 0.9.4",
+   "version": "0.9.4",
+   "file": "OnePro-2.1-Liquid-Glass-094.bin",
+   "sha256": "f3e2e0a6aae375fd6a80954d0a724127180744718b1aaa5b0caad374739ecc77",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "270817e60cf09ffdbf3ad55cdb35b62cf26836525d38294c2ea7c706a933fb3b",
+    "a5a249c136c36278f68c84eeec43faffb20c82d1047a5acc6e37d1e074e72b5f",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884",
+    "e8d2e120dc37fce74f8c9f05533e6ea1c37e0d852c2ed58f41878a38ca1e3676",
+    "f92d55a388186fa9a98a6d61a64e87d1d28d43a9fac997ac991082d3f5c6fc01",
+    "fdd2dc64bc0bf8b27cf0d2b1d9ed29ff25c793ce35205ba81d20a10210783899"
+   ],
+   "manifest": "a072b7158441edc46ce065521ae12fea3f6cf14b008da81b670991199b582e8f",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "19d255eac5dd5a9329197ab739f6e514f1f008d82af82f2f89f505e6226f1747",
+    "pilot/bin/libnr_osd.so": "e7e0ca272b673f55fbe820b23f6cee7b7a71c6cfd031f62a8687852fbf90d283",
+    "pilot/bin/pilot": "47c193d8f8547d9ad0748740e2dae311e227d7027e5419b86ceef9e59c03f2fc",
+    "pilot/conf/pilot_default_config.json": "ad8f4bc0b03508ec351f3c32f5f425bca3b7a5f02e7dbde966d95ab3f93a8faf",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg95",
+   "title": "Liquid Glass 0.9.5",
+   "version": "0.9.5",
+   "file": "OnePro-2.1-Liquid-Glass-095.bin",
+   "sha256": "43638a3e6a80770afc011cc005cc825a918dc80bffce074532835e8b84059557",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "270817e60cf09ffdbf3ad55cdb35b62cf26836525d38294c2ea7c706a933fb3b",
+    "a072b7158441edc46ce065521ae12fea3f6cf14b008da81b670991199b582e8f",
+    "a5a249c136c36278f68c84eeec43faffb20c82d1047a5acc6e37d1e074e72b5f",
+    "af757abb21c682ff5e6f8497feaffb00a5aa0502d67c8fff51eb7ae5db979ed8",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884",
+    "f92d55a388186fa9a98a6d61a64e87d1d28d43a9fac997ac991082d3f5c6fc01",
+    "fdd2dc64bc0bf8b27cf0d2b1d9ed29ff25c793ce35205ba81d20a10210783899"
+   ],
+   "manifest": "e8d2e120dc37fce74f8c9f05533e6ea1c37e0d852c2ed58f41878a38ca1e3676",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "19d255eac5dd5a9329197ab739f6e514f1f008d82af82f2f89f505e6226f1747",
+    "pilot/bin/libnr_osd.so": "7040e6099560fcf725a08ac9127b272bbe515887d8142afc7d48e998a2e47801",
+    "pilot/bin/pilot": "47c193d8f8547d9ad0748740e2dae311e227d7027e5419b86ceef9e59c03f2fc",
+    "pilot/conf/pilot_default_config.json": "73254c0871002737a2533fbca7d5bb440105088e3b258b0436da0356d4b4698a",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg95w",
+   "title": "Liquid Glass 0.9.5 (21:9 120 Гц)",
+   "version": "0.9.5 (21:9 120 Гц)",
+   "file": "OnePro-2.1-Liquid-Glass-095-uw120.bin",
+   "sha256": "09319b0ee1a9580ca6bc4545c7ca9e1c78afe438e540a95961bdf7492d7e4e9d",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "270817e60cf09ffdbf3ad55cdb35b62cf26836525d38294c2ea7c706a933fb3b",
+    "a072b7158441edc46ce065521ae12fea3f6cf14b008da81b670991199b582e8f",
+    "a5a249c136c36278f68c84eeec43faffb20c82d1047a5acc6e37d1e074e72b5f",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884",
+    "e8d2e120dc37fce74f8c9f05533e6ea1c37e0d852c2ed58f41878a38ca1e3676",
+    "f92d55a388186fa9a98a6d61a64e87d1d28d43a9fac997ac991082d3f5c6fc01"
+   ],
+   "manifest": "fdd2dc64bc0bf8b27cf0d2b1d9ed29ff25c793ce35205ba81d20a10210783899",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "19d255eac5dd5a9329197ab739f6e514f1f008d82af82f2f89f505e6226f1747",
+    "pilot/bin/libnr_osd.so": "7040e6099560fcf725a08ac9127b272bbe515887d8142afc7d48e998a2e47801",
+    "pilot/bin/pilot": "47c193d8f8547d9ad0748740e2dae311e227d7027e5419b86ceef9e59c03f2fc",
+    "pilot/conf/pilot_default_config.json": "2173e5b139599b2540c612681bae6fd5785997534671fc6306d5fc6bbad73c2c",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg96",
+   "title": "Liquid Glass 0.9.6",
+   "version": "0.9.6",
+   "file": "OnePro-2.1-Liquid-Glass-096.bin",
+   "sha256": "4fe4be4fddabbb2e318c9fcae6a28200a27be0aa592d179687d0cd8891489e0b",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "b93ddfb2d653ac09d9a0534b60bf07e29bf2a017326dc5d8f79f00ef26e02088",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884",
+    "e8d2e120dc37fce74f8c9f05533e6ea1c37e0d852c2ed58f41878a38ca1e3676"
+   ],
+   "manifest": "af757abb21c682ff5e6f8497feaffb00a5aa0502d67c8fff51eb7ae5db979ed8",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "19d255eac5dd5a9329197ab739f6e514f1f008d82af82f2f89f505e6226f1747",
+    "pilot/bin/libnr_osd.so": "d3db7ceaf28e2347511358f45fec3d8cb99056404b71320a9449cfff845f59cb",
+    "pilot/bin/pilot": "47c193d8f8547d9ad0748740e2dae311e227d7027e5419b86ceef9e59c03f2fc",
+    "pilot/conf/pilot_default_config.json": "73254c0871002737a2533fbca7d5bb440105088e3b258b0436da0356d4b4698a",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg97",
+   "title": "Liquid Glass 0.9.7",
+   "version": "0.9.7",
+   "file": "OnePro-2.1-Liquid-Glass-097.bin",
+   "sha256": "54cd5d40649c5f79d76975a6b9d6d6268599da875d8f41f910d41b8de5d81a8e",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "5f39df948b8c047c85f5b7068dc7bc45616bc542be46dd8e17601f567a271dc5",
+    "af757abb21c682ff5e6f8497feaffb00a5aa0502d67c8fff51eb7ae5db979ed8",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884"
+   ],
+   "manifest": "b93ddfb2d653ac09d9a0534b60bf07e29bf2a017326dc5d8f79f00ef26e02088",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "19d255eac5dd5a9329197ab739f6e514f1f008d82af82f2f89f505e6226f1747",
+    "pilot/bin/libnr_osd.so": "e16fe8177984754a198871b81babada7975f969af63a66bcdfa38ea1abebe17d",
+    "pilot/bin/pilot": "be6471f2c2165b727284dbe6fbebe5d5d819f3c6816bdfe9b3a56ead21b1f3fc",
+    "pilot/conf/pilot_default_config.json": "73254c0871002737a2533fbca7d5bb440105088e3b258b0436da0356d4b4698a",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg98",
+   "title": "Liquid Glass 0.9.8",
+   "version": "0.9.8",
+   "file": "OnePro-2.1-Liquid-Glass-098.bin",
+   "sha256": "1d52ab13260f03f1d0328385a520d49a55043f65be400c9cf7e26c8c1f026e5b",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "16591c5ca9f6d7c29147c3111105a7283e39e969a2d2cdc8048765cad0d82603",
+    "21ef279148925c74d939d556af3efc84911441ed8089bf3931773936489d558d",
+    "222182ae84f1bd9ad27c37e2fa0056eaf14cc1a68821097695c353bbb0526a0f",
+    "36935c962d8e3253086e3faaec96581e95af1cacfcd18215bd7771ffc717c592",
+    "3c9c6b7bdb1f9e376c6d51e1e69dad7143fe37d51177cf9db8ed57f59c35b87d",
+    "3f495c8445f3b88624a6d9fff1e3b4c9b63defbe8921b1b1beac6838fae198a7",
+    "589de324ad6d08723849f2d90060c53e78ec56e8d8961d8eb063668803e0aa51",
+    "5a63f5b60cf39a67d33646544b9bbd1cf9f959ce1da0a469d12b828b26f24a5b",
+    "b93ddfb2d653ac09d9a0534b60bf07e29bf2a017326dc5d8f79f00ef26e02088",
+    "bf3f63bc383f83358eedb3b10ba32f809f1a7b50e47843f352c4731e50291d42",
+    "e205e71a765b807f9f8151e4e5596ec76e5d9466640105f631c0eba3d213b585"
+   ],
+   "manifest": "5f39df948b8c047c85f5b7068dc7bc45616bc542be46dd8e17601f567a271dc5",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "ecf25d2503d3174a3bac22a1292ab4b38abe9237528c747875cf20ad2b3c716b",
+    "pilot/bin/libnr_osd.so": "f8b9d0efd1fba2b279db2bd26ba85a677400bd5a6ee85231dd7b8dfb3856d9cd",
+    "pilot/bin/pilot": "be6471f2c2165b727284dbe6fbebe5d5d819f3c6816bdfe9b3a56ead21b1f3fc",
+    "pilot/conf/pilot_default_config.json": "aba7871eb27ed47b60873a0aa034bac66a25d20e5bb54504a4702a1af3dc94a7",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg99",
+   "title": "Liquid Glass 0.9.9",
+   "version": "0.9.9",
+   "file": "OnePro-2.1-Liquid-Glass-099.bin",
+   "sha256": "75882305584ca899a63db7dc79432d3f41150bc2f5d7b6a8d7b9d9e719e3fc19",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "5f39df948b8c047c85f5b7068dc7bc45616bc542be46dd8e17601f567a271dc5"
+   ],
+   "manifest": "16591c5ca9f6d7c29147c3111105a7283e39e969a2d2cdc8048765cad0d82603",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "dc542a3cf8627132d7fbe0fca72cce8c5bf3ac0956a48efdbb1656c36ca00d2c",
+    "pilot/bin/libnr_osd.so": "5d272f74c6a85f45171e76c67a28985527fcf91913e5c83a204e071f9b58cfac",
+    "pilot/bin/pilot": "be6471f2c2165b727284dbe6fbebe5d5d819f3c6816bdfe9b3a56ead21b1f3fc",
+    "pilot/conf/pilot_default_config.json": "aba7871eb27ed47b60873a0aa034bac66a25d20e5bb54504a4702a1af3dc94a7",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg991",
+   "title": "Liquid Glass 0.9.9.1",
+   "version": "0.9.9.1",
+   "file": "OnePro-2.1-Liquid-Glass-099.1.bin",
+   "sha256": "a088070e40c67c6607e1933c749ae448a5da5b178b15cc4ae6735fbdb996bfc1",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "16591c5ca9f6d7c29147c3111105a7283e39e969a2d2cdc8048765cad0d82603"
+   ],
+   "manifest": "5a63f5b60cf39a67d33646544b9bbd1cf9f959ce1da0a469d12b828b26f24a5b",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "74eb10e96ed2b268be46dc6651473cd16cb60895d084698bd31987f524a46e40",
+    "pilot/bin/libnr_osd.so": "e38cdaf3a1df3dc3ebce552d30de14f68fd3e514f4513ef2a78e7cdd237590b5",
+    "pilot/bin/pilot": "be6471f2c2165b727284dbe6fbebe5d5d819f3c6816bdfe9b3a56ead21b1f3fc",
+    "pilot/conf/pilot_default_config.json": "aba7871eb27ed47b60873a0aa034bac66a25d20e5bb54504a4702a1af3dc94a7",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg992",
+   "title": "Liquid Glass 0.9.9.2",
+   "version": "0.9.9.2",
+   "file": "OnePro-2.1-Liquid-Glass-099.2.bin",
+   "sha256": "d057f008ad7dc4319b0e92699032a3664f67800bf940f1a53beec0d1f7fdf1af",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "5a63f5b60cf39a67d33646544b9bbd1cf9f959ce1da0a469d12b828b26f24a5b"
+   ],
+   "manifest": "e205e71a765b807f9f8151e4e5596ec76e5d9466640105f631c0eba3d213b585",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "74eb10e96ed2b268be46dc6651473cd16cb60895d084698bd31987f524a46e40",
+    "pilot/bin/libnr_osd.so": "c9009fd67ee06cfc726bc50b45046518cda3539f6d7477177372b9d572ee3979",
+    "pilot/bin/pilot": "be6471f2c2165b727284dbe6fbebe5d5d819f3c6816bdfe9b3a56ead21b1f3fc",
+    "pilot/conf/pilot_default_config.json": "aba7871eb27ed47b60873a0aa034bac66a25d20e5bb54504a4702a1af3dc94a7",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg993",
+   "title": "Liquid Glass 0.9.9.3",
+   "version": "0.9.9.3",
+   "file": "OnePro-2.1-Liquid-Glass-099.3.bin",
+   "sha256": "eded0464ff160c63032f7df114e7d24b403e02c332d46777d8ad07fdd4a385fd",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "e205e71a765b807f9f8151e4e5596ec76e5d9466640105f631c0eba3d213b585"
+   ],
+   "manifest": "3f495c8445f3b88624a6d9fff1e3b4c9b63defbe8921b1b1beac6838fae198a7",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "e6f2cc0024adbf93e870bd09e14d69cb10021c1b87b6ae5637e6701703c6f017",
+    "pilot/bin/libnr_osd.so": "1476186dbcdf921f4098795ef324b196af66b05e6c20bbab2ea05db4027ff135",
+    "pilot/bin/pilot": "be6471f2c2165b727284dbe6fbebe5d5d819f3c6816bdfe9b3a56ead21b1f3fc",
+    "pilot/conf/pilot_default_config.json": "aba7871eb27ed47b60873a0aa034bac66a25d20e5bb54504a4702a1af3dc94a7",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg994",
+   "title": "Liquid Glass 0.9.9.4",
+   "version": "0.9.9.4",
+   "file": "OnePro-2.1-Liquid-Glass-099.4.bin",
+   "sha256": "f87dbfee30fa49f2a869c2a2e415b07291edd49161fbd79b93877dd9079edae6",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "3f495c8445f3b88624a6d9fff1e3b4c9b63defbe8921b1b1beac6838fae198a7"
+   ],
+   "manifest": "21ef279148925c74d939d556af3efc84911441ed8089bf3931773936489d558d",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "e6f2cc0024adbf93e870bd09e14d69cb10021c1b87b6ae5637e6701703c6f017",
+    "pilot/bin/libnr_osd.so": "7e36e780a9cf39f931e4286c4d2ce9f9d9ca6d82af6f87dda0412e0eab07ff5c",
+    "pilot/bin/pilot": "be6471f2c2165b727284dbe6fbebe5d5d819f3c6816bdfe9b3a56ead21b1f3fc",
+    "pilot/conf/pilot_default_config.json": "aba7871eb27ed47b60873a0aa034bac66a25d20e5bb54504a4702a1af3dc94a7",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg995",
+   "title": "Liquid Glass 0.9.9.5",
+   "version": "0.9.9.5",
+   "file": "OnePro-2.1-Liquid-Glass-099.5.bin",
+   "sha256": "de79c8401bcf040ae084a0582da059c5c0b43ea939eec0e339d903b4e30bfe77",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "21ef279148925c74d939d556af3efc84911441ed8089bf3931773936489d558d"
+   ],
+   "manifest": "36935c962d8e3253086e3faaec96581e95af1cacfcd18215bd7771ffc717c592",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "e6f2cc0024adbf93e870bd09e14d69cb10021c1b87b6ae5637e6701703c6f017",
+    "pilot/bin/libnr_osd.so": "a94103fef41c8034eb0c99237222541be7bfb6da6997ed1a2c2046babe6f084e",
+    "pilot/bin/pilot": "be6471f2c2165b727284dbe6fbebe5d5d819f3c6816bdfe9b3a56ead21b1f3fc",
+    "pilot/conf/pilot_default_config.json": "aba7871eb27ed47b60873a0aa034bac66a25d20e5bb54504a4702a1af3dc94a7",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg996",
+   "title": "Liquid Glass 0.9.9.6",
+   "version": "0.9.9.6",
+   "file": "OnePro-2.1-Liquid-Glass-099.6.bin",
+   "sha256": "8c22ccab84532fb64ce079ed212883a6a8b6ef24a20894560a8fc91eb1470dbf",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "36935c962d8e3253086e3faaec96581e95af1cacfcd18215bd7771ffc717c592"
+   ],
+   "manifest": "589de324ad6d08723849f2d90060c53e78ec56e8d8961d8eb063668803e0aa51",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "e6f2cc0024adbf93e870bd09e14d69cb10021c1b87b6ae5637e6701703c6f017",
+    "pilot/bin/libnr_osd.so": "2ba25760dcf6eb1dc337adaa417d32aef6bdd30dcf30b8b453bf88d8e61fb271",
+    "pilot/bin/pilot": "be6471f2c2165b727284dbe6fbebe5d5d819f3c6816bdfe9b3a56ead21b1f3fc",
+    "pilot/conf/pilot_default_config.json": "aba7871eb27ed47b60873a0aa034bac66a25d20e5bb54504a4702a1af3dc94a7",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg997",
+   "title": "Liquid Glass 0.9.9.7",
+   "version": "0.9.9.7",
+   "file": "OnePro-2.1-Liquid-Glass-099.7.bin",
+   "sha256": "cf55ee03c44a096c1f4596819be37870f8b10eb8db29e4dbeefa8bb559d15cef",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "589de324ad6d08723849f2d90060c53e78ec56e8d8961d8eb063668803e0aa51"
+   ],
+   "manifest": "222182ae84f1bd9ad27c37e2fa0056eaf14cc1a68821097695c353bbb0526a0f",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "e6f2cc0024adbf93e870bd09e14d69cb10021c1b87b6ae5637e6701703c6f017",
+    "pilot/bin/libnr_osd.so": "74795b54ecb88124c45b231edbcab527ea2b1f0b5f79c0a9e7484f5a777b2817",
+    "pilot/bin/pilot": "be6471f2c2165b727284dbe6fbebe5d5d819f3c6816bdfe9b3a56ead21b1f3fc",
+    "pilot/conf/pilot_default_config.json": "aba7871eb27ed47b60873a0aa034bac66a25d20e5bb54504a4702a1af3dc94a7",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg998",
+   "title": "Liquid Glass 0.9.9.8",
+   "version": "0.9.9.8",
+   "file": "OnePro-2.1-Liquid-Glass-099.8.bin",
+   "sha256": "ce0687bed6395a56f1110dee9c74dfc15a543046503d711eb0f2022663302ecd",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "16591c5ca9f6d7c29147c3111105a7283e39e969a2d2cdc8048765cad0d82603",
+    "21ef279148925c74d939d556af3efc84911441ed8089bf3931773936489d558d",
+    "222182ae84f1bd9ad27c37e2fa0056eaf14cc1a68821097695c353bbb0526a0f",
+    "36935c962d8e3253086e3faaec96581e95af1cacfcd18215bd7771ffc717c592",
+    "3f495c8445f3b88624a6d9fff1e3b4c9b63defbe8921b1b1beac6838fae198a7",
+    "589de324ad6d08723849f2d90060c53e78ec56e8d8961d8eb063668803e0aa51",
+    "5a63f5b60cf39a67d33646544b9bbd1cf9f959ce1da0a469d12b828b26f24a5b",
+    "5f39df948b8c047c85f5b7068dc7bc45616bc542be46dd8e17601f567a271dc5",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884",
+    "e205e71a765b807f9f8151e4e5596ec76e5d9466640105f631c0eba3d213b585"
+   ],
+   "manifest": "3c9c6b7bdb1f9e376c6d51e1e69dad7143fe37d51177cf9db8ed57f59c35b87d",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "1006a1bcc747e1685e9f251f0e9f2a67ea978648cb9e8c877a15f18fdb38ad5e",
+    "pilot/bin/libnr_osd.so": "d2f43d64e65741e88cb7e2bcc3d327dfaf9d66ec738603d7228a3fb75e5022b9",
+    "pilot/bin/pilot": "be6471f2c2165b727284dbe6fbebe5d5d819f3c6816bdfe9b3a56ead21b1f3fc",
+    "pilot/conf/pilot_default_config.json": "aba7871eb27ed47b60873a0aa034bac66a25d20e5bb54504a4702a1af3dc94a7",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-lg999",
+   "title": "Liquid Glass 0.9.9.9",
+   "version": "0.9.9.9",
+   "file": "OnePro-2.1-Liquid-Glass-099.9.bin",
+   "sha256": "cd2382af03c57bb9130abeac1ea4ede2c51dc91c6d6b62a2f429545b274fc2ee",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "16591c5ca9f6d7c29147c3111105a7283e39e969a2d2cdc8048765cad0d82603",
+    "21ef279148925c74d939d556af3efc84911441ed8089bf3931773936489d558d",
+    "222182ae84f1bd9ad27c37e2fa0056eaf14cc1a68821097695c353bbb0526a0f",
+    "36935c962d8e3253086e3faaec96581e95af1cacfcd18215bd7771ffc717c592",
+    "3c9c6b7bdb1f9e376c6d51e1e69dad7143fe37d51177cf9db8ed57f59c35b87d",
+    "3f495c8445f3b88624a6d9fff1e3b4c9b63defbe8921b1b1beac6838fae198a7",
+    "589de324ad6d08723849f2d90060c53e78ec56e8d8961d8eb063668803e0aa51",
+    "5a63f5b60cf39a67d33646544b9bbd1cf9f959ce1da0a469d12b828b26f24a5b",
+    "5f39df948b8c047c85f5b7068dc7bc45616bc542be46dd8e17601f567a271dc5",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884",
+    "e205e71a765b807f9f8151e4e5596ec76e5d9466640105f631c0eba3d213b585"
+   ],
+   "manifest": "bf3f63bc383f83358eedb3b10ba32f809f1a7b50e47843f352c4731e50291d42",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "1006a1bcc747e1685e9f251f0e9f2a67ea978648cb9e8c877a15f18fdb38ad5e",
+    "pilot/bin/libnr_osd.so": "c2b5e608bd18a103590e1fd7bc5d7493523ebf2a596f1f1e68de9ac048ac79b8",
+    "pilot/bin/pilot": "be6471f2c2165b727284dbe6fbebe5d5d819f3c6816bdfe9b3a56ead21b1f3fc",
+    "pilot/conf/pilot_default_config.json": "aba7871eb27ed47b60873a0aa034bac66a25d20e5bb54504a4702a1af3dc94a7",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-pro-21-ru",
+   "title": "RU",
+   "version": "",
+   "file": "XREAL-One-Pro-Pilot-2.1-RU.bin",
+   "sha256": "",
+   "models": [
+    "pro"
+   ],
+   "bases": [
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884"
+   ],
+   "manifest": "48c74e4d610abfa2bd068b7842018eb204ef790e448f6dec4945c416b524268f",
+   "changes": {
+    "pilot/bin/libnr_osd.so": "23f61d69775c143a8b2cd66c9984dbcf9dc771ea4ecc210ef2244352718cda5d",
+    "pilot/conf/pilot_default_config.json": "629caddcc5a30ab71a840e12d2119ed7e930950c5e94d5947c0e745f5cdd2379",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "693fef7e59d81293ad5f6071f21a1af075bf0332dc7cf4bfd734230cbfd8825e"
+   }
+  },
+  {
+   "key": "one-1s-21-lg998m",
+   "title": "Liquid Glass 0.9.9.8 · One, 1S, X1112011",
+   "version": "0.9.9.8",
+   "file": "XREAL-One-1S-Liquid-Glass-0.9.9.8-UNTESTED.bin",
+   "sha256": "7d912f2746be7fe2966aae3c4f707aba1688d00ba4031153dacd774acf480bec",
+   "models": [
+    "multi"
+   ],
+   "bases": [
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884"
+   ],
+   "manifest": "6bd9fc86152d39d3bd6873b567380a3b5a2c21c671d8d05aff26a24084e92469",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "86e9faefa86bc5035c716d14dca53d7d1b00b310fd4eda0863266f1cb88a8cf3",
+    "pilot/bin/libnr_osd.so": "a531e2d66d4634af82b72570322df917bb1f531312043df1da70ee7e3f7c96fd",
+    "pilot/bin/pilot": "be6471f2c2165b727284dbe6fbebe5d5d819f3c6816bdfe9b3a56ead21b1f3fc",
+    "pilot/conf/pilot_default_config.json": "aba7871eb27ed47b60873a0aa034bac66a25d20e5bb54504a4702a1af3dc94a7",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  },
+  {
+   "key": "one-1s-21-lg999m",
+   "title": "Liquid Glass 0.9.9.9 · One, 1S, X1112011",
+   "version": "0.9.9.9",
+   "file": "XREAL-One-1S-Liquid-Glass-0.9.9.9.bin",
+   "sha256": "e8f84984490e26be853a135e22bbde587c1dd6803a5a2fd1393eac1d848dcaf5",
+   "models": [
+    "multi"
+   ],
+   "bases": [
+    "6bd9fc86152d39d3bd6873b567380a3b5a2c21c671d8d05aff26a24084e92469",
+    "ba5132c2142158082866780510df20c1d536efe533087955b30d71c07f17d884"
+   ],
+   "manifest": "083eec482b388703f6c23a87a5f07d7b8877a897c55bc515d87a6c47c28d67c6",
+   "changes": {
+    "pilot/bin/libnr_flinger.so": "86e9faefa86bc5035c716d14dca53d7d1b00b310fd4eda0863266f1cb88a8cf3",
+    "pilot/bin/libnr_osd.so": "a82051e649f57f303107539335f3356e65c568d602da2b056d02c3abcaca922b",
+    "pilot/bin/pilot": "be6471f2c2165b727284dbe6fbebe5d5d819f3c6816bdfe9b3a56ead21b1f3fc",
+    "pilot/conf/pilot_default_config.json": "aba7871eb27ed47b60873a0aa034bac66a25d20e5bb54504a4702a1af3dc94a7",
+    "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+    "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+    "pilot/resource/osd_language.csv": "3c7a289eb9cf98b79355ba2850f61e68eacab898327f8504bff11c54bc14deae"
+   }
+  }
+ ],
+ "resources": {
+  "sha256": "be9ebbaf3c6f3495b12ab10a5c9e853f50ec9f4f3552ee3df4d3412ebb22cf2b",
+  "size": 93191699,
+  "manifest": "48c74e4d610abfa2bd068b7842018eb204ef790e448f6dec4945c416b524268f",
+  "compare": [
+   "pilot/bin/libnr_osd.so",
+   "pilot/conf/pilot_default_config.json",
+   "pilot/resource/font/MiSans_Bold_Multi.ttf",
+   "pilot/resource/font/MiSans_Medium_Multi.ttf",
+   "pilot/resource/osd_language.csv"
+  ]
+ },
+ "legacy": {
+  "soc": "15.1.03.603_20260914",
+  "pilots": [
+   "1.9.1.20260914175625",
+   "2.0.0.20260920102250"
+  ],
+  "skus": [
+   "X1112010",
+   "X1112011"
+  ],
+  "packages": [
+   {
+    "key": "standard",
+    "pilot": "1.9.1.20260914175625",
+    "xor": 105,
+    "files": [
+     "pilot/resource/osd_language.csv",
+     "pilot/resource/font/MiSans_Medium_Multi.ttf",
+     "pilot/resource/font/MiSans_Bold_Multi.ttf",
+     "pilot/checksums.sha256",
+     "pilot/bin/libnr_osd.so"
+    ],
+    "title": "One / One Pro"
+   },
+   {
+    "key": "experimental",
+    "pilot": "2.0.0.20260920102250",
+    "xor": 102,
+    "files": [
+     "pilot/bin/pilot",
+     "pilot/bin/libnr_image_post_processor.so",
+     "pilot/bin/libxreal_cpu_adapter.so",
+     "pilot/bin/libnr_osd.so",
+     "pilot/conf/pilot_default_config.json",
+     "pilot/conf/pilot_default_config_gina.json",
+     "pilot/conf/pilot_default_config_hebe.json",
+     "pilot/resource/lut_3d_ai_hdr.cube",
+     "pilot/checksums.sha256"
+    ],
+    "title": "One Pro"
+   },
+   {
+    "key": "one-experimental",
+    "pilot": "2.0.0.20260920102250",
+    "xor": 102,
+    "files": [
+     "pilot/bin/pilot",
+     "pilot/bin/libnr_image_post_processor.so",
+     "pilot/bin/libxreal_cpu_adapter.so",
+     "pilot/bin/libnr_osd.so",
+     "pilot/conf/pilot_default_config.json",
+     "pilot/conf/pilot_default_config_gina.json",
+     "pilot/conf/pilot_default_config_hebe.json",
+     "pilot/resource/lut_3d_ai_hdr.cube",
+     "pilot/checksums.sha256",
+     "pilot/conf/pilot_default_config_gf.json",
+     "pilot/xreal-target.json"
+    ],
+    "title": "One"
+   },
+   {
+    "key": "1s-standard",
+    "pilot": "1.9.1.20260914175625",
+    "xor": 105,
+    "files": [
+     "pilot/resource/osd_language.csv",
+     "pilot/resource/font/MiSans_Medium_Multi.ttf",
+     "pilot/resource/font/MiSans_Bold_Multi.ttf",
+     "pilot/checksums.sha256",
+     "pilot/bin/libnr_osd.so",
+     "pilot/xreal-target.json"
+    ],
+    "title": "1S"
+   }
+  ],
+  "installed": [
+   {
+    "title": "Pilot 2.0 RU 0.7.0",
+    "manifest": "f30736585138f94a55a66a63257f7b3ae65482bfc85d5ea6124c653b84d310c7",
+    "files": {
+     "pilot/bin/libavcodec.so.60": "8fdb899707b8bd3b06e80d52ff179869567c19bfc32c46b72690cb2e8b553f9f",
+     "pilot/bin/libavdevice.so.60": "228f2fd41b4623b61adb2dcba826a6e0129d5303ceb96d51c24647f471387a3e",
+     "pilot/bin/libavfilter.so.9": "477ce05ef80bf44d755349cef7074ba8fe34e62f0d281e4f19bc1d585623c7e5",
+     "pilot/bin/libavformat.so.60": "3c65240d4ba6992d422a79dc1e543633a9334e7819b3c824d9e683836b9483c8",
+     "pilot/bin/libavutil.so.58": "6921fb0e4b92d4c602d35f1159c4bc1eba6ddcc2080e9936de05bbc528c1ca57",
+     "pilot/bin/libnr_driver.so": "00d4a71eec1d838819ee4b6b90fc264f9a536b5829d5f906a5a50b52371aa9a2",
+     "pilot/bin/libnr_flinger.so": "10685eae80bd32fb761a73c54483ef9cd8c6e5806f147c41345fd56e4d0a3bb4",
+     "pilot/bin/libnr_hand_tracking.so": "7bb524566d5ff87f3d6b0e534bc727785dcc5469c2d13a775a9b97d01c87e4fb",
+     "pilot/bin/libnr_image_post_processor.so": "364619613bf0648a886d4c7a96c386ac364e72de06353657c1b342f014e90f72",
+     "pilot/bin/libnr_mono_depth.so": "9816965822b2a3b87076b04ac92e53d5366030479c104395d3c9b0b04ce41a5d",
+     "pilot/bin/libnr_osd.so": "0067f65b58d6f708d75163ce89224162f0d62c5ee054579eb65b46b9dc77978e",
+     "pilot/bin/libnr_osd_asus.so": "31aa09bfad3cfcc1f459525b3c1d708fe96a90f2fc4aecfd05bc065b5e5f1460",
+     "pilot/bin/libnr_osd_asus_20th.so": "a2ce5613bd825ada36f620cd5d82183586f1c793d236e71fd0ef190d0c6c014d",
+     "pilot/bin/libnr_perception.so": "ee16f1ba6885e170e7ddaadd03e5d09856eee273a3f752291f682bc57637fead",
+     "pilot/bin/libnr_util.so": "fdf65e492004a726eb14fc653c16fcdc92079dd444f98308def166f84954743c",
+     "pilot/bin/libswresample.so.4": "da7f98b6e791b5563e5fecf39c2ff1a597d906623621579cb3e0a403bb0440cd",
+     "pilot/bin/libswscale.so.7": "f82969698efb89d82cbbb0e28d7e5dea4800ef46d6f3d89c234b9b59636ef94b",
+     "pilot/bin/libxr_codec.so": "63616edaa49954a2154de5468bdb3eae0256665e9eefd4b9fc4d79841f795e5b",
+     "pilot/bin/libxreal_cpu_adapter.so": "5f86014654173823ecd9ff87792fdaab26c222a9900b7b45fde3db8493b5ef67",
+     "pilot/bin/libxreal_onepro_mesh.so": "ce310b124ab82b909ef4b3a8264a6ba3c0b05a724a21bf6ebd8492f022d99e3d",
+     "pilot/bin/libxrlinux_codec.so": "de1be57992f86e5b732a2e3d570bf31a8c8c69c600cd534afd5b00c5a2353c38",
+     "pilot/bin/pilot": "dc024c365e043c06db55109a338f15a4ed5de3449a8149cfa08f7ecf0bfd9fb5",
+     "pilot/bin/pilot_shell_agent": "9d638435e05727929d4ead6da1326721f48d86ca4105ae31a1b99ca607de38cb",
+     "pilot/bin/pilot_usb_driver": "7c349b97f0fe5c882fc83d332d90fd5ac95ebf204f41759803b0cf543fbac223",
+     "pilot/conf/aura_headset_config.bin": "14a4ded4ff38adf33abfa77611df39007699e9ba8ec6f6eae053abc80d73e85c",
+     "pilot/conf/ec_cfg.json": "4ae0dfe5d3db5c211516995d5a6d78d7e67a54357eb74c1419312662b606fd93",
+     "pilot/conf/glasses_config_dummy.json": "21cfee1ec80815729a94e7cac4d225d3348dc26892b71bf496c1f624fb22c3aa",
+     "pilot/conf/pilot_default_config.json": "6e6f07bedeecb05db9ce24c8d6bf5d348c1af8ae14424fd56e79b7bc594f962f",
+     "pilot/conf/pilot_default_config_gf.json": "54fcb80dad51b39d75aad06c8dae6818f22f7ee3923c23b2131d9781de445a26",
+     "pilot/conf/pilot_default_config_gina.json": "814696380bd7f0c4d4e6a8e46f3252f781579471f579329353715878e8d39585",
+     "pilot/conf/pilot_default_config_gs.json": "46a4a69f9fdb06f787bc812715361a7aefa9f6c34494fd3c48184243a2d984da",
+     "pilot/conf/pilot_default_config_hebe.json": "b709651de9c821d841e92eba75e0f6420f109dc96afdb75ccff00b9f6c7cfb39",
+     "pilot/conf/pilot_default_config_hisense.json": "889a2e742ddacb456cfe01777458f63844d56a9ba4e1c2e4232707f99976bfde",
+     "pilot/conf/pilot_default_config_hylla.json": "4d4a555c5e089798de0c6cf4b6000bd30821943d75294f5792c7a3d2936eea79",
+     "pilot/conf/pilot_default_config_rog.json": "261c99436e8598ba1c34958f86c0f4adc301fafd2ba2a51fcaaa946730ffdcef",
+     "pilot/conf/pilot_default_config_rog_20th.json": "8c654a4e7fcdf5c0aaf0d016a05d229538be94390ec2930a4edbb935062a78c9",
+     "pilot/pilot_version.txt": "11c7ff71da4d9bf23c6cd8d22ad925d380f467539f3ad9a77f9fe0eba173e94e",
+     "pilot/resource/audio/audio_and_ec.wav": "85f6e058cf89c410db386864fa792f0b4f985a985982a98541c2ce6d63ba305b",
+     "pilot/resource/audio/camera_shutter_click.wav": "70c4c270a0102e581b86ea4d4f94d9a913a7598182182fbbe7c5d8ea0075a596",
+     "pilot/resource/audio/fail_calibrate.wav": "9019e9aca4f1b6ceeb8ea92faaf1db7a2e2459b808665cdffd702067122e46b7",
+     "pilot/resource/audio/finish_record.wav": "6b8609b719ef45bd6915b48bfb22b2f912b90cc089c00fed92e1a058c76f35e2",
+     "pilot/resource/audio/menu_appear.wav": "6e29dc016a69369813d10ebf2260e40b1af46780cb7aa6e086d024bf08e7a276",
+     "pilot/resource/audio/menu_disappear.wav": "de319a7d53103af5ee7318456f1ea30ed4f9cdeb34d49e2b8c9e3d8afab997c0",
+     "pilot/resource/audio/perfect.wav": "f090e842545bec13f9307f4c9f35188c7c0b724cf79151e6f59722ea69a3ec1e",
+     "pilot/resource/audio/pre_take_photo.wav": "b0b06f1bc0abda9865dbbf6919bc78c8bcb269d4877d44ef7b56e385a3878a9f",
+     "pilot/resource/audio/reach_limit.wav": "a21e201b2889a6502b74e076965c011a2e3971bfb12d9c99f894a98e41529d9c",
+     "pilot/resource/audio/space_mode_switch.wav": "a5addf5575c5911e5e99b417d0a15ef285ef649a6107d210fadf6289349dd3a2",
+     "pilot/resource/audio/start_record.wav": "caf05a6c58d13aadae24b7fa3c3c1ed527c7613162deeb6e554bc90eb944ec05",
+     "pilot/resource/audio/x_confirm.wav": "7103332d7cd31d5eb1b5ffb44ffbd543f65f2f2aa47b1c8ea4cea5e3c8198cff",
+     "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+     "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+     "pilot/resource/lut_3d_ai_hdr.cube": "231f7a539aeabe6b17a077ea89bb99df4f32c9d2f75f67cd389229d5a872ecaa",
+     "pilot/resource/lut_3d_movie.cube": "14658557cb04b9c3b17cea46840930350036235af567b168ecdf4cbcab4c6503",
+     "pilot/resource/osd_language.csv": "ec9bb8ff2065673a1e8f72742137f3f845363f4a04fc63e5ab2f4a7f48f36908",
+     "pilot/resource_asus/audio/audio_and_ec.wav": "85f6e058cf89c410db386864fa792f0b4f985a985982a98541c2ce6d63ba305b",
+     "pilot/resource_asus/audio/camera_shutter_click.wav": "70c4c270a0102e581b86ea4d4f94d9a913a7598182182fbbe7c5d8ea0075a596",
+     "pilot/resource_asus/audio/fail_calibrate.wav": "9019e9aca4f1b6ceeb8ea92faaf1db7a2e2459b808665cdffd702067122e46b7",
+     "pilot/resource_asus/audio/finish_record.wav": "6b8609b719ef45bd6915b48bfb22b2f912b90cc089c00fed92e1a058c76f35e2",
+     "pilot/resource_asus/audio/menu_appear.wav": "6e29dc016a69369813d10ebf2260e40b1af46780cb7aa6e086d024bf08e7a276",
+     "pilot/resource_asus/audio/menu_disappear.wav": "de319a7d53103af5ee7318456f1ea30ed4f9cdeb34d49e2b8c9e3d8afab997c0",
+     "pilot/resource_asus/audio/perfect.wav": "f090e842545bec13f9307f4c9f35188c7c0b724cf79151e6f59722ea69a3ec1e",
+     "pilot/resource_asus/audio/pre_take_photo.wav": "b0b06f1bc0abda9865dbbf6919bc78c8bcb269d4877d44ef7b56e385a3878a9f",
+     "pilot/resource_asus/audio/reach_limit.wav": "a21e201b2889a6502b74e076965c011a2e3971bfb12d9c99f894a98e41529d9c",
+     "pilot/resource_asus/audio/space_mode_switch.wav": "a5addf5575c5911e5e99b417d0a15ef285ef649a6107d210fadf6289349dd3a2",
+     "pilot/resource_asus/audio/start_record.wav": "caf05a6c58d13aadae24b7fa3c3c1ed527c7613162deeb6e554bc90eb944ec05",
+     "pilot/resource_asus/audio/x_confirm.wav": "7103332d7cd31d5eb1b5ffb44ffbd543f65f2f2aa47b1c8ea4cea5e3c8198cff",
+     "pilot/resource_asus/font/MiSans_Bold_Multi.ttf": "1953ae85600759eb3031db78823a9c2a514810a1901696a819c431597bd537e8",
+     "pilot/resource_asus/font/MiSans_Medium_Multi.ttf": "7d536893694b15e2fe209be354fd93c9e8fc65219cc023cb23b25fbf67c070b0",
+     "pilot/resource_asus/osd_language.csv": "ecfeda161dd441035f266673dfbed6769f0d859cd5942f61641081977d33f24f",
+     "pilot/xreal-build.json": "5cced7789b4195339f09a2497b5a8656a1dce2a5af3a37172ac0dbee048ca885"
+    },
+    "soc": "15.1.03.603_20260914"
+   },
+   {
+    "title": "Pilot 2.0 RU 0.7.1",
+    "manifest": "ccb266e53f58cbdf127380596305f7eb1f55bd4122455038cb9b00c836099ee0",
+    "files": {
+     "pilot/bin/libavcodec.so.60": "8fdb899707b8bd3b06e80d52ff179869567c19bfc32c46b72690cb2e8b553f9f",
+     "pilot/bin/libavdevice.so.60": "228f2fd41b4623b61adb2dcba826a6e0129d5303ceb96d51c24647f471387a3e",
+     "pilot/bin/libavfilter.so.9": "477ce05ef80bf44d755349cef7074ba8fe34e62f0d281e4f19bc1d585623c7e5",
+     "pilot/bin/libavformat.so.60": "3c65240d4ba6992d422a79dc1e543633a9334e7819b3c824d9e683836b9483c8",
+     "pilot/bin/libavutil.so.58": "6921fb0e4b92d4c602d35f1159c4bc1eba6ddcc2080e9936de05bbc528c1ca57",
+     "pilot/bin/libnr_driver.so": "00d4a71eec1d838819ee4b6b90fc264f9a536b5829d5f906a5a50b52371aa9a2",
+     "pilot/bin/libnr_flinger.so": "10685eae80bd32fb761a73c54483ef9cd8c6e5806f147c41345fd56e4d0a3bb4",
+     "pilot/bin/libnr_hand_tracking.so": "7bb524566d5ff87f3d6b0e534bc727785dcc5469c2d13a775a9b97d01c87e4fb",
+     "pilot/bin/libnr_image_post_processor.so": "364619613bf0648a886d4c7a96c386ac364e72de06353657c1b342f014e90f72",
+     "pilot/bin/libnr_mono_depth.so": "9816965822b2a3b87076b04ac92e53d5366030479c104395d3c9b0b04ce41a5d",
+     "pilot/bin/libnr_osd.so": "6f78e7267086aeacf118037c0288de8a9f8dbb23389d3cc6e12459f48cb28bb0",
+     "pilot/bin/libnr_perception.so": "ee16f1ba6885e170e7ddaadd03e5d09856eee273a3f752291f682bc57637fead",
+     "pilot/bin/libnr_util.so": "fdf65e492004a726eb14fc653c16fcdc92079dd444f98308def166f84954743c",
+     "pilot/bin/libswresample.so.4": "da7f98b6e791b5563e5fecf39c2ff1a597d906623621579cb3e0a403bb0440cd",
+     "pilot/bin/libswscale.so.7": "f82969698efb89d82cbbb0e28d7e5dea4800ef46d6f3d89c234b9b59636ef94b",
+     "pilot/bin/libxr_codec.so": "63616edaa49954a2154de5468bdb3eae0256665e9eefd4b9fc4d79841f795e5b",
+     "pilot/bin/libxreal_cpu_adapter.so": "42c6113021e3f824d7b45e95caf868e1af0bef0107599618103b09d2f23df972",
+     "pilot/bin/libxreal_onepro_mesh.so": "ce310b124ab82b909ef4b3a8264a6ba3c0b05a724a21bf6ebd8492f022d99e3d",
+     "pilot/bin/libxrlinux_codec.so": "de1be57992f86e5b732a2e3d570bf31a8c8c69c600cd534afd5b00c5a2353c38",
+     "pilot/bin/pilot": "dc024c365e043c06db55109a338f15a4ed5de3449a8149cfa08f7ecf0bfd9fb5",
+     "pilot/bin/pilot_shell_agent": "9d638435e05727929d4ead6da1326721f48d86ca4105ae31a1b99ca607de38cb",
+     "pilot/bin/pilot_usb_driver": "7c349b97f0fe5c882fc83d332d90fd5ac95ebf204f41759803b0cf543fbac223",
+     "pilot/conf/aura_headset_config.bin": "14a4ded4ff38adf33abfa77611df39007699e9ba8ec6f6eae053abc80d73e85c",
+     "pilot/conf/ec_cfg.json": "4ae0dfe5d3db5c211516995d5a6d78d7e67a54357eb74c1419312662b606fd93",
+     "pilot/conf/glasses_config_dummy.json": "21cfee1ec80815729a94e7cac4d225d3348dc26892b71bf496c1f624fb22c3aa",
+     "pilot/conf/pilot_default_config.json": "e9c6ad347fc8e50d8fbd2b4f8da555d0a5bb9f2f4cd77a8e43cdd50d29e32060",
+     "pilot/conf/pilot_default_config_gf.json": "54fcb80dad51b39d75aad06c8dae6818f22f7ee3923c23b2131d9781de445a26",
+     "pilot/conf/pilot_default_config_gina.json": "814696380bd7f0c4d4e6a8e46f3252f781579471f579329353715878e8d39585",
+     "pilot/conf/pilot_default_config_gs.json": "46a4a69f9fdb06f787bc812715361a7aefa9f6c34494fd3c48184243a2d984da",
+     "pilot/conf/pilot_default_config_hebe.json": "b709651de9c821d841e92eba75e0f6420f109dc96afdb75ccff00b9f6c7cfb39",
+     "pilot/conf/pilot_default_config_hisense.json": "889a2e742ddacb456cfe01777458f63844d56a9ba4e1c2e4232707f99976bfde",
+     "pilot/conf/pilot_default_config_hylla.json": "4d4a555c5e089798de0c6cf4b6000bd30821943d75294f5792c7a3d2936eea79",
+     "pilot/conf/pilot_default_config_rog.json": "261c99436e8598ba1c34958f86c0f4adc301fafd2ba2a51fcaaa946730ffdcef",
+     "pilot/conf/pilot_default_config_rog_20th.json": "8c654a4e7fcdf5c0aaf0d016a05d229538be94390ec2930a4edbb935062a78c9",
+     "pilot/pilot_version.txt": "11c7ff71da4d9bf23c6cd8d22ad925d380f467539f3ad9a77f9fe0eba173e94e",
+     "pilot/resource/audio/audio_and_ec.wav": "85f6e058cf89c410db386864fa792f0b4f985a985982a98541c2ce6d63ba305b",
+     "pilot/resource/audio/camera_shutter_click.wav": "70c4c270a0102e581b86ea4d4f94d9a913a7598182182fbbe7c5d8ea0075a596",
+     "pilot/resource/audio/fail_calibrate.wav": "9019e9aca4f1b6ceeb8ea92faaf1db7a2e2459b808665cdffd702067122e46b7",
+     "pilot/resource/audio/finish_record.wav": "6b8609b719ef45bd6915b48bfb22b2f912b90cc089c00fed92e1a058c76f35e2",
+     "pilot/resource/audio/menu_appear.wav": "6e29dc016a69369813d10ebf2260e40b1af46780cb7aa6e086d024bf08e7a276",
+     "pilot/resource/audio/menu_disappear.wav": "de319a7d53103af5ee7318456f1ea30ed4f9cdeb34d49e2b8c9e3d8afab997c0",
+     "pilot/resource/audio/perfect.wav": "f090e842545bec13f9307f4c9f35188c7c0b724cf79151e6f59722ea69a3ec1e",
+     "pilot/resource/audio/pre_take_photo.wav": "b0b06f1bc0abda9865dbbf6919bc78c8bcb269d4877d44ef7b56e385a3878a9f",
+     "pilot/resource/audio/reach_limit.wav": "a21e201b2889a6502b74e076965c011a2e3971bfb12d9c99f894a98e41529d9c",
+     "pilot/resource/audio/space_mode_switch.wav": "a5addf5575c5911e5e99b417d0a15ef285ef649a6107d210fadf6289349dd3a2",
+     "pilot/resource/audio/start_record.wav": "caf05a6c58d13aadae24b7fa3c3c1ed527c7613162deeb6e554bc90eb944ec05",
+     "pilot/resource/audio/x_confirm.wav": "7103332d7cd31d5eb1b5ffb44ffbd543f65f2f2aa47b1c8ea4cea5e3c8198cff",
+     "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+     "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+     "pilot/resource/lut_3d_ai_hdr.cube": "231f7a539aeabe6b17a077ea89bb99df4f32c9d2f75f67cd389229d5a872ecaa",
+     "pilot/resource/lut_3d_movie.cube": "14658557cb04b9c3b17cea46840930350036235af567b168ecdf4cbcab4c6503",
+     "pilot/resource/osd_language.csv": "ec9bb8ff2065673a1e8f72742137f3f845363f4a04fc63e5ab2f4a7f48f36908",
+     "pilot/xreal-build.json": "7471d9e8b9a815dfe01ee2cff0d901f9a5c995ac2fa7f91d27b9e577d76818c4"
+    },
+    "soc": "15.1.03.603_20260914"
+   },
+   {
+    "title": "Pilot 2.0 RU · 714 · Тест",
+    "manifest": "4bd35cba81e56dd4e0810e5e1eb4b041f1647c8b8c82cd5dc39e66b54aa5e9a4",
+    "files": {
+     "pilot/bin/libavcodec.so.60": "8fdb899707b8bd3b06e80d52ff179869567c19bfc32c46b72690cb2e8b553f9f",
+     "pilot/bin/libavdevice.so.60": "228f2fd41b4623b61adb2dcba826a6e0129d5303ceb96d51c24647f471387a3e",
+     "pilot/bin/libavfilter.so.9": "477ce05ef80bf44d755349cef7074ba8fe34e62f0d281e4f19bc1d585623c7e5",
+     "pilot/bin/libavformat.so.60": "3c65240d4ba6992d422a79dc1e543633a9334e7819b3c824d9e683836b9483c8",
+     "pilot/bin/libavutil.so.58": "6921fb0e4b92d4c602d35f1159c4bc1eba6ddcc2080e9936de05bbc528c1ca57",
+     "pilot/bin/libnr_driver.so": "00d4a71eec1d838819ee4b6b90fc264f9a536b5829d5f906a5a50b52371aa9a2",
+     "pilot/bin/libnr_flinger.so": "10685eae80bd32fb761a73c54483ef9cd8c6e5806f147c41345fd56e4d0a3bb4",
+     "pilot/bin/libnr_hand_tracking.so": "7bb524566d5ff87f3d6b0e534bc727785dcc5469c2d13a775a9b97d01c87e4fb",
+     "pilot/bin/libnr_image_post_processor.so": "364619613bf0648a886d4c7a96c386ac364e72de06353657c1b342f014e90f72",
+     "pilot/bin/libnr_mono_depth.so": "9816965822b2a3b87076b04ac92e53d5366030479c104395d3c9b0b04ce41a5d",
+     "pilot/bin/libnr_osd.so": "19dfd5dbe0d5007ccec0ee8b1913eae23b0124a1e995e3524996b41f7b891912",
+     "pilot/bin/libnr_osd_asus.so": "31aa09bfad3cfcc1f459525b3c1d708fe96a90f2fc4aecfd05bc065b5e5f1460",
+     "pilot/bin/libnr_osd_asus_20th.so": "a2ce5613bd825ada36f620cd5d82183586f1c793d236e71fd0ef190d0c6c014d",
+     "pilot/bin/libnr_perception.so": "ee16f1ba6885e170e7ddaadd03e5d09856eee273a3f752291f682bc57637fead",
+     "pilot/bin/libnr_util.so": "fdf65e492004a726eb14fc653c16fcdc92079dd444f98308def166f84954743c",
+     "pilot/bin/libswresample.so.4": "da7f98b6e791b5563e5fecf39c2ff1a597d906623621579cb3e0a403bb0440cd",
+     "pilot/bin/libswscale.so.7": "f82969698efb89d82cbbb0e28d7e5dea4800ef46d6f3d89c234b9b59636ef94b",
+     "pilot/bin/libxr_codec.so": "63616edaa49954a2154de5468bdb3eae0256665e9eefd4b9fc4d79841f795e5b",
+     "pilot/bin/libxreal_cpu_adapter.so": "4409b0d4f944798035ede5d6ae184336e88c27dd835a537315d60bf321510dd5",
+     "pilot/bin/libxreal_onepro_mesh.so": "ce310b124ab82b909ef4b3a8264a6ba3c0b05a724a21bf6ebd8492f022d99e3d",
+     "pilot/bin/libxrlinux_codec.so": "de1be57992f86e5b732a2e3d570bf31a8c8c69c600cd534afd5b00c5a2353c38",
+     "pilot/bin/pilot": "dc024c365e043c06db55109a338f15a4ed5de3449a8149cfa08f7ecf0bfd9fb5",
+     "pilot/bin/pilot_shell_agent": "9d638435e05727929d4ead6da1326721f48d86ca4105ae31a1b99ca607de38cb",
+     "pilot/bin/pilot_usb_driver": "7c349b97f0fe5c882fc83d332d90fd5ac95ebf204f41759803b0cf543fbac223",
+     "pilot/conf/aura_headset_config.bin": "14a4ded4ff38adf33abfa77611df39007699e9ba8ec6f6eae053abc80d73e85c",
+     "pilot/conf/ec_cfg.json": "4ae0dfe5d3db5c211516995d5a6d78d7e67a54357eb74c1419312662b606fd93",
+     "pilot/conf/glasses_config_dummy.json": "21cfee1ec80815729a94e7cac4d225d3348dc26892b71bf496c1f624fb22c3aa",
+     "pilot/conf/pilot_default_config.json": "0a22ec43c26ef7fb9b79ba8758b07791280b5184e293b721e10d079e60038dd7",
+     "pilot/conf/pilot_default_config_gf.json": "54fcb80dad51b39d75aad06c8dae6818f22f7ee3923c23b2131d9781de445a26",
+     "pilot/conf/pilot_default_config_gina.json": "bcb470df20374d9641746babf56dd5008d92b1119b14c301e47ef315725cebb8",
+     "pilot/conf/pilot_default_config_gs.json": "46a4a69f9fdb06f787bc812715361a7aefa9f6c34494fd3c48184243a2d984da",
+     "pilot/conf/pilot_default_config_hebe.json": "b709651de9c821d841e92eba75e0f6420f109dc96afdb75ccff00b9f6c7cfb39",
+     "pilot/conf/pilot_default_config_hisense.json": "889a2e742ddacb456cfe01777458f63844d56a9ba4e1c2e4232707f99976bfde",
+     "pilot/conf/pilot_default_config_hylla.json": "4d4a555c5e089798de0c6cf4b6000bd30821943d75294f5792c7a3d2936eea79",
+     "pilot/conf/pilot_default_config_rog.json": "261c99436e8598ba1c34958f86c0f4adc301fafd2ba2a51fcaaa946730ffdcef",
+     "pilot/conf/pilot_default_config_rog_20th.json": "8c654a4e7fcdf5c0aaf0d016a05d229538be94390ec2930a4edbb935062a78c9",
+     "pilot/pilot_version.txt": "11c7ff71da4d9bf23c6cd8d22ad925d380f467539f3ad9a77f9fe0eba173e94e",
+     "pilot/resource/audio/audio_and_ec.wav": "85f6e058cf89c410db386864fa792f0b4f985a985982a98541c2ce6d63ba305b",
+     "pilot/resource/audio/camera_shutter_click.wav": "70c4c270a0102e581b86ea4d4f94d9a913a7598182182fbbe7c5d8ea0075a596",
+     "pilot/resource/audio/fail_calibrate.wav": "9019e9aca4f1b6ceeb8ea92faaf1db7a2e2459b808665cdffd702067122e46b7",
+     "pilot/resource/audio/finish_record.wav": "6b8609b719ef45bd6915b48bfb22b2f912b90cc089c00fed92e1a058c76f35e2",
+     "pilot/resource/audio/menu_appear.wav": "6e29dc016a69369813d10ebf2260e40b1af46780cb7aa6e086d024bf08e7a276",
+     "pilot/resource/audio/menu_disappear.wav": "de319a7d53103af5ee7318456f1ea30ed4f9cdeb34d49e2b8c9e3d8afab997c0",
+     "pilot/resource/audio/perfect.wav": "f090e842545bec13f9307f4c9f35188c7c0b724cf79151e6f59722ea69a3ec1e",
+     "pilot/resource/audio/pre_take_photo.wav": "b0b06f1bc0abda9865dbbf6919bc78c8bcb269d4877d44ef7b56e385a3878a9f",
+     "pilot/resource/audio/reach_limit.wav": "a21e201b2889a6502b74e076965c011a2e3971bfb12d9c99f894a98e41529d9c",
+     "pilot/resource/audio/space_mode_switch.wav": "a5addf5575c5911e5e99b417d0a15ef285ef649a6107d210fadf6289349dd3a2",
+     "pilot/resource/audio/start_record.wav": "caf05a6c58d13aadae24b7fa3c3c1ed527c7613162deeb6e554bc90eb944ec05",
+     "pilot/resource/audio/x_confirm.wav": "7103332d7cd31d5eb1b5ffb44ffbd543f65f2f2aa47b1c8ea4cea5e3c8198cff",
+     "pilot/resource/font/MiSans_Bold_Multi.ttf": "36834558140888c52a9eba9b6e4c5e52cff8c769f437639993d1e8b5d1ab9422",
+     "pilot/resource/font/MiSans_Medium_Multi.ttf": "5ae098d8728915bec5ccc3c7b460eeb3b5a382c8f781b550dd44cb9f0f951b2e",
+     "pilot/resource/lut_3d_ai_hdr.cube": "231f7a539aeabe6b17a077ea89bb99df4f32c9d2f75f67cd389229d5a872ecaa",
+     "pilot/resource/lut_3d_movie.cube": "14658557cb04b9c3b17cea46840930350036235af567b168ecdf4cbcab4c6503",
+     "pilot/resource/osd_language.csv": "3780643a61c7643a258efd258bede36b01128eb040dde15ab43a6a52b19b20a5",
+     "pilot/resource_asus/audio/audio_and_ec.wav": "85f6e058cf89c410db386864fa792f0b4f985a985982a98541c2ce6d63ba305b",
+     "pilot/resource_asus/audio/camera_shutter_click.wav": "70c4c270a0102e581b86ea4d4f94d9a913a7598182182fbbe7c5d8ea0075a596",
+     "pilot/resource_asus/audio/fail_calibrate.wav": "9019e9aca4f1b6ceeb8ea92faaf1db7a2e2459b808665cdffd702067122e46b7",
+     "pilot/resource_asus/audio/finish_record.wav": "6b8609b719ef45bd6915b48bfb22b2f912b90cc089c00fed92e1a058c76f35e2",
+     "pilot/resource_asus/audio/menu_appear.wav": "6e29dc016a69369813d10ebf2260e40b1af46780cb7aa6e086d024bf08e7a276",
+     "pilot/resource_asus/audio/menu_disappear.wav": "de319a7d53103af5ee7318456f1ea30ed4f9cdeb34d49e2b8c9e3d8afab997c0",
+     "pilot/resource_asus/audio/perfect.wav": "f090e842545bec13f9307f4c9f35188c7c0b724cf79151e6f59722ea69a3ec1e",
+     "pilot/resource_asus/audio/pre_take_photo.wav": "b0b06f1bc0abda9865dbbf6919bc78c8bcb269d4877d44ef7b56e385a3878a9f",
+     "pilot/resource_asus/audio/reach_limit.wav": "a21e201b2889a6502b74e076965c011a2e3971bfb12d9c99f894a98e41529d9c",
+     "pilot/resource_asus/audio/space_mode_switch.wav": "a5addf5575c5911e5e99b417d0a15ef285ef649a6107d210fadf6289349dd3a2",
+     "pilot/resource_asus/audio/start_record.wav": "caf05a6c58d13aadae24b7fa3c3c1ed527c7613162deeb6e554bc90eb944ec05",
+     "pilot/resource_asus/audio/x_confirm.wav": "7103332d7cd31d5eb1b5ffb44ffbd543f65f2f2aa47b1c8ea4cea5e3c8198cff",
+     "pilot/resource_asus/font/MiSans_Bold_Multi.ttf": "1953ae85600759eb3031db78823a9c2a514810a1901696a819c431597bd537e8",
+     "pilot/resource_asus/font/MiSans_Medium_Multi.ttf": "7d536893694b15e2fe209be354fd93c9e8fc65219cc023cb23b25fbf67c070b0",
+     "pilot/resource_asus/osd_language.csv": "ecfeda161dd441035f266673dfbed6769f0d859cd5942f61641081977d33f24f",
+     "pilot/xreal-build.json": "2545474788138083f2fac79fd1bba7042f7e9b75ae973ce4535744183fc527bb"
+    },
+    "soc": "15.1.03.714_20261119"
+   }
+  ],
+  "abi": {
+   "/usr/lib/libhal_sys.so": "bd94123361b8941d4b5bc81c78737820c54e0336c8e92be0bdd202b74f13bef0",
+   "/lib/libpthread-2.25.so": "a926697f4380f782a859c670ff5372c490d8ba6c9b67c4f79553f53a71ef7e20",
+   "/lib/libc-2.25.so": "9e17e7a1f88f7fd5767606dd9f75dd8e457599b2a02d9195155912ee87970db5",
+   "/usr/lib/libmpi_npu.so": "57b9614a98cca727f1ce07b2eff93dde9c6e5793ad0b5e07a6a2e79c3830e19c",
+   "/usr/lib/libmpi_dsp.so": "f216ca134d631d8a62fd0859c8c3a92f379a0f84a2cf107dfafb02a4459d43e5"
+  },
+  "dl": "d9c4fd4bbf21b3f5db5b8ed61eb2f7aaf98a06dba15e881e1058e64755d9f64f",
+  "lab": {
+   "pilot": "2.0.0.20260920102250",
+   "manifest": "4bd35cba81e56dd4e0810e5e1eb4b041f1647c8b8c82cd5dc39e66b54aa5e9a4",
+   "build": "2545474788138083f2fac79fd1bba7042f7e9b75ae973ce4535744183fc527bb",
+   "sku": "X1112010",
+   "dsp": "15.A.01.103_20260710"
+  }
+ },
+ "dump": [
+  "/usrdata/pilot/checksums.sha256",
+  "/usrdata/pilot/pilot_version.txt",
+  "/proc/version",
+  "/proc/cpuinfo",
+  "/proc/mounts",
+  "/proc/partitions",
+  "/proc/mtd",
+  "/proc/media-mem",
+  "/proc/modules",
+  "/etc/os-release",
+  "/system/build.prop",
+  "/vendor/build.prop",
+  "/vendor/firmware/",
+  "/lib/firmware/",
+  "/usr/lib/firmware/",
+  "/mnt/",
+  "/usrdata/pilot/resource/",
+  "/usr/lib/",
+  "/vendor/lib64/",
+  "/usr/lib/libhal_dsp.so",
+  "/usr/lib/libhal_npu.so",
+  "/usr/lib/libmpi_dsp.so",
+  "/usr/lib/libmpi_npu.so",
+  "/usr/lib/libhal_sys.so",
+  "/usr/lib/libmpp_service.so",
+  "/usr/lib/librknn_runtime.so",
+  "/usr/lib/librknnrt.so",
+  "/vendor/lib64/librknn_runtime.so",
+  "/mnt/ceva_ls.bin",
+  "/lib/libpthread-2.25.so",
+  "/lib/libc-2.25.so"
+ ]
+}
