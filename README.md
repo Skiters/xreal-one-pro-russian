@@ -1,57 +1,49 @@
-# XREAL One Pro, One и 1S: открепляемый широкий экран, Liquid Glass и русский язык
+**English** · [Русский](README.ru.md) · [简体中文](docs/lang/README.zh.md) · [日本語](docs/lang/README.ja.md) · [한국어](docs/lang/README.ko.md) · [Deutsch](docs/lang/README.de.md) · [Français](docs/lang/README.fr.md) · [Español](docs/lang/README.es.md) · [Italiano](docs/lang/README.it.md) · [Polski](docs/lang/README.pl.md) · [Čeština](docs/lang/README.cs.md)
 
-**Версия 0.9.9.9 · Pilot 2.1 · система 714**
+# XREAL One, One Pro and 1S: unpinned 21:9 ultrawide and a smooth animated menu
 
-Модификация прошивки очков XREAL. Она открепляет экран 21:9, заменяет меню на новое в стиле Liquid Glass и добавляет русский язык отдельным пунктом. Всё работает в самих очках, Mac нужен только для установки.
+**Version 0.9.9.9 · Pilot 2.1 · system 714**
 
-![Страница 21:9 с кнопками «Закрепить» и «Открепить»](docs/images/ultrawide.png)
+A firmware mod for XREAL glasses. It lets the 21:9 screen follow your head and replaces the menu with an animated Liquid Glass one. Everything runs on the glasses; a Mac is needed only to install it.
 
-## Скачать
+**[Download: XREAL Updater 1.0.1 with the firmware for all models (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.0.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
-**[XREAL Updater 1.0.1 с Liquid Glass 0.9.9.9 для всех моделей (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.0.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+## What's new
 
-| Очки | Файл на диске |
+- **Unpinned 21:9.** Stock firmware can only anchor the ultrawide screen in space. Here the 2560×1080 screen can move with your head. Switch in the menu, or with a short press of X.
+- **Smooth animations.** The highlight glides between items and only the changed areas are redrawn. In an intermediate build on One Pro an average menu frame took 10–13 ms instead of 84–98 ms.
+- **Liquid Glass menu.** Nine sections, a quick panel and glass that refracts the live video. The glass can be turned off.
+- **Screen shape.** Flat or five levels of curve.
+- **AI HDR switch** in the menu on One Pro and One, for 16:9 at 60 or 90 Hz.
+- **Refresh test** showing how many frames per second the glasses receive.
+
+XREAL's own menu items appear in your chosen language; the new labels are in English. The new menu and its animations are drawn for Latin-script languages. With Chinese, Japanese or Korean selected the original menu is shown. The Thai language is not available in this firmware.
+
+## Which file
+
+| Glasses | File on the disk image |
 |---|---|
 | **One Pro X1112010** | `OnePro-2.1-Liquid-Glass-099.9.bin` |
-| **One, 1S и One Pro X1112011** | `XREAL-One-1S-Liquid-Glass-0.9.9.9.bin` |
+| **One, 1S and One Pro X1112011** | `XREAL-One-1S-Liquid-Glass-0.9.9.9.bin` |
 
-Программа полностью написана на Swift. Прежние выпуски остаются доступны: [0.9.9.9 для One Pro X1112010](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.9) и [0.9.9.8 для остальных моделей](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.8-one-1s-untested).
+Requirements: system **15.1.03.714_20261119**, Pilot 2.1 (stock or Liquid Glass) and a Mac with macOS 12 or later. Windows and Linux installers are planned for early January 2027. On 1S the AI HDR switch stays stock, the glass is static at a 1920×1200 input, and only 21:9 can be unpinned.
 
-Нужны система **15.1.03.714_20261119**, Pilot 2.1 (заводской или с Liquid Glass) и Mac с macOS 12 или новее. Установщики для Windows и Linux выйдут в начале января 2027 года. Для системы 603 есть [прежние сборки](docs/SYSTEM-603.md), на 714 их ставить нельзя.
+## Installation
 
-> Сборки экспериментальные. Вернуть оригинал можно через сайт обновления XREAL. За три месяца проекта не было известно ни одного случая, чтобы после прошивки очки перестали определяться по USB.
+The installer interface is in Russian, so the buttons are shown below as they appear on screen.
 
-## Что нового
+1. Open the DMG and connect the glasses with a USB-C data cable.
+2. Click «Скачать оригинал XREAL OTA» (download the original XREAL firmware) and keep that file for going back.
+3. Click «Выбрать файл…» (choose file) and pick the file for your model.
+4. Click «Установить 0.9.9.9» (install) and keep the cable connected until the check finishes.
+5. In the glasses press X twice, then open the format page → UltraWide → 21:9 → Follow.
 
-- **Широкий экран можно открепить.** В заводской прошивке 21:9 только закреплён в пространстве. Здесь экран 2560×1080 может двигаться вместе с головой. Переключение в меню или коротким нажатием X.
-- **Меню в стиле Liquid Glass.** Девять разделов, быстрая панель и стекло, которое преломляет видео в реальном времени. Стекло можно выключить.
-- **Быстрое меню (0.9.9.9).** Перерисовываются только изменившиеся участки, выделение плавно скользит между строками. На промежуточной сборке средний кадр меню на One Pro X1112010 занимал 10–13 мс вместо 84–98.
-- **Русский язык отдельным пунктом.** Польский больше не заменяется. Из-за предела в 11 языков убран тайский.
-- **Форма широкого экрана.** Плоская или пять степеней изгиба.
-- **AI HDR** в меню One Pro и One для 16:9 при 60 или 90 Гц.
-- **Тест частоты** показывает, сколько кадров в секунду получают очки.
+**Going back:** choose the original file and click «Восстановить оригинал» (restore original), or use the XREAL update website.
 
-| Главное меню | Быстрая панель |
-|---|---|
-| ![Главное меню](docs/images/menu.png) | ![Быстрая панель](docs/images/quick-panel.png) |
+> This is an experimental, unofficial mod, not affiliated with XREAL. You install it at your own risk. Not supported: HDR10 input, 21:9 at 120 Hz, 240 Hz.
 
-*Снимки сделаны на компьютере из кода 0.9.9.8. Через линзы цвета и яркость будут другими.*
+## More
 
-## Установка
+[Detailed notes (in Russian)](docs/LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.9-all) · [Installer source code](mac/README.md) · [Report a problem](https://github.com/Skiters/xreal-one-pro-russian/issues/new)
 
-1. Скачайте DMG и подключите очки кабелем USB-C с передачей данных.
-2. Нажмите «Скачать оригинал XREAL OTA» и сохраните заводской Pilot для возврата.
-3. Нажмите «Выбрать файл…», откройте BIN для своей модели из таблицы выше и установите его. Не отключайте кабель до конца проверки.
-4. Для широкого экрана дважды нажмите X и откройте «Формат» → «Ультраширокий режим» → «21:9» → «Открепить».
-
-[Подробное описание, отличия по моделям и возврат](docs/LIQUID-GLASS.md)
-
-**Если возникла ошибка,** переподключите очки, выберите тот же BIN и нажмите «Проверить без записи». Не повторяйте установку вслепую. В [обращении](https://github.com/Skiters/xreal-one-pro-russian/issues/new) укажите модель, SKU, источник видео и приложите отчёт из раздела «Диагностика».
-
-## Благодарности
-
-Владелец [форка проекта](https://github.com/davnozdu/xreal-one-pro-russian): [@davnozdu](https://github.com/davnozdu). В форке нашли паузу между полосами отрисовки меню (`display_buffer_render_interval_ms`) и [убрали её](https://github.com/davnozdu/xreal-one-pro-russian/blob/perf/upstream-hardening/firmware/perf_build.py). Мы используем эту находку в Liquid Glass. Там же раннюю сборку проверили на One Pro X1112011 ([PR №1](https://github.com/Skiters/xreal-one-pro-russian/pull/1)). Другого кода из форка в прошивке нет.
-
-## Документация
-
-[Liquid Glass 0.9.9.9](docs/LIQUID-GLASS.md) · [Сборки для системы 603](docs/SYSTEM-603.md) · [Дамп для других моделей XREAL](installer/DUMP-README.md) · [Исходники установщика для Mac](mac/README.md)
+Thanks to [@davnozdu](https://github.com/davnozdu) for finding the pause between menu drawing bands in their [fork](https://github.com/davnozdu/xreal-one-pro-russian); we use that fix.

@@ -3,6 +3,7 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/README.ru.md
 !/installer/
 !/mac/
 /mac/build/

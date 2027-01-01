@@ -140,4 +140,4 @@
 
 Исходники установщика для Mac лежат в [`mac/`](../mac/README.md). Исходники прошивки Liquid Glass пока не добавлены: код в `firmware/` и `installer/` относится к сборкам для системы 603.
 
-Паузу между полосами отрисовки меню нашли в [форке проекта](https://github.com/davnozdu/xreal-one-pro-russian), его владелец [@davnozdu](https://github.com/davnozdu). [Подробнее о вкладе форка](../README.md#благодарности).
+Паузу между полосами отрисовки меню нашли в [форке проекта](https://github.com/davnozdu/xreal-one-pro-russian), его владелец [@davnozdu](https://github.com/davnozdu). [Подробнее о вкладе форка](../README.ru.md#благодарности).
