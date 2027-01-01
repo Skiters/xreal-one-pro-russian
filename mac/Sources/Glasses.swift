@@ -41,8 +41,8 @@ enum Frame {
         let d = raw.starts(with: [0, 0xfd]) ? Array(raw.dropFirst()) : raw
         guard d.count >= 23, d[0] == 0xfd, d.u16(15) == command else { return nil }
         let n = d.u16(5)
-        guard n >= 18, n + 5 <= d.count else { throw Failure("Неверная длина ответа очков.") }
-        guard Int(d[5..<5+n].withUnsafeBytes { crc($0) }) == d.u32(1) else { throw Failure("Неверная контрольная сумма ответа очков.") }
+        guard n >= 18, n + 5 <= d.count else { throw Failure(tr("Неверная длина ответа очков.")) }
+        guard Int(d[5..<5+n].withUnsafeBytes { crc($0) }) == d.u32(1) else { throw Failure(tr("Неверная контрольная сумма ответа очков.")) }
         return Reply(status: Int(d[22]), payload: Array(d[23..<5+n]))
     }
 }
@@ -59,13 +59,13 @@ class Link {
     func close() {}
 
     final func query(_ c: Command, _ payload: [UInt8] = [], timeout: Double = 16) throws -> Reply {
-        guard writing || !c.writes else { throw Failure("Команда записи запрещена при чтении.") }
+        guard writing || !c.writes else { throw Failure(tr("Команда записи запрещена при чтении.")) }
         return try exchange(c.rawValue, payload, timeout)
     }
     @discardableResult
     final func checked(_ c: Command, _ payload: [UInt8] = [], timeout: Double = 16) throws -> [UInt8] {
         let r = try query(c, payload, timeout: timeout)
-        guard r.status == 0 else { throw Failure("Очки отклонили команду \(c.rawValue): код \(r.status).") }
+        guard r.status == 0 else { throw Failure(tr("Очки отклонили команду %1: код %2.", "\(c.rawValue)", "\(r.status)")) }
         return r.payload
     }
     final func text(_ c: Command, _ payload: [UInt8] = []) throws -> String { Link.string(try checked(c, payload)) }
@@ -89,16 +89,16 @@ class Link {
         var data = [UInt8](), problem: Error?
         do {
             if start.payload.count >= 8 {
-                guard start.payload.u32(4) <= limit else { throw Failure("Файл на очках больше допустимого.") }
+                guard start.payload.u32(4) <= limit else { throw Failure(tr("Файл на очках больше допустимого.")) }
                 data.reserveCapacity(start.payload.u32(4))
             }
             let deadline = Date(timeIntervalSinceNow: max(45, Double(limit) / 20000))
             while true {
-                guard Date() < deadline else { throw LinkError("Чтение файла с очков заняло слишком много времени.") }
+                guard Date() < deadline else { throw LinkError(tr("Чтение файла с очков заняло слишком много времени.")) }
                 let part = try query(.exportPart, timeout: 4)
-                guard part.status == 0 || part.status == 250 else { throw LinkError("Чтение файла прервано: код \(part.status).") }
+                guard part.status == 0 || part.status == 250 else { throw LinkError(tr("Чтение файла прервано: код %1.", "\(part.status)")) }
                 data += part.payload
-                guard data.count <= limit else { throw Failure("Файл на очках больше допустимого.") }
+                guard data.count <= limit else { throw Failure(tr("Файл на очках больше допустимого.")) }
                 if part.status == 0 { break }
             }
         } catch { problem = error }
@@ -111,10 +111,10 @@ class Link {
     /// One file, out of its ZIP.
     final func file(_ path: String, limit: Int = Limit.file) throws -> [UInt8] {
         let r = try export(path, limit: limit)
-        guard r.start == 0, r.finish == 0 else { throw Failure("Не удалось прочитать файл с очков: " + path) }
+        guard r.start == 0, r.finish == 0 else { throw Failure(tr("Не удалось прочитать файл с очков: ") + path) }
         let archive = try Archive(r.data), name = String(path.split(separator: "/").last!)
         let found = archive.files.filter { $0.base == name }
-        guard found.count == 1, found[0].size <= limit else { throw Failure("Неожиданный ответ при чтении " + path) }
+        guard found.count == 1, found[0].size <= limit else { throw Failure(tr("Неожиданный ответ при чтении ") + path) }
         return try archive.read(found[0])
     }
 }
@@ -140,10 +140,10 @@ struct USB: Bus {
         }.sorted { $0.id < $1.id }
     }
     func open(_ g: Glasses, writing: Bool) throws -> Link {
-        guard let now = list().first(where: { $0.id == g.id }), let entry = UInt64(g.id, radix: 16) else { throw LinkError("Выбранные очки отключены. Подключите их и обновите список.") }
-        guard now == g else { throw Failure("Подключены другие очки. Выберите очки заново.") }
+        guard let now = list().first(where: { $0.id == g.id }), let entry = UInt64(g.id, radix: 16) else { throw LinkError(tr("Выбранные очки отключены. Подключите их и обновите список.")) }
+        guard now == g else { throw Failure(tr("Подключены другие очки. Выберите очки заново.")) }
         let service = IOServiceGetMatchingService(kIOMainPortDefault, IORegistryEntryIDMatching(entry))
-        guard service != 0 else { throw LinkError("Очки отключились.") }
+        guard service != 0 else { throw LinkError(tr("Очки отключились.")) }
         defer { IOObjectRelease(service) }
         return try HIDLink(g, service, writing: writing)
     }
@@ -160,7 +160,7 @@ final class HIDLink: Link {
     private static let mode = CFRunLoopMode("local.xreal.hid" as CFString)
 
     init(_ g: Glasses, _ service: io_service_t, writing: Bool) throws {
-        guard let d = IOHIDDeviceCreate(kCFAllocatorDefault, service) else { throw LinkError("Не удалось открыть очки.") }
+        guard let d = IOHIDDeviceCreate(kCFAllocatorDefault, service) else { throw LinkError(tr("Не удалось открыть очки.")) }
         device = d
         size = max(2048, IOHIDDeviceGetProperty(d, kIOHIDMaxInputReportSizeKey as CFString) as? Int ?? 0)
         buffer = .allocate(capacity: size)
@@ -169,7 +169,7 @@ final class HIDLink: Link {
         let code = IOHIDDeviceOpen(d, IOOptionBits(kIOHIDOptionsTypeSeizeDevice))
         guard code == kIOReturnSuccess else {
             closed = true; buffer.deallocate()
-            throw LinkError("Очки заняты другой программой. Закройте страницу обновления XREAL. Код \(String(UInt32(bitPattern: code), radix: 16)).")
+            throw LinkError(tr("Очки заняты другой программой. Закройте страницу обновления XREAL. Код %1.", "\(String(UInt32(bitPattern: code), radix: 16))"))
         }
         let me = Unmanaged.passUnretained(self).toOpaque()
         IOHIDDeviceRegisterInputReportCallback(d, buffer, size, { me, _, _, _, _, bytes, n in
@@ -179,17 +179,17 @@ final class HIDLink: Link {
         IOHIDDeviceScheduleWithRunLoop(d, loop, HIDLink.mode.rawValue)
     }
     override func exchange(_ command: Int, _ payload: [UInt8], _ timeout: Double) throws -> Reply {
-        guard !closed, !gone else { throw LinkError("Очки отключились.") }
+        guard !closed, !gone else { throw LinkError(tr("Очки отключились.")) }
         queue.removeAll(keepingCapacity: true)
         let frame = Frame.encode(command, payload)
         let code = IOHIDDeviceSetReport(device, kIOHIDReportTypeOutput, 0, frame, frame.count)
-        guard code == kIOReturnSuccess else { throw LinkError("Очки не приняли команду \(command). Код \(String(UInt32(bitPattern: code), radix: 16)).") }
+        guard code == kIOReturnSuccess else { throw LinkError(tr("Очки не приняли команду %1. Код %2.", "\(command)", "\(String(UInt32(bitPattern: code), radix: 16))")) }
         let deadline = CFAbsoluteTimeGetCurrent() + timeout
         while true {
             while !queue.isEmpty { if let r = try Frame.decode(queue.removeFirst(), command) { return r } }
             let left = deadline - CFAbsoluteTimeGetCurrent()
-            guard !gone else { throw LinkError("Очки отключились.") }
-            guard left > 0 else { throw LinkError("Очки не ответили на команду \(command).") }
+            guard !gone else { throw LinkError(tr("Очки отключились.")) }
+            guard left > 0 else { throw LinkError(tr("Очки не ответили на команду %1.", "\(command)")) }
             CFRunLoopRunInMode(HIDLink.mode, left, true)
         }
     }

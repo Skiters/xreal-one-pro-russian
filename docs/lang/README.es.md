@@ -6,7 +6,7 @@
 
 Una modificación del firmware de las gafas XREAL. La pantalla 21:9 puede seguir tu cabeza y el menú se sustituye por uno Liquid Glass animado. Todo funciona en las gafas; el Mac solo se necesita para instalar.
 
-**[Descargar: XREAL Updater 1.0.1 con el firmware para todos los modelos (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.0.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+**[Descargar: XREAL Updater 1.1 con el firmware para todos los modelos (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## Novedades
 
@@ -30,15 +30,17 @@ Requisitos: sistema **15.1.03.714_20261119**, Pilot 2.1 (original o Liquid Glass
 
 ## Instalación
 
-La interfaz del instalador está en ruso; los botones se muestran tal como aparecen.
+El instalador usa el idioma de tu Mac; puedes cambiarlo con el menú del globo abajo a la izquierda.
+
+![XREAL Updater 1.1](../images/updater-es.png)
 
 1. Abre el DMG y conecta las gafas con un cable USB-C de datos.
-2. Pulsa «Скачать оригинал XREAL OTA» (descargar el firmware original de XREAL) y guarda el archivo para volver atrás.
-3. Pulsa «Выбрать файл…» (elegir archivo) y elige el de tu modelo.
-4. Pulsa «Установить 0.9.9.9» (instalar) y no desconectes el cable hasta que termine la comprobación.
+2. Pulsa «Descargar original XREAL» y guarda el archivo para volver atrás.
+3. Pulsa «Elegir archivo…» y elige el de tu modelo.
+4. Pulsa «Instalar 0.9.9.9» y no desconectes el cable hasta que termine la comprobación.
 5. En las gafas pulsa X dos veces y entra en Formato → Ultrapanorámica → 21:9 → Follow.
 
-**Volver al original:** elige el archivo original y pulsa «Восстановить оригинал» (restaurar), o usa la web de actualización de XREAL.
+**Volver al original:** elige el archivo original y pulsa «Restaurar original», o usa la web de actualización de XREAL.
 
 > Modificación experimental y no oficial, sin relación con XREAL. La instalas bajo tu responsabilidad. No compatible: entrada HDR10, 21:9 a 120 Hz, 240 Hz.
 

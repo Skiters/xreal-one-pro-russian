@@ -33,7 +33,7 @@ struct Catalog: Decodable {
     }
     func installed(pilot p: String, soc s: String, manifest: String) -> (String, [String: String])? {
         if p == pilot {
-            if manifest == stock.manifest { return ("Заводской Pilot 2.1", stockFiles) }
+            if manifest == stock.manifest { return (tr("Заводской Pilot 2.1"), stockFiles) }
             return packages.first { $0.manifest == manifest }.map { ("Pilot 2.1 " + $0.title, files($0)) }
         }
         return legacy.installed.first { p == legacy.pilots[1] && $0.manifest == manifest && $0.soc == s }
@@ -72,13 +72,13 @@ struct Package {
     init(path: String) throws {
         let c = Catalog.shared, url = URL(fileURLWithPath: path)
         let size = (try url.resolvingSymlinksInPath().resourceValues(forKeys: [.fileSizeKey, .isRegularFileKey]))
-        guard size.isRegularFile == true, let n = size.fileSize, n > 64, n <= Limit.container else { throw Failure("Неверный размер файла.") }
+        guard size.isRegularFile == true, let n = size.fileSize, n > 64, n <= Limit.container else { throw Failure(tr("Неверный размер файла.")) }
         data = [UInt8](try Data(contentsOf: url))
         let digest = sha256(data)
         sha = digest
         if data.starts(with: [0x50, 0x4b, 3, 4]) {
             guard sha == c.resources.sha256, let ru = c.packages.first(where: { $0.manifest == c.resources.manifest }) else {
-                throw Failure("ZIP содержит ресурсы. Для записи требуется установочный BIN.")
+                throw Failure(tr("ZIP содержит ресурсы. Для записи требуется установочный BIN."))
             }
             kind = .resources; files = c.files(ru)
             return
@@ -95,12 +95,12 @@ struct Package {
             guard box.target == nil, box.build == nil,
                   let row = c.packages.first(where: { $0.sha256 == digest || ($0.sha256.isEmpty && $0.manifest == box.files[checksums]) }),
                   box.files == c.files(row) else {
-                throw Failure("Этот BIN Pilot 2.1 не входит в список проверенных сборок. Запись запрещена.")
+                throw Failure(tr("Этот BIN Pilot 2.1 не входит в список проверенных сборок. Запись запрещена."))
             }
             kind = .row(row); files = box.files
             return
         }
-        guard let xor = c.legacy.packages.first(where: { $0.pilot == version })?.xor else { throw Failure("Неподдерживаемая версия Pilot в BIN.") }
+        guard let xor = c.legacy.packages.first(where: { $0.pilot == version })?.xor else { throw Failure(tr("Неподдерживаемая версия Pilot в BIN.")) }
         let box = try Container(data, version: version, key: xor)
         var want = version == c.legacy.pilots[0] ? "standard" : "experimental"
         if let t = box.target {
@@ -109,12 +109,12 @@ struct Package {
             }
             if want == "experimental", same("one", 0x438, true) { want = "one-experimental" }
             else if want == "standard", same("1s", 0x43e, false) { want = "1s-standard" }
-            else { throw Failure("BIN предназначен для другой модели очков.") }
+            else { throw Failure(tr("BIN предназначен для другой модели очков.")) }
         }
         let old = c.legacy.packages.first { $0.key == want }!
-        guard Set(old.files).isSubset(of: box.files.keys) else { throw Failure("Нет обязательных файлов прошивки.") }
+        guard Set(old.files).isSubset(of: box.files.keys) else { throw Failure(tr("Нет обязательных файлов прошивки.")) }
         if let b = box.build {
-            if b["stage"] as? String == "offline-integration" { throw Failure("Это стендовая сборка Pilot 2.0. Запись запрещена.") }
+            if b["stage"] as? String == "offline-integration" { throw Failure(tr("Это стендовая сборка Pilot 2.0. Запись запрещена.")) }
             try Package.checkBuild(b, old)
         }
         kind = .old(old); files = box.files; build = box.build
@@ -125,12 +125,12 @@ struct Package {
         guard b["schema"] as? Int == 2, b["profile"] as? String == (one ? "one-603" : "one-pro-603"), b["pilot"] as? String == old.pilot,
               b["soc"] as? String == c.soc, old.pilot != c.pilots[0], let id = b["build_id"] as? String, isHex(id, 64),
               b["abi_libraries"] as? [String: String] == c.abi, b["mmz"] as? [Int] == memory else {
-            throw Failure("Неподдерживаемый профиль или ABI в manifest BIN.")
+            throw Failure(tr("Неподдерживаемый профиль или ABI в manifest BIN."))
         }
         var rest = b; rest["build_id"] = nil
-        guard sha256(Array((pythonJSON(rest) + "\n").utf8)) == id else { throw Failure("Build ID не совпадает с manifest BIN.") }
+        guard sha256(Array((pythonJSON(rest) + "\n").utf8)) == id else { throw Failure(tr("Build ID не совпадает с manifest BIN.")) }
         if let x = b["comparison"] as? Object, !x.isEmpty, one || x["libdl_sha256"] as? String != c.dl {
-            throw Failure("Неподдерживаемая библиотека сравнения Real3D.")
+            throw Failure(tr("Неподдерживаемая библиотека сравнения Real3D."))
         }
     }
 }

@@ -35,18 +35,18 @@ final class Updater {
         }
         var selected: Glasses?
         if let id = r["id"] as? String, !id.isEmpty {
-            guard let g = bus.list().first(where: { $0.id == id }) else { throw Failure("Очки отключены или заменены. Обновите список.") }
+            guard let g = bus.list().first(where: { $0.id == id }) else { throw Failure(tr("Очки отключены или заменены. Обновите список.")) }
             selected = g
         }
         if op == "diag" { return diagnose(selected, path) }
-        guard let g = selected else { throw Failure("Выберите устройство.") }
+        guard let g = selected else { throw Failure(tr("Выберите устройство.")) }
         switch op {
         case "identity": return try identity(g)
         case "verify-installed": return try verifyInstalled(g)
         case "dump": return try dump(g, r["folder"] as? String ?? "")
         case "verify", "update":
             return try awake { try reported(g, path, r["sha256"] as? String ?? "", update: op == "update") }
-        default: throw Failure("Неизвестная операция.")
+        default: throw Failure(tr("Неизвестная операция."))
         }
     }
     func describe(_ p: Package) -> Object {
@@ -54,7 +54,7 @@ final class Updater {
     }
     private func awake<T>(_ body: () throws -> T) rethrows -> T {
         let token = ProcessInfo.processInfo.beginActivity(options: [.userInitiated, .idleSystemSleepDisabled, .suddenTerminationDisabled, .automaticTerminationDisabled],
-                                                          reason: "XREAL: запись и проверка")
+                                                          reason: tr("XREAL: запись и проверка"))
         defer { ProcessInfo.processInfo.endActivity(token) }
         return try body()
     }
@@ -72,24 +72,24 @@ final class Updater {
     }
     private func checkLab(_ l: Link) throws {
         for (name, want) in [(checksums, c.legacy.lab.manifest), ("pilot/xreal-build.json", c.legacy.lab.build)] {
-            guard sha256(try l.file("/usrdata/" + name, limit: 128 << 10)) == want else { throw Failure("На очках неизвестная сборка Pilot 2.0. Восстановление не начато.") }
+            guard sha256(try l.file("/usrdata/" + name, limit: 128 << 10)) == want else { throw Failure(tr("На очках неизвестная сборка Pilot 2.0. Восстановление не начато.")) }
         }
     }
     /// Refuses unless this package belongs on exactly these glasses.
     @discardableResult
     func accept(_ l: Link, _ kind: Package.Kind, returning: Bool = false) throws -> [String: String] {
         let f = try fields(l), pid = l.glasses.pid
-        let seen = "Обнаружены: USB \(String(format: "%04x", pid)), SKU \(f["sku"]!), SoC \(f["soc"]!), Pilot \(f["pilot"]!)\(f["dsp"].map { ", DSP " + $0 } ?? ""). Запись не начата."
+        let seen = tr("Обнаружены: USB %1, SKU %2, SoC %3, Pilot %4%5. Запись не начата.", "\(String(format: "%04x", pid))", "\(f["sku"]!)", "\(f["soc"]!)", "\(f["pilot"]!)", "\(f["dsp"].map { ", DSP " + $0 } ?? "")")
         switch kind {
         case .stock, .resources:
             if returning, case .stock = kind, isLab(l, f) { try checkLab(l); return f }
-            guard c.model(pid: pid, f) != nil else { throw Failure("Нужны XREAL One, One Pro или 1S с системой \(c.soc) и Pilot \(c.pilot). " + seen) }
+            guard c.model(pid: pid, f) != nil else { throw Failure(tr("Нужны XREAL One, One Pro или 1S с системой %1 и Pilot %2. ", "\(c.soc)", "\(c.pilot)") + seen) }
         case .row(let row):
-            guard let m = c.model(pid: pid, f) else { throw Failure("Нужны система \(c.soc) и Pilot \(c.pilot). " + seen) }
-            guard row.models.contains(m.group) else { throw Failure("Этот BIN собран не для \(m.name). " + (m.group == "pro" ? "Нужен OnePro-2.1-Liquid-Glass-099.9.bin. " : "Нужен XREAL-One-1S-Liquid-Glass-0.9.9.9.bin. ") + "Запись не начата.") }
+            guard let m = c.model(pid: pid, f) else { throw Failure(tr("Нужны система %1 и Pilot %2. ", "\(c.soc)", "\(c.pilot)") + seen) }
+            guard row.models.contains(m.group) else { throw Failure(tr("Этот BIN собран не для %1. ", "\(m.name)") + (m.group == "pro" ? tr("Нужен OnePro-2.1-Liquid-Glass-099.9.bin. ") : tr("Нужен XREAL-One-1S-Liquid-Glass-0.9.9.9.bin. ")) + tr("Запись не начата.")) }
         case .old(let old):
             let L = c.legacy, sku = L.skus.contains(f["sku"]!)
-            guard f["soc"] != c.soc, f["pilot"] != c.pilot else { throw Failure("Пакет для старой системы 603 несовместим с системой 714. Запись не начата.") }
+            guard f["soc"] != c.soc, f["pilot"] != c.pilot else { throw Failure(tr("Пакет для старой системы 603 несовместим с системой 714. Запись не начата.")) }
             let current = f["soc"] == L.soc && (f["pilot"] == L.pilots[0] || (f["pilot"] == L.pilots[1] && (pid == 0x438 || (pid == 0x436 && sku))))
             let fits: Bool
             switch old.key {
@@ -98,7 +98,7 @@ final class Updater {
             case "standard": fits = pid == 0x438 || (pid == 0x436 && sku)
             default: fits = pid == 0x436 && sku
             }
-            guard current, fits else { throw Failure("Эта сборка не подходит к версии или модели очков. " + seen) }
+            guard current, fits else { throw Failure(tr("Эта сборка не подходит к версии или модели очков. ") + seen) }
         }
         return f
     }
@@ -116,8 +116,8 @@ final class Updater {
     // MARK: reading back
     private func verify(_ l: Link, _ files: [String: String]) throws {
         for (i, name) in files.keys.sorted().enumerated() {
-            say("Проверка установленных файлов: \(i+1) из \(files.count)", 90 + Double(i) * 9 / Double(max(1, files.count - 1)))
-            guard sha256(try l.file("/usrdata/" + name)) == files[name] else { throw Failure("Проверка установленного файла не пройдена: " + name) }
+            say(tr("Проверка установленных файлов: %1 из %2", "\(i+1)", "\(files.count)"), 90 + Double(i) * 9 / Double(max(1, files.count - 1)))
+            guard sha256(try l.file("/usrdata/" + name)) == files[name] else { throw Failure(tr("Проверка установленного файла не пройдена: ") + name) }
         }
     }
     /// Reading may be repeated on a fresh connection. Writing never is.
@@ -128,14 +128,14 @@ final class Updater {
             do {
                 return try with(attempt == 1 ? g : awaited(g)) { l in
                     let seen = try deviceID(l)
-                    guard id == nil || id == seen else { throw Failure("После перезапуска обнаружены другие очки.") }
+                    guard id == nil || id == seen else { throw Failure(tr("После перезапуска обнаружены другие очки.")) }
                     id = seen
-                    guard try accept(l, p.kind)["pilot"] == p.pilot else { throw Failure("На очках другая версия Pilot. Выберите соответствующую прошивку.") }
+                    guard try accept(l, p.kind)["pilot"] == p.pilot else { throw Failure(tr("На очках другая версия Pilot. Выберите соответствующую прошивку.")) }
                     try verify(l, files)
                 }
             } catch let e as LinkError {
                 if attempt == 3 { throw e }
-                say("Очки переподключаются. Проверка продолжится сама…", 89); sleep(3)
+                say(tr("Очки переподключаются. Проверка продолжится сама…"), 89); sleep(3)
             }
         }
     }
@@ -156,22 +156,22 @@ final class Updater {
             let before = try fields(l)
             guard let pilot = before["pilot"], pilot == c.pilot ? c.model(pid: g.pid, before) != nil
                     : pilot == c.legacy.pilots[1] && g.pid == 0x436 && (isLab(l, before) || (before["soc"] == c.legacy.soc && c.legacy.skus.contains(before["sku"]!))) else {
-                throw Failure("Для этих очков сверка не поддерживается.")
+                throw Failure(tr("Для этих очков сверка не поддерживается."))
             }
             let list = try l.file("/usrdata/" + checksums, limit: 128 << 10)
             guard let (title, files) = c.installed(pilot: pilot, soc: before["soc"]!, manifest: sha256(list)) else {
-                throw Failure("Установленный список файлов неизвестен. Сверка остановлена без записи.")
+                throw Failure(tr("Установленный список файлов неизвестен. Сверка остановлена без записи."))
             }
             var changed = [String]()
             for (i, name) in files.keys.sorted().enumerated() where name != checksums {
-                say("Сверка файлов · \(i+1) из \(files.count)", 98 * Double(i) / Double(files.count))
+                say(tr("Сверка файлов · %1 из %2", "\(i+1)", "\(files.count)"), 98 * Double(i) / Double(files.count))
                 if sha256(try l.file("/usrdata/" + name)) != files[name] { changed.append(name) }
             }
             guard try l.file("/usrdata/" + checksums, limit: 128 << 10) == list, try fields(l) == before else {
-                throw Failure("Состав Pilot изменился во время сверки. Результат недействителен.")
+                throw Failure(tr("Состав Pilot изменился во время сверки. Результат недействителен."))
             }
             let matched = files.count - changed.count
-            let text = "\(title). Совпало \(matched) из \(files.count) файлов." + (changed.isEmpty ? "" : " Отличия перечислены в отчёте.")
+            let text = tr("%1. Совпало %2 из %3 файлов.", "\(tr(title))", "\(matched)", "\(files.count)") + (changed.isEmpty ? "" : tr(" Отличия перечислены в отчёте."))
             var r = Report.make("verify-installed", "complete", ok: changed.isEmpty, before)
             r["usb_pid"] = String(format: "%04x", g.pid); r["firmware"] = title; r["firmware_writes"] = 0
             r["checks"] = ["total": files.count, "matched": matched, "changed": changed, "manifest_sha256": sha256(list)] as Object
@@ -183,15 +183,15 @@ final class Updater {
     private func deviceID(_ l: Link) throws -> [UInt8] {
         var v = try l.checked(.deviceID)
         while v.last == 0 { v.removeLast() }
-        guard v.count >= 6, Set(v).count >= 2 else { throw Failure("Не удалось определить идентификатор очков.") }
+        guard v.count >= 6, Set(v).count >= 2 else { throw Failure(tr("Не удалось определить идентификатор очков.")) }
         return v
     }
     private func checkBase(_ l: Link, _ row: Catalog.Row) throws {
         let now = sha256(try l.file("/usrdata/" + checksums))
-        guard now != row.manifest else { throw Failure("На очках уже стоит эта сборка. Выполните проверку без записи.") }
+        guard now != row.manifest else { throw Failure(tr("На очках уже стоит эта сборка. Выполните проверку без записи.")) }
         guard row.bases.contains(now) else {
-            let have = c.installed(pilot: c.pilot, soc: c.soc, manifest: now)?.0 ?? "неизвестная сборка"
-            throw Failure("На очках сейчас: \(have). Прямой переход на «\(row.title)» не предусмотрен. Сначала восстановите оригинал XREAL. Запись не начата.")
+            let have = c.installed(pilot: c.pilot, soc: c.soc, manifest: now)?.0 ?? tr("неизвестная сборка")
+            throw Failure(tr("На очках сейчас: %1. Прямой переход на «%2» не предусмотрен. Сначала восстановите оригинал XREAL. Запись не начата.", "\(tr(have))", "\(tr(row.title))"))
         }
     }
     /// Old packages with their own CPU adapter: same system libraries and memory map.
@@ -199,12 +199,12 @@ final class Updater {
         var libraries = c.legacy.abi
         if let x = build["comparison"] as? Object, !x.isEmpty { libraries["/lib/libdl-2.25.so"] = c.legacy.dl }
         for (i, path) in libraries.keys.sorted().enumerated() {
-            say("Проверка системных библиотек: \(i+1) из \(libraries.count)", 0)
-            guard sha256(try l.file(path, limit: 8 << 20)) == libraries[path] else { throw Failure("Системная библиотека отличается от проверенной: \(path). Запись не начата.") }
+            say(tr("Проверка системных библиотек: %1 из %2", "\(i+1)", "\(libraries.count)"), 0)
+            guard sha256(try l.file(path, limit: 8 << 20)) == libraries[path] else { throw Failure(tr("Системная библиотека отличается от проверенной: %1. Запись не начата.", "\(path)")) }
         }
         let map = String(decoding: try l.file("/proc/media-mem", limit: 1 << 20), as: UTF8.self)
         let zone = String(format: "ZONE:\\s*PHYS\\(0x0*%x,\\s*0x0*%x\\)", Package.memory[0], Package.memory[1] - 1)
-        guard map.range(of: zone, options: [.regularExpression, .caseInsensitive]) != nil else { throw Failure("Карта видеопамяти отличается от проверенного профиля. Запись не начата.") }
+        guard map.range(of: zone, options: [.regularExpression, .caseInsensitive]) != nil else { throw Failure(tr("Карта видеопамяти отличается от проверенного профиля. Запись не начата.")) }
     }
     private func transmit(_ l: Link, _ data: [UInt8]) throws {
         try l.checked(.begin, Array(data[0..<64]))
@@ -213,24 +213,24 @@ final class Updater {
             let end = min(at + Frame.chunk, data.count)
             try l.checked(.chunk, Array(data[at..<end]))
             if Date().timeIntervalSince(last) >= 0.15 || end == data.count {
-                say("Передача прошивки. Не отключайте очки.", 1 + Double(end) / Double(data.count) * 84); last = Date()
+                say(tr("Передача прошивки. Не отключайте очки."), 1 + Double(end) / Double(data.count) * 84); last = Date()
             }
         }
-        say("Применение прошивки. Не отключайте очки.", 86)
+        say(tr("Применение прошивки. Не отключайте очки."), 86)
         // Never repeated: the protocol has no chunk offsets.
         try l.checked(.finish, timeout: 55)
     }
     /// The same glasses after the restart: by serial, or the only one of its kind.
     private func returned(_ g: Glasses) throws -> Glasses {
         let found = bus.list().filter { $0.pid == g.pid && (g.serial == nil || $0.serial == g.serial) }
-        guard found.count == 1 else { throw LinkError("Нет однозначного совпадения очков после перезапуска.") }
+        guard found.count == 1 else { throw LinkError(tr("Нет однозначного совпадения очков после перезапуска.")) }
         return found[0]
     }
     func update(_ g: Glasses, _ p: Package) throws -> Object {
-        guard p.installable else { throw Failure("Этот файл доступен только для сравнения. Запись не начата.") }
+        guard p.installable else { throw Failure(tr("Этот файл доступен только для сравнения. Запись не начата.")) }
         var before = [String: String](), token = [UInt8](), old: [String: String]?
         try with(g, writing: true) { l in
-            say("Проверка модели и версии очков…", 0)
+            say(tr("Проверка модели и версии очков…"), 0)
             before = try accept(l, p.kind, returning: true)
             token = try deviceID(l)
             if let b = p.build { try checkABI(l, b) }
@@ -238,34 +238,34 @@ final class Updater {
             if before["pilot"] == c.pilot, let list = try? l.file("/usrdata/" + checksums, limit: 128 << 10) {
                 old = c.installed(pilot: c.pilot, soc: c.soc, manifest: sha256(list))?.1
             }
-            say("Начинается запись. Не отключайте очки.", 1)
+            say(tr("Начинается запись. Не отключайте очки."), 1)
             try transmit(l, p.data)
         }
-        say("Ожидание перезапуска очков…", 89)
+        say(tr("Ожидание перезапуска очков…"), 89)
         sleep(5)            // the old process may still answer right after accepting
         var after: Glasses?
         for attempt in 1...30 {
             do {
                 let now = try returned(g)
                 try with(now) { l in
-                    guard try deviceID(l) == token else { throw Failure("После перезапуска обнаружены другие очки.") }
-                    guard try accept(l, p.kind)["pilot"] == p.pilot else { throw Failure("Очки ещё не запустили выбранную версию Pilot.") }
+                    guard try deviceID(l) == token else { throw Failure(tr("После перезапуска обнаружены другие очки.")) }
+                    guard try accept(l, p.kind)["pilot"] == p.pilot else { throw Failure(tr("Очки ещё не запустили выбранную версию Pilot.")) }
                 }
                 after = now
                 break
             } catch {
                 if attempt == 30 {
-                    throw Failure("Пакет передан, но очки не вернулись для проверки. Успех установки не подтверждён. Переподключите очки и проверьте меню. Причина: " + error.localizedDescription)
+                    throw Failure(tr("Пакет передан, но очки не вернулись для проверки. Успех установки не подтверждён. Переподключите очки и проверьте меню. Причина: ") + error.localizedDescription)
                 }
                 sleep(2)
             }
         }
         let files = toCheck(p, before: old)
         do { try verifyPatiently(after!, p, files, id: token) } catch {
-            throw Failure("Очки приняли пакет, но проверка файлов не завершена. Переподключите очки и нажмите «Проверить без записи». Повторная прошивка пока не нужна. Причина: " + error.localizedDescription)
+            throw Failure(tr("Очки приняли пакет, но проверка файлов не завершена. Переподключите очки и нажмите «Проверить без записи». Повторная прошивка пока не нужна. Причина: ") + error.localizedDescription)
         }
         let done: String
-        if case .stock = p.kind { done = "Оригинал XREAL восстановлен и проверен." } else { done = "Установлено: \(p.title). Файлы проверены." }
+        if case .stock = p.kind { done = tr("Оригинал XREAL восстановлен и проверен.") } else { done = tr("Установлено: %1. Файлы проверены.", "\(tr(p.title))") }
         say(done, 100)
         return ["before": before, "verified_files": files.count, "status": done]
     }
@@ -274,11 +274,11 @@ final class Updater {
             try accept(l, p.kind)
             var n = [0, 0, 0]
             for (i, name) in c.resources.compare.enumerated() {
-                say("Сравнение с очками · \(i+1) из \(c.resources.compare.count)", Double(i * 100 / c.resources.compare.count))
+                say(tr("Сравнение с очками · %1 из %2", "\(i+1)", "\(c.resources.compare.count)"), Double(i * 100 / c.resources.compare.count))
                 let now = sha256(try l.file("/usrdata/" + name))
                 n[now == p.files[name] ? 1 : now == c.stock.files[name] ? 0 : 2] += 1
             }
-            return ["status": "Сравнено 5 файлов. Заводских — \(n[0]), из русского архива — \(n[1]), других — \(n[2]). Записи не было."]
+            return ["status": tr("Сравнено 5 файлов. Заводских — %1, из русского архива — %2, других — %3. Записи не было.", "\(n[0])", "\(n[1])", "\(n[2])")]
         }
     }
     private func reported(_ g: Glasses, _ path: String, _ approved: String, update: Bool) throws -> Object {
@@ -293,16 +293,16 @@ final class Updater {
             emit(["report": Report.text(support)])
         }
         do {
-            say("Проверка выбранного пакета…", 0)
+            say(tr("Проверка выбранного пакета…"), 0)
             let p = try Package(path: path)
-            guard isHex(approved, 64), p.sha == approved else { throw Failure("Файл изменился после выбора. Повторно выберите BIN.") }
+            guard isHex(approved, 64), p.sha == approved else { throw Failure(tr("Файл изменился после выбора. Повторно выберите BIN.")) }
             support["firmware"] = p.key; support["package_sha256"] = p.sha
             let result: Object
             if update { result = try self.update(g, p) }
             else if case .resources = p.kind { result = try compareResources(g, p) }
             else {
                 try verifyPatiently(g, p, p.files)
-                result = ["status": "Готово. Все проверяемые файлы совпадают с прошивкой.", "firmware_writes": 0]
+                result = ["status": tr("Готово. Все проверяемые файлы совпадают с прошивкой."), "firmware_writes": 0]
             }
             finish(nil)
             return result
@@ -320,12 +320,12 @@ final class Updater {
             extra["device_count"] = found.count
             guard let g = g else {
                 at = found.isEmpty ? "no-device" : "select-device"
-                throw Failure(found.isEmpty ? "Очки не найдены по USB." : "Выберите очки в списке.")
+                throw Failure(found.isEmpty ? tr("Очки не найдены по USB.") : tr("Выберите очки в списке."))
             }
             extra["usb_pid"] = String(format: "%04x", g.pid)
             at = "identity"
             f = try with(g) { try fields($0) }
-            extra["checks"] = "USB и версии. Файл не выбран."
+            extra["checks"] = tr("USB и версии. Файл не выбран.")
             if !path.isEmpty {
                 at = "bin"
                 let p = try Package(path: path)
@@ -335,7 +335,7 @@ final class Updater {
                     try accept(l, p.kind, returning: true)
                     if let b = p.build { at = "abi"; try checkABI(l, b) }
                 }
-                extra["checks"] = "Файл, модель и версии."
+                extra["checks"] = tr("Файл, модель и версии.")
             }
             r = Report.make("diagnostic", "complete", ok: true, f)
         } catch {
@@ -344,7 +344,7 @@ final class Updater {
         }
         r.merge(extra) { $1 }
         let ok = r["ok"] as? Bool == true
-        return ["report": Report.text(r), "ok": ok, "status": ok ? "Проверка завершена." : r["error"] as? String ?? ""]
+        return ["report": Report.text(r), "ok": ok, "status": ok ? tr("Проверка завершена.") : r["error"] as? String ?? ""]
     }
     private func dump(_ g: Glasses, _ parent: String) throws -> Object {
         let format = DateFormatter(); format.locale = Locale(identifier: "en_US_POSIX"); format.dateFormat = "yyyyMMdd-HHmmss-SSS"
@@ -362,10 +362,10 @@ final class Updater {
         }
         func unpack(_ blob: [UInt8], _ to: URL) throws -> [Object] {
             let a = try Archive(blob)
-            guard a.entries.count <= 5000, a.entries.reduce(0, { $0 + $1.size }) <= 256 << 20 else { throw Failure("Распакованный ответ превышает лимит") }
+            guard a.entries.count <= 5000, a.entries.reduce(0, { $0 + $1.size }) <= 256 << 20 else { throw Failure(tr("Распакованный ответ превышает лимит")) }
             var seen = Set<String>()
             for e in a.entries {
-                guard seen.insert(try cleanPath(e.name).lowercased()).inserted, [0, 0o100000, 0o040000].contains(e.mode & 0o170000) else { throw Failure("Недопустимое имя или ссылка в ответе очков") }
+                guard seen.insert(try cleanPath(e.name).lowercased()).inserted, [0, 0o100000, 0o040000].contains(e.mode & 0o170000) else { throw Failure(tr("Недопустимое имя или ссылка в ответе очков")) }
             }
             return try a.files.map { e in
                 let bytes = try a.read(e), target = to.appendingPathComponent(e.name)
@@ -385,7 +385,7 @@ final class Updater {
                     if stopped() { state = "cancelled"; break }
                     if total >= all { state = "limit"; break }
                     let path = queue[i]; i += 1
-                    say("Чтение \(path) (\(i)/\(queue.count))")
+                    say(tr("Чтение %1 (%2/%3)", "\(path)", "\(i)", "\(queue.count)"))
                     var entry: Object = ["remote": path]
                     do {
                         let r = try l.export(path, limit: min(one, all - total))
@@ -414,50 +414,50 @@ final class Updater {
         } catch { state = "interrupted"; problem = error.localizedDescription }
         try save()
         let abi = c.legacy.abi, same = abi.filter { hashes[$0.key] == $0.value }.count, none = abi.filter { hashes[$0.key] == nil }.count
-        return ["folder": folder.path, "state": state, "detail": problem ?? "Библиотеки профиля 603: совпали \(same), отличаются \(abi.count - same - none), нет данных \(none)."]
+        return ["folder": folder.path, "state": state, "detail": problem ?? tr("Библиотеки профиля 603: совпали %1, отличаются %2, нет данных %3.", "\(same)", "\(abi.count - same - none)", "\(none)")]
     }
 
     // MARK: factory file
     private func download(_ parent: String) throws -> Object {
         let files = FileManager.default, folder = URL(fileURLWithPath: parent), target = folder.appendingPathComponent(c.stock.file)
         var isFolder: ObjCBool = false
-        guard parent.hasPrefix("/"), files.fileExists(atPath: parent, isDirectory: &isFolder), isFolder.boolValue else { throw Failure("Выберите папку для загрузки.") }
+        guard parent.hasPrefix("/"), files.fileExists(atPath: parent, isDirectory: &isFolder), isFolder.boolValue else { throw Failure(tr("Выберите папку для загрузки.")) }
         func result(_ text: String) throws -> Object {
             let p = try Package(path: target.path)
-            guard case .stock = p.kind else { throw Failure("Это имя уже занято другим файлом. Выберите другую папку.") }
+            guard case .stock = p.kind else { throw Failure(tr("Это имя уже занято другим файлом. Выберите другую папку.")) }
             return describe(p).merging(["path": target.path, "status": text]) { $1 }
         }
         if (try? files.attributesOfItem(atPath: target.path)) != nil {
-            return try result("В этой папке уже есть проверенный оригинал XREAL. Файл сохранён без изменений.")
+            return try result(tr("В этой папке уже есть проверенный оригинал XREAL. Файл сохранён без изменений."))
         }
-        say("Проверка версий в XREAL OTA…")
+        say(tr("Проверка версий в XREAL OTA…"))
         let api = "https://app-api.xreal.com/api/nebula/v1/isc/device/package?packageName=ai.nreal.web&hardwareCode=6&versionCode=1"
         let answer = try JSONSerialization.jsonObject(with: Fetch.get(api, 256 << 10) { _ in }) as? Object
         guard answer?["success"] as? Bool == true, answer?["code"] as? Int == 200, let data = answer?["data"] as? Object, "\(data["hardwareCode"] ?? "")" == "6",
-              let items = data["files"] as? [Object] else { throw Failure("Ответ сервера не соответствует обновлению One Pro.") }
+              let items = data["files"] as? [Object] else { throw Failure(tr("Ответ сервера не соответствует обновлению One Pro.")) }
         func part(_ kind: String, _ version: String) throws -> Object {
             let found = items.filter { $0["fileType"] as? String == kind }
-            guard found.count == 1 else { throw Failure("Ответ сервера не соответствует обновлению One Pro.") }
-            guard found[0]["version"] as? String == version else { throw Failure("XREAL изменил версию OTA. Для нового выпуска требуется проверка совместимости.") }
+            guard found.count == 1 else { throw Failure(tr("Ответ сервера не соответствует обновлению One Pro.")) }
+            guard found[0]["version"] as? String == version else { throw Failure(tr("XREAL изменил версию OTA. Для нового выпуска требуется проверка совместимости.")) }
             return found[0]
         }
         _ = try part("mcu", c.soc); _ = try part("dsp", c.models[0].dsp)
         let pilot = try part("pilot", c.pilot)
         guard pilot["fileName"] as? String == c.stock.file, let url = pilot["filePath"] as? String, let md5 = (pilot["checksum"] as? String)?.lowercased(),
               url.range(of: "^https://media\\.xreal\\.com/nebula-prod/web/hardware_up/[a-fA-F0-9-]{36}\\.bin$", options: .regularExpression) != nil, isHex(md5, 32) else {
-            throw Failure("Ответ сервера не соответствует обновлению One Pro.")
+            throw Failure(tr("Ответ сервера не соответствует обновлению One Pro."))
         }
-        let raw = [UInt8](try Fetch.get(url, c.stock.size) { self.say("Загрузка заводского Pilot 2.1 с сервера XREAL…", Double($0) * 100 / Double(self.c.stock.size)) })
+        let raw = [UInt8](try Fetch.get(url, c.stock.size) { self.say(tr("Загрузка заводского Pilot 2.1 с сервера XREAL…"), Double($0) * 100 / Double(self.c.stock.size)) })
         guard raw.count == c.stock.size, sha256(raw) == c.stock.sha256,
               Insecure.MD5.hash(data: raw).map({ String(format: "%02x", $0) }).joined() == md5 else {
-            throw Failure("Полученный BIN не совпал с проверенным оригиналом. Файл не сохранён.")
+            throw Failure(tr("Полученный BIN не совпал с проверенным оригиналом. Файл не сохранён."))
         }
         // A finished file appears under its name, and never over an existing one.
         let draft = folder.appendingPathComponent(".xreal-" + UUID().uuidString)
         defer { try? files.removeItem(at: draft) }
         try Data(raw).write(to: draft)
-        guard link(draft.path, target.path) == 0 else { throw Failure("Не удалось сохранить BIN. Выберите локальную папку на Mac.") }
-        return try result("Оригинал XREAL загружен и проверен. Записи в очки не было.")
+        guard link(draft.path, target.path) == 0 else { throw Failure(tr("Не удалось сохранить BIN. Выберите локальную папку на Mac.")) }
+        return try result(tr("Оригинал XREAL загружен и проверен. Записи в очки не было."))
     }
 }
 
@@ -473,18 +473,18 @@ final class Fetch: NSObject, URLSessionDataDelegate {
         defer { session.invalidateAndCancel() }
         session.dataTask(with: URL(string: url)!).resume()
         f.done.wait()
-        if let e = f.failed { throw Failure("Не удалось получить файл с сервера XREAL. " + e) }
+        if let e = f.failed { throw Failure(tr("Не удалось получить файл с сервера XREAL. ") + e) }
         return f.body
     }
     func urlSession(_ s: URLSession, task: URLSessionTask, willPerformHTTPRedirection r: HTTPURLResponse, newRequest: URLRequest, completionHandler: @escaping (URLRequest?) -> Void) { completionHandler(nil) }
     func urlSession(_ s: URLSession, dataTask: URLSessionDataTask, didReceive r: URLResponse, completionHandler: @escaping (URLSession.ResponseDisposition) -> Void) {
         let code = (r as? HTTPURLResponse)?.statusCode ?? 0
-        if code != 200 || r.expectedContentLength > Int64(limit) { failed = "Ответ \(code)."; completionHandler(.cancel) } else { completionHandler(.allow) }
+        if code != 200 || r.expectedContentLength > Int64(limit) { failed = tr("Ответ %1.", "\(code)"); completionHandler(.cancel) } else { completionHandler(.allow) }
     }
     private var shown = Date.distantPast
     func urlSession(_ s: URLSession, dataTask: URLSessionDataTask, didReceive data: Data) {
         body.append(data)
-        if body.count > limit { failed = "Недопустимый размер ответа."; dataTask.cancel(); return }
+        if body.count > limit { failed = tr("Недопустимый размер ответа."); dataTask.cancel(); return }
         if Date().timeIntervalSince(shown) > 0.2 { shown = Date(); progress(body.count) }
     }
     func urlSession(_ s: URLSession, task: URLSessionTask, didCompleteWithError error: Error?) {

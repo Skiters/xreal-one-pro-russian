@@ -6,7 +6,7 @@
 
 Una mod del firmware degli occhiali XREAL. Lo schermo 21:9 può seguire la testa e il menu diventa un menu Liquid Glass animato. Tutto funziona negli occhiali; il Mac serve solo per installare.
 
-**[Scarica: XREAL Updater 1.0.1 con il firmware per tutti i modelli (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.0.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+**[Scarica: XREAL Updater 1.1 con il firmware per tutti i modelli (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## Novità
 
@@ -30,15 +30,17 @@ Requisiti: sistema **15.1.03.714_20261119**, Pilot 2.1 (originale o Liquid Glass
 
 ## Installazione
 
-L’interfaccia dell’installer è in russo: i pulsanti sono indicati come appaiono.
+L’installer usa la lingua del tuo Mac; puoi cambiarla dal menu con il globo in basso a sinistra.
+
+![XREAL Updater 1.1](../images/updater-it.png)
 
 1. Apri il DMG e collega gli occhiali con un cavo USB-C dati.
-2. Premi «Скачать оригинал XREAL OTA» (scarica il firmware originale XREAL) e conserva il file per tornare indietro.
-3. Premi «Выбрать файл…» (scegli file) e seleziona quello del tuo modello.
-4. Premi «Установить 0.9.9.9» (installa) e non staccare il cavo fino alla fine della verifica.
+2. Premi «Scarica l’originale XREAL» e conserva il file per tornare indietro.
+3. Premi «Scegli file…» e seleziona quello del tuo modello.
+4. Premi «Installa 0.9.9.9» e non staccare il cavo fino alla fine della verifica.
 5. Negli occhiali premi X due volte, poi Formato → Ultrawide → 21:9 → Follow.
 
-**Ritorno all’originale:** scegli il file originale e premi «Восстановить оригинал» (ripristina), oppure usa il sito di aggiornamento XREAL.
+**Ritorno all’originale:** scegli il file originale e premi «Ripristina originale», oppure usa il sito di aggiornamento XREAL.
 
 > Mod sperimentale e non ufficiale, non affiliata a XREAL. Installazione a proprio rischio. Non supportati: ingresso HDR10, 21:9 a 120 Hz, 240 Hz.
 

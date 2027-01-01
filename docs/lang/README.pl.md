@@ -6,7 +6,7 @@
 
 Modyfikacja oprogramowania okularów XREAL. Ekran 21:9 może podążać za głową, a menu zastępuje animowane menu Liquid Glass. Wszystko działa w okularach; Mac jest potrzebny tylko do instalacji.
 
-**[Pobierz: XREAL Updater 1.0.1 z oprogramowaniem dla wszystkich modeli (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.0.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+**[Pobierz: XREAL Updater 1.1 z oprogramowaniem dla wszystkich modeli (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## Nowości
 
@@ -30,15 +30,17 @@ Wymagania: system **15.1.03.714_20261119**, Pilot 2.1 (fabryczny lub Liquid Glas
 
 ## Instalacja
 
-Interfejs instalatora jest po rosyjsku, dlatego przyciski podano tak, jak wyglądają na ekranie.
+Instalator używa języka Twojego Maca; można go zmienić w menu z globusem w lewym dolnym rogu.
+
+![XREAL Updater 1.1](../images/updater-pl.png)
 
 1. Otwórz DMG i podłącz okulary kablem USB-C do przesyłu danych.
-2. Kliknij «Скачать оригинал XREAL OTA» (pobierz oryginalne oprogramowanie XREAL) i zachowaj plik na wypadek powrotu.
-3. Kliknij «Выбрать файл…» (wybierz plik) i wskaż plik dla swojego modelu.
-4. Kliknij «Установить 0.9.9.9» (zainstaluj) i nie odłączaj kabla do końca sprawdzania.
+2. Kliknij «Pobierz oryginał XREAL» i zachowaj plik na wypadek powrotu.
+3. Kliknij «Wybierz plik…» i wskaż plik dla swojego modelu.
+4. Kliknij «Zainstaluj 0.9.9.9» i nie odłączaj kabla do końca sprawdzania.
 5. W okularach naciśnij dwa razy X, potem Format → Ultraszeroki → 21:9 → Follow.
 
-**Powrót do oryginału:** wybierz oryginalny plik i kliknij «Восстановить оригинал» (przywróć), albo użyj strony aktualizacji XREAL.
+**Powrót do oryginału:** wybierz oryginalny plik i kliknij «Przywróć oryginał», albo użyj strony aktualizacji XREAL.
 
 > Eksperymentalna, nieoficjalna modyfikacja, niezwiązana z XREAL. Instalujesz na własne ryzyko. Nieobsługiwane: wejście HDR10, 21:9 przy 120 Hz, 240 Hz.
 

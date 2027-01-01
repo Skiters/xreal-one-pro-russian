@@ -46,7 +46,7 @@ final class Archive {
     }
     let bytes: [UInt8]
     private(set) var entries = [Entry]()
-    private static let broken = Failure("Архив повреждён.")
+    private static var broken: Failure { Failure(tr("Архив повреждён.")) }
 
     init(_ bytes: [UInt8]) throws {
         self.bytes = bytes
@@ -79,7 +79,7 @@ final class Archive {
 
     func read(_ name: String) throws -> [UInt8] {
         let found = files.filter { $0.name == name }
-        guard found.count == 1 else { throw Failure("В архиве нет файла " + name) }
+        guard found.count == 1 else { throw Failure(tr("В архиве нет файла ") + name) }
         return try read(found[0])
     }
     func read(_ e: Entry) throws -> [UInt8] {
@@ -98,7 +98,7 @@ final class Archive {
                     made = compression_decode_buffer(target.baseAddress!, e.size + 1, source.baseAddress! + start, e.packed, nil, COMPRESSION_ZLIB)
                 }
             }
-        default: throw Failure("Неподдерживаемый метод сжатия в архиве.")
+        default: throw Failure(tr("Неподдерживаемый метод сжатия в архиве."))
         }
         guard out.count == e.size, out.withUnsafeBytes({ crc($0) }) == e.crc else { throw Archive.broken }
         return out

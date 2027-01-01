@@ -6,7 +6,7 @@
 
 XREAL 眼镜的固件模组。它让 21:9 屏幕跟随头部移动，并提供带动画的 Liquid Glass 菜单。所有功能都在眼镜上运行，Mac 只用于安装。
 
-**[下载：XREAL Updater 1.0.1（含所有型号固件，DMG）](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.0.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+**[下载：XREAL Updater 1.1（含所有型号固件，DMG）](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## 新增内容
 
@@ -30,15 +30,17 @@ XREAL 眼镜的固件模组。它让 21:9 屏幕跟随头部移动，并提供�
 
 ## 安装
 
-安装程序界面为俄语，下面按屏幕上显示的原样列出按钮。
+安装程序跟随 Mac 的系统语言，也可以用左下角的地球菜单切换。
+
+![XREAL Updater 1.1](../images/updater-zh.png)
 
 1. 打开 DMG，用支持数据传输的 USB-C 线连接眼镜。
-2. 点击「Скачать оригинал XREAL OTA」（下载 XREAL 原厂固件）并保存该文件以便恢复。
-3. 点击「Выбрать файл…」（选择文件），选择对应型号的文件。
-4. 点击「Установить 0.9.9.9」（安装），在检查完成前不要拔线。
+2. 点击「下载 XREAL 原厂固件」并保存该文件以便恢复。
+3. 点击「选择文件…」，选择对应型号的文件。
+4. 点击「安装 0.9.9.9」，在检查完成前不要拔线。
 5. 在眼镜上按两次 X，打开格式页面 → 超宽屏 → 21:9 → 跟随（Follow）。
 
-**恢复原厂：** 选择原厂文件并点击「Восстановить оригинал」（恢复原厂），或使用 XREAL 更新网站。
+**恢复原厂：** 选择原厂文件并点击「恢复原厂」，或使用 XREAL 更新网站。
 
 > 这是实验性的非官方模组，与 XREAL 无关，安装风险自负。不支持：HDR10 输入、120 Hz 下的 21:9、240 Hz。
 

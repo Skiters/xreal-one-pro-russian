@@ -19,8 +19,11 @@ func file(_ m: Model, _ key: String) {
     let r = Catalog.shared.packages.first { $0.key == key }!
     m.bin = URL(fileURLWithPath: "/x/" + r.file); m.firmware = key; m.title = r.title; m.sha256 = r.sha256; m.installable = true
 }
-shot("one") { m in connect(m, 0x438, "XREAL One", "multi", "X1111010", "15.A.00.069_20241211"); file(m, "one-1s-21-lg999m") }
-shot("pro") { m in connect(m, 0x436, "XREAL One Pro X1112010", "pro", "X1112010", "15.A.01.103_20260710"); file(m, "one-pro-21-lg999") }
-shot("wrong", true) { m in connect(m, 0x43e, "XREAL 1S", "multi", "X1113010", "15.A.01.103_20260710"); file(m, "one-pro-21-lg999") }
-shot("empty") { _ in }
-shot("writing", true, NSSize(width: 460, height: 560)) { m in connect(m, 0x43e, "XREAL 1S", "multi", "X1113010", "15.A.01.103_20260710"); file(m, "one-1s-21-lg999m"); m.activity = "update"; m.status = "Передача прошивки. Не отключайте очки."; m.percent = 42 }
+for lang in CommandLine.arguments.dropFirst(2) {
+Language.code = lang
+shot(lang + "-one") { m in connect(m, 0x438, "XREAL One", "multi", "X1111010", "15.A.00.069_20241211"); file(m, "one-1s-21-lg999m") }
+shot(lang + "-pro") { m in connect(m, 0x436, "XREAL One Pro X1112010", "pro", "X1112010", "15.A.01.103_20260710"); file(m, "one-pro-21-lg999") }
+shot(lang + "-wrong", true) { m in connect(m, 0x43e, "XREAL 1S", "multi", "X1113010", "15.A.01.103_20260710"); file(m, "one-pro-21-lg999") }
+shot(lang + "-empty") { _ in }
+shot(lang + "-writing", true, NSSize(width: 460, height: 560)) { m in connect(m, 0x43e, "XREAL 1S", "multi", "X1113010", "15.A.01.103_20260710"); file(m, "one-1s-21-lg999m"); m.activity = "update"; m.status = tr("Передача прошивки. Не отключайте очки."); m.percent = 42 }
+}

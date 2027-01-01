@@ -6,7 +6,7 @@
 
 Úprava firmwaru brýlí XREAL. Obrazovka 21:9 může sledovat pohyb hlavy a menu nahrazuje animované menu Liquid Glass. Vše běží přímo v brýlích, Mac je potřeba jen k instalaci.
 
-**[Stáhnout: XREAL Updater 1.0.1 s firmwarem pro všechny modely (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.0.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+**[Stáhnout: XREAL Updater 1.1 s firmwarem pro všechny modely (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## Co je nového
 
@@ -30,15 +30,17 @@ Požadavky: systém **15.1.03.714_20261119**, Pilot 2.1 (původní nebo Liquid G
 
 ## Instalace
 
-Rozhraní instalátoru je v ruštině, tlačítka jsou proto uvedena tak, jak je uvidíte.
+Instalátor používá jazyk vašeho Macu; změnit ho lze v nabídce s glóbusem vlevo dole.
+
+![XREAL Updater 1.1](../images/updater-cs.png)
 
 1. Otevřete DMG a připojte brýle datovým kabelem USB-C.
-2. Klikněte na «Скачать оригинал XREAL OTA» (stáhnout původní firmware XREAL) a soubor si uschovejte pro návrat.
-3. Klikněte na «Выбрать файл…» (vybrat soubor) a zvolte soubor pro svůj model.
-4. Klikněte na «Установить 0.9.9.9» (instalovat) a neodpojujte kabel, dokud kontrola neskončí.
+2. Klikněte na «Stáhnout originál XREAL» a soubor si uschovejte pro návrat.
+3. Klikněte na «Vybrat soubor…» a zvolte soubor pro svůj model.
+4. Klikněte na «Instalovat 0.9.9.9» a neodpojujte kabel, dokud kontrola neskončí.
 5. V brýlích stiskněte dvakrát X, potom Formát → Ultraširoký → 21:9 → Follow.
 
-**Návrat k originálu:** vyberte původní soubor a klikněte na «Восстановить оригинал» (obnovit), nebo použijte aktualizační web XREAL.
+**Návrat k originálu:** vyberte původní soubor a klikněte na «Obnovit originál», nebo použijte aktualizační web XREAL.
 
 > Experimentální neoficiální úprava bez vazby na XREAL. Instalace na vlastní riziko. Nepodporováno: vstup HDR10, 21:9 při 120 Hz, 240 Hz.
 

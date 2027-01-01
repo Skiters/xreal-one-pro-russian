@@ -13,26 +13,26 @@ func cleanPath(_ name: String) throws -> String {
     let parts = clean.split(separator: "/", omittingEmptySubsequences: false)
     guard !clean.isEmpty, !name.contains("\\"), !name.contains(":"), !name.unicodeScalars.contains(where: { $0.value < 32 }),
           !parts.contains(where: { $0.isEmpty || $0 == "." || $0 == ".." }) else {
-        throw Failure("Недопустимый путь: " + name)
+        throw Failure(tr("Недопустимый путь: ") + name)
     }
     return clean
 }
 func pilotPath(_ name: String) throws -> String {
     let clean = try cleanPath(name)
-    guard clean == "pilot" || clean.hasPrefix("pilot/") else { throw Failure("Недопустимый путь внутри BIN: " + name) }
+    guard clean == "pilot" || clean.hasPrefix("pilot/") else { throw Failure(tr("Недопустимый путь внутри BIN: ") + name) }
     return clean
 }
 /// "<sha256>  ./name" lines of Pilot's own manifest.
 func manifestFiles(_ bytes: [UInt8]) throws -> [String: String] {
-    guard let text = String(bytes: bytes, encoding: .ascii) else { throw Failure("Неверный список файлов.") }
+    guard let text = String(bytes: bytes, encoding: .ascii) else { throw Failure(tr("Неверный список файлов.")) }
     var out = [String: String]()
     for line in text.split(whereSeparator: \.isNewline) {
         let parts = line.split(maxSplits: 1, whereSeparator: { $0 == " " || $0 == "\t" })
-        guard parts.count == 2 else { throw Failure("Неверная строка checksums.sha256.") }
+        guard parts.count == 2 else { throw Failure(tr("Неверная строка checksums.sha256.")) }
         var name = parts[1].drop { $0 == " " || $0 == "\t" }
         if name.hasPrefix("./") { name = name.dropFirst(2) }
         let full = try pilotPath("pilot/" + name), digest = String(parts[0])
-        guard isHex(digest, 64), out[full] == nil else { throw Failure("Неверная строка checksums.sha256.") }
+        guard isHex(digest, 64), out[full] == nil else { throw Failure(tr("Неверная строка checksums.sha256.")) }
         out[full] = digest
     }
     return out
@@ -57,27 +57,27 @@ struct Container {
     }
     static func checkHeader(_ data: [UInt8], _ version: String) throws {
         guard data.count > 64, data.count <= Limit.container, data.u32(4) == data.count - 8, data.u32(8) == 0x1500,
-              data.u32(12) == 4, Array(data[16..<36]) == Array(version.utf8) else { throw Failure("Неверный заголовок прошивки.") }
+              data.u32(12) == 4, Array(data[16..<36]) == Array(version.utf8) else { throw Failure(tr("Неверный заголовок прошивки.")) }
     }
     static func unpack(_ data: [UInt8], _ key: UInt8) throws -> Archive {
         let archive = try Archive(data[64...].map { $0 ^ key })
         let items = archive.entries
-        guard items.count <= Limit.entries, items.reduce(0, { $0 + $1.size }) <= Limit.unpacked else { throw Failure("Слишком большой архив внутри BIN.") }
+        guard items.count <= Limit.entries, items.reduce(0, { $0 + $1.size }) <= Limit.unpacked else { throw Failure(tr("Слишком большой архив внутри BIN.")) }
         var files = Set<String>(), all = Set<String>()
         for e in items {
             let name = try pilotPath(e.name), kind = e.mode & 0o170000
-            guard all.insert(name).inserted else { throw Failure("Повторяющийся путь внутри BIN.") }
+            guard all.insert(name).inserted else { throw Failure(tr("Повторяющийся путь внутри BIN.")) }
             guard kind == 0 || kind == (e.isDirectory ? 0o040000 : 0o100000), e.flags & 1 == 0 else {
-                throw Failure("Ссылки, специальные и зашифрованные файлы в BIN запрещены.")
+                throw Failure(tr("Ссылки, специальные и зашифрованные файлы в BIN запрещены."))
             }
-            guard e.method == 0 || e.method == 8 else { throw Failure("Неподдерживаемый метод сжатия BIN.") }
-            guard e.size <= Limit.file, !e.isDirectory || e.size == 0 else { throw Failure("Превышен допустимый размер файла внутри BIN.") }
+            guard e.method == 0 || e.method == 8 else { throw Failure(tr("Неподдерживаемый метод сжатия BIN.")) }
+            guard e.size <= Limit.file, !e.isDirectory || e.size == 0 else { throw Failure(tr("Превышен допустимый размер файла внутри BIN.")) }
             if !e.isDirectory { files.insert(name) }
         }
         for name in all {
             var parts = name.split(separator: "/").dropLast()
             while !parts.isEmpty {
-                if files.contains(parts.joined(separator: "/")) { throw Failure("Файл используется как каталог внутри BIN.") }
+                if files.contains(parts.joined(separator: "/")) { throw Failure(tr("Файл используется как каталог внутри BIN.")) }
                 parts = parts.dropLast()
             }
         }
@@ -85,22 +85,22 @@ struct Container {
     }
     init(_ data: [UInt8], version: String, key: UInt8) throws {
         try Container.checkHeader(data, version)
-        guard Int(Container.crc(data)) == data.u32(0) else { throw Failure("Неверная контрольная сумма контейнера BIN.") }
+        guard Int(Container.crc(data)) == data.u32(0) else { throw Failure(tr("Неверная контрольная сумма контейнера BIN.")) }
         let archive = try Container.unpack(data, key)
         let list = try archive.read(checksums)
         var expected = try manifestFiles(list)
         let names = Set(archive.files.map(\.name))
-        guard Set(expected.keys) == names.subtracting([checksums]) else { throw Failure("Не все файлы BIN перечислены в checksums.sha256.") }
+        guard Set(expected.keys) == names.subtracting([checksums]) else { throw Failure(tr("Не все файлы BIN перечислены в checksums.sha256.")) }
         let configs = Set(["", "_gf", "_gina", "_hebe"].map { "pilot/conf/pilot_default_config\($0).json" })
         for (name, digest) in expected {
             let bytes = try archive.read(name)
-            guard sha256(bytes) == digest else { throw Failure("Внутренняя контрольная сумма BIN не совпадает: " + name) }
+            guard sha256(bytes) == digest else { throw Failure(tr("Внутренняя контрольная сумма BIN не совпадает: ") + name) }
             if name == "pilot/bin/pilot" || (name.hasPrefix("pilot/bin/") && name.hasSuffix(".so")) { try Container.checkELF(bytes, name) }
             if configs.contains(name) { try Container.checkConfig(bytes, name) }
         }
         func json(_ name: String) throws -> Object? {
             guard names.contains(name) else { return nil }
-            guard let value = try JSONSerialization.jsonObject(with: Data(archive.read(name))) as? Object else { throw Failure("Неверный файл " + name) }
+            guard let value = try JSONSerialization.jsonObject(with: Data(archive.read(name))) as? Object else { throw Failure(tr("Неверный файл ") + name) }
             return value
         }
         build = try json("pilot/xreal-build.json"); target = try json("pilot/xreal-target.json")
@@ -110,17 +110,17 @@ struct Container {
     /// Target and segment bounds. Not a judgement about the code itself.
     static func checkELF(_ d: [UInt8], _ name: String) throws {
         guard d.count >= 64, Array(d[0..<7]) == [0x7f, 0x45, 0x4c, 0x46, 2, 1, 1], [2, 3].contains(d.u16(16)), d.u16(18) == 183 else {
-            throw Failure("Требуется Linux AArch64 ELF64: " + name)
+            throw Failure(tr("Требуется Linux AArch64 ELF64: ") + name)
         }
         let offset = d.u64(32), size = d.u16(54), count = d.u16(56), total = UInt64(d.count)
-        guard size == 56, count > 0, offset >= 64, offset <= total, UInt64(size * count) <= total - offset else { throw Failure("Повреждены заголовки ELF: " + name) }
+        guard size == 56, count > 0, offset >= 64, offset <= total, UInt64(size * count) <= total - offset else { throw Failure(tr("Повреждены заголовки ELF: ") + name) }
         var loads = 0
         for i in 0..<count {
             let at = Int(offset) + i * size, kind = d.u32(at), start = d.u64(at+8), file = d.u64(at+32), memory = d.u64(at+40)
-            guard start <= total, file <= total - start, kind != 1 || file <= memory else { throw Failure("Сегмент ELF выходит за границы файла: " + name) }
+            guard start <= total, file <= total - start, kind != 1 || file <= memory else { throw Failure(tr("Сегмент ELF выходит за границы файла: ") + name) }
             if kind == 1 { loads += 1 }
         }
-        guard loads > 0 else { throw Failure("Нет загружаемых сегментов ELF: " + name) }
+        guard loads > 0 else { throw Failure(tr("Нет загружаемых сегментов ELF: ") + name) }
     }
     static func checkConfig(_ d: [UInt8], _ name: String) throws {
         var out = [UInt8](), i = 0, quoted = false
@@ -136,7 +136,7 @@ struct Container {
         }
         guard let config = try JSONSerialization.jsonObject(with: Data(out)) as? Object,
               config["display"] == nil ? !name.hasSuffix("/pilot_default_config.json") : config["display"] is Object else {
-            throw Failure("Нет секции display в конфигурации: " + name)
+            throw Failure(tr("Нет секции display в конфигурации: ") + name)
         }
     }
 }

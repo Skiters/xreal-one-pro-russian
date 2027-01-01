@@ -1,0 +1,2183 @@
+{
+ " Отличия перечислены в отчёте.": [
+  " Differences are listed in the report.",
+  " 差异见报告。",
+  " 相違はレポートに記載しています。",
+  " 차이점은 보고서에 있습니다.",
+  " Abweichungen stehen im Bericht.",
+  " Les différences figurent dans le rapport.",
+  " Las diferencias figuran en el informe.",
+  " Le differenze sono nel rapporto.",
+  " Różnice są w raporcie.",
+  " Rozdíly jsou ve zprávě."
+ ],
+ "%1. Совпало %2 из %3 файлов.": [
+  "%1. %2 of %3 files match.",
+  "%1。%3 个文件中有 %2 个一致。",
+  "%1。%3ファイル中 %2 ファイルが一致。",
+  "%1. %3개 중 %2개 파일 일치.",
+  "%1. %2 von %3 Dateien stimmen überein.",
+  "%1. %2 fichiers sur %3 concordent.",
+  "%1. Coinciden %2 de %3 archivos.",
+  "%1. Corrispondono %2 file su %3.",
+  "%1. Zgodnych plików: %2 z %3.",
+  "%1. Shoduje se %2 z %3 souborů."
+ ],
+ "0.9.5 (21:9 120 Гц)": [
+  "0.9.5 (21:9 120 Hz)"
+ ],
+ "BIN для установки или ZIP для сравнения": [
+  "BIN to install or ZIP to compare",
+  "安装用 BIN 或比对用 ZIP",
+  "インストール用BINか照合用ZIP",
+  "설치용 BIN 또는 비교용 ZIP",
+  "BIN zum Installieren oder ZIP zum Vergleichen",
+  "BIN à installer ou ZIP à comparer",
+  "BIN para instalar o ZIP para comparar",
+  "BIN da installare o ZIP da confrontare",
+  "BIN do instalacji lub ZIP do porównania",
+  "BIN k instalaci nebo ZIP k porovnání"
+ ],
+ "BIN предназначен для другой модели очков.": [
+  "This BIN is for a different glasses model."
+ ],
+ "Build ID не совпадает с manifest BIN.": [
+  "The build ID does not match the BIN manifest."
+ ],
+ "Liquid Glass 0.9.5 (21:9 120 Гц)": [
+  "Liquid Glass 0.9.5 (21:9 120 Hz)"
+ ],
+ "Pilot 2.0 RU · 714 · Тест": [
+  "Pilot 2.0 · 714 · Test"
+ ],
+ "USB и версии. Файл не выбран.": [
+  "USB and versions. No file selected.",
+  "USB 与版本。未选择文件。",
+  "USBとバージョン。ファイル未選択。",
+  "USB 및 버전. 선택한 파일 없음.",
+  "USB und Versionen. Keine Datei gewählt.",
+  "USB et versions. Aucun fichier choisi.",
+  "USB y versiones. Sin archivo elegido.",
+  "USB e versioni. Nessun file scelto.",
+  "USB i wersje. Nie wybrano pliku.",
+  "USB a verze. Žádný soubor."
+ ],
+ "XREAL изменил версию OTA. Для нового выпуска требуется проверка совместимости.": [
+  "XREAL changed the OTA version. A new release needs a compatibility check."
+ ],
+ "XREAL: запись и проверка": [
+  "XREAL: writing and verification"
+ ],
+ "ZIP содержит ресурсы. Для записи требуется установочный BIN.": [
+  "The ZIP contains resources. Writing needs an installation BIN.",
+  "ZIP 内是资源文件。写入需要安装用 BIN。",
+  "ZIPはリソースです。書き込みにはインストール用BINが必要です。",
+  "ZIP은 리소스 파일입니다. 쓰기에는 설치용 BIN이 필요합니다.",
+  "Die ZIP enthält Ressourcen. Zum Schreiben wird ein Installations-BIN benötigt.",
+  "Le ZIP contient des ressources. L’écriture nécessite un BIN d’installation.",
+  "El ZIP contiene recursos. Para escribir se necesita un BIN de instalación.",
+  "Lo ZIP contiene risorse. Per scrivere serve un BIN di installazione.",
+  "ZIP zawiera zasoby. Do zapisu potrzebny jest instalacyjny BIN.",
+  "ZIP obsahuje zdroje. K zápisu je potřeba instalační BIN."
+ ],
+ "Архив повреждён.": [
+  "The archive is damaged."
+ ],
+ "Библиотеки профиля 603: совпали %1, отличаются %2, нет данных %3.": [
+  "Profile 603 libraries: %1 match, %2 differ, %3 no data.",
+  "603 配置库：一致 %1，不同 %2，无数据 %3。",
+  "603プロファイルのライブラリ：一致 %1、相違 %2、データなし %3。",
+  "603 프로필 라이브러리: 일치 %1, 불일치 %2, 데이터 없음 %3.",
+  "Bibliotheken Profil 603: %1 gleich, %2 anders, %3 ohne Daten.",
+  "Bibliothèques du profil 603 : %1 identiques, %2 différentes, %3 sans données.",
+  "Bibliotecas del perfil 603: %1 iguales, %2 distintas, %3 sin datos.",
+  "Librerie profilo 603: %1 uguali, %2 diverse, %3 senza dati.",
+  "Biblioteki profilu 603: zgodne %1, różne %2, brak danych %3.",
+  "Knihovny profilu 603: shodné %1, odlišné %2, bez dat %3."
+ ],
+ "В ZIP пять изменённых файлов. Доступно только сравнение без записи в очки.": [
+  "The ZIP holds five changed files. Only comparison is available; nothing is written.",
+  "ZIP 内有五个修改文件，仅可比对，不写入眼镜。",
+  "ZIPには変更ファイルが5つ。照合のみで書き込みません。",
+  "ZIP에는 수정 파일 5개가 있습니다. 비교만 가능하며 쓰지 않습니다.",
+  "Die ZIP enthält fünf geänderte Dateien. Nur Vergleich, kein Schreiben.",
+  "Le ZIP contient cinq fichiers modifiés. Comparaison seulement, sans écriture.",
+  "El ZIP tiene cinco archivos modificados. Solo comparación, sin escribir.",
+  "Lo ZIP contiene cinque file modificati. Solo confronto, senza scrittura.",
+  "ZIP zawiera pięć zmienionych plików. Tylko porównanie, bez zapisu.",
+  "ZIP obsahuje pět změněných souborů. Pouze porovnání bez zápisu."
+ ],
+ "В архиве нет файла ": [
+  "The archive has no file "
+ ],
+ "В этой папке уже есть проверенный оригинал XREAL. Файл сохранён без изменений.": [
+  "This folder already has a verified XREAL original. The file was kept unchanged.",
+  "该文件夹中已有验证过的 XREAL 原厂固件，文件保持不变。",
+  "このフォルダには確認済みのXREAL純正があります。ファイルはそのままです。",
+  "이 폴더에 확인된 XREAL 순정이 이미 있습니다. 파일을 그대로 두었습니다.",
+  "Im Ordner liegt bereits ein geprüftes XREAL-Original. Datei unverändert.",
+  "Un original XREAL vérifié existe déjà ici. Fichier conservé.",
+  "Ya hay un original de XREAL verificado. El archivo no se ha cambiado.",
+  "Nella cartella c’è già un originale XREAL verificato. File invariato.",
+  "W folderze jest już sprawdzony oryginał XREAL. Plik bez zmian.",
+  "Ve složce už je ověřený originál XREAL. Soubor zůstal beze změny."
+ ],
+ "Вернуть оригинал можно здесь же или на сайте XREAL.\n\n": [
+  "You can restore the original here or on the XREAL site.\n\n",
+  "可在此处或 XREAL 网站恢复原厂。\n\n",
+  "純正への復元はここかXREALのサイトでできます。\n\n",
+  "여기나 XREAL 사이트에서 순정으로 되돌릴 수 있습니다.\n\n",
+  "Das Original lässt sich hier oder auf der XREAL-Seite wiederherstellen.\n\n",
+  "L’original peut être restauré ici ou sur le site XREAL.\n\n",
+  "Puedes restaurar el original aquí o en la web de XREAL.\n\n",
+  "Puoi ripristinare l’originale qui o sul sito XREAL.\n\n",
+  "Oryginał można przywrócić tutaj lub na stronie XREAL.\n\n",
+  "Originál lze obnovit zde nebo na webu XREAL.\n\n"
+ ],
+ "Версии SoC, DSP и Pilot, исходные байты SKU и файлы, доступные через протокол экспорта XREAL.": [
+  "SoC, DSP and Pilot versions, raw SKU bytes and files available through the XREAL export protocol.",
+  "SoC、DSP、Pilot 版本，SKU 原始字节，以及可通过 XREAL 导出协议获取的文件。",
+  "SoC・DSP・Pilotのバージョン、SKUの生データ、XREALのエクスポート方式で取得できるファイル。",
+  "SoC, DSP, Pilot 버전, SKU 원본 바이트, XREAL 내보내기 프로토콜로 받을 수 있는 파일.",
+  "SoC-, DSP- und Pilot-Versionen, SKU-Rohdaten und über das XREAL-Exportprotokoll verfügbare Dateien.",
+  "Versions SoC, DSP et Pilot, octets SKU bruts et fichiers accessibles via le protocole d’export XREAL.",
+  "Versiones de SoC, DSP y Pilot, bytes del SKU y archivos disponibles por el protocolo de exportación XREAL.",
+  "Versioni SoC, DSP e Pilot, byte SKU grezzi e file disponibili tramite il protocollo di esportazione XREAL.",
+  "Wersje SoC, DSP i Pilot, surowe bajty SKU i pliki dostępne przez protokół eksportu XREAL.",
+  "Verze SoC, DSP a Pilot, surové bajty SKU a soubory dostupné přes exportní protokol XREAL."
+ ],
+ "Версия ": [
+  "Version ",
+  "版本 ",
+  "バージョン ",
+  "버전 ",
+  "Version ",
+  "Version ",
+  "Versión ",
+  "Versione ",
+  "Wersja ",
+  "Verze "
+ ],
+ "Внутренняя контрольная сумма BIN не совпадает: ": [
+  "Internal BIN checksum mismatch: "
+ ],
+ "Возврат с тестовой версии 2.0 на заводскую 2.1.": [
+  "Return from test version 2.0 to factory 2.1.",
+  "从测试版 2.0 返回原厂 2.1。",
+  "テスト版2.0から純正2.1に戻します。",
+  "테스트 버전 2.0에서 순정 2.1로 돌아갑니다.",
+  "Rückkehr von Testversion 2.0 zum Werksstand 2.1.",
+  "Retour de la version de test 2.0 vers la 2.1 d’origine.",
+  "Volver de la versión de prueba 2.0 a la 2.1 de fábrica.",
+  "Ritorno dalla versione di prova 2.0 alla 2.1 di fabbrica.",
+  "Powrót z wersji testowej 2.0 do fabrycznej 2.1.",
+  "Návrat z testovací verze 2.0 na původní 2.1."
+ ],
+ "Восстановить оригинал": [
+  "Restore original",
+  "恢复原厂",
+  "純正に戻す",
+  "순정 복원",
+  "Original wiederherstellen",
+  "Restaurer l’original",
+  "Restaurar original",
+  "Ripristina originale",
+  "Przywróć oryginał",
+  "Obnovit originál"
+ ],
+ "Восстановить оригинал XREAL?": [
+  "Restore the XREAL original?",
+  "恢复 XREAL 原厂固件？",
+  "XREAL純正に戻しますか？",
+  "XREAL 순정을 복원할까요?",
+  "XREAL-Original wiederherstellen?",
+  "Restaurer l’original XREAL ?",
+  "¿Restaurar el original de XREAL?",
+  "Ripristinare l’originale XREAL?",
+  "Przywrócić oryginał XREAL?",
+  "Obnovit originál XREAL?"
+ ],
+ "Вставить": [
+  "Paste",
+  "粘贴",
+  "ペースト",
+  "붙여넣기",
+  "Einsetzen",
+  "Coller",
+  "Pegar",
+  "Incolla",
+  "Wklej",
+  "Vložit"
+ ],
+ "Выберите очки": [
+  "Select glasses",
+  "选择眼镜",
+  "グラスを選択",
+  "안경 선택",
+  "Brille wählen",
+  "Choisir les lunettes",
+  "Elige las gafas",
+  "Scegli gli occhiali",
+  "Wybierz okulary",
+  "Vyberte brýle"
+ ],
+ "Выберите очки в списке.": [
+  "Select the glasses in the list.",
+  "请在列表中选择眼镜。",
+  "一覧からグラスを選んでください。",
+  "목록에서 안경을 선택하세요.",
+  "Wähle die Brille in der Liste.",
+  "Choisissez les lunettes dans la liste.",
+  "Elige las gafas en la lista.",
+  "Scegli gli occhiali nell’elenco.",
+  "Wybierz okulary z listy.",
+  "Vyberte brýle v seznamu."
+ ],
+ "Выберите очки для сверки или файл BIN для установки.": [
+  "Select glasses to compare, or a BIN file to install.",
+  "选择眼镜进行比对，或选择 BIN 文件进行安装。",
+  "照合するグラス、またはインストールするBINを選んでください。",
+  "비교할 안경이나 설치할 BIN 파일을 선택하세요.",
+  "Brille zum Vergleichen oder BIN zum Installieren wählen.",
+  "Choisissez des lunettes à comparer ou un BIN à installer.",
+  "Elige gafas para comparar o un BIN para instalar.",
+  "Scegli gli occhiali da confrontare o un BIN da installare.",
+  "Wybierz okulary do porównania lub BIN do instalacji.",
+  "Vyberte brýle k porovnání nebo BIN k instalaci."
+ ],
+ "Выберите папку для загрузки.": [
+  "Choose a download folder.",
+  "请选择下载文件夹。",
+  "ダウンロード先を選んでください。",
+  "다운로드 폴더를 선택하세요.",
+  "Wähle einen Download-Ordner.",
+  "Choisissez un dossier de téléchargement.",
+  "Elige una carpeta de descarga.",
+  "Scegli una cartella di download.",
+  "Wybierz folder pobierania.",
+  "Vyberte složku ke stažení."
+ ],
+ "Выберите папку для оригинала Pilot 2.1. Существующий файл с тем же именем останется без изменений.": [
+  "Choose a folder for the original Pilot 2.1. An existing file with the same name stays unchanged.",
+  "请为原厂 Pilot 2.1 选择文件夹。同名现有文件保持不变。",
+  "純正Pilot 2.1の保存先を選んでください。同名の既存ファイルは変更しません。",
+  "순정 Pilot 2.1을 저장할 폴더를 선택하세요. 같은 이름의 파일은 그대로 둡니다.",
+  "Ordner für das Original-Pilot 2.1 wählen. Gleichnamige Dateien bleiben unverändert.",
+  "Choisissez un dossier pour le Pilot 2.1 d’origine. Un fichier du même nom reste inchangé.",
+  "Elige una carpeta para el Pilot 2.1 original. Un archivo con el mismo nombre no se modifica.",
+  "Scegli una cartella per il Pilot 2.1 originale. Un file con lo stesso nome resta invariato.",
+  "Wybierz folder dla oryginalnego Pilot 2.1. Istniejący plik o tej nazwie pozostanie bez zmian.",
+  "Vyberte složku pro původní Pilot 2.1. Existující soubor stejného jména zůstane beze změny."
+ ],
+ "Выберите устройство.": [
+  "Select a device.",
+  "请选择设备。",
+  "デバイスを選択してください。",
+  "장치를 선택하세요.",
+  "Wähle ein Gerät.",
+  "Sélectionnez un appareil.",
+  "Selecciona un dispositivo.",
+  "Seleziona un dispositivo.",
+  "Wybierz urządzenie.",
+  "Vyberte zařízení."
+ ],
+ "Выбранные очки отключены. Подключите их и обновите список.": [
+  "The selected glasses are disconnected. Connect them and refresh the list.",
+  "所选眼镜已断开。请连接后刷新列表。",
+  "選択したグラスが切断されました。接続して一覧を更新してください。",
+  "선택한 안경이 분리되었습니다. 연결한 뒤 목록을 새로 고치세요.",
+  "Die gewählte Brille ist getrennt. Verbinde sie und aktualisiere die Liste.",
+  "Les lunettes choisies sont déconnectées. Rebranchez-les et actualisez la liste.",
+  "Las gafas seleccionadas están desconectadas. Conéctalas y actualiza la lista.",
+  "Gli occhiali selezionati sono scollegati. Collegali e aggiorna l’elenco.",
+  "Wybrane okulary są odłączone. Podłącz je i odśwież listę.",
+  "Vybrané brýle jsou odpojeny. Připojte je a obnovte seznam."
+ ],
+ "Выбрать": [
+  "Choose",
+  "选择",
+  "選択",
+  "선택",
+  "Wählen",
+  "Choisir",
+  "Elegir",
+  "Scegli",
+  "Wybierz",
+  "Vybrat"
+ ],
+ "Выбрать всё": [
+  "Select All",
+  "全选",
+  "すべてを選択",
+  "모두 선택",
+  "Alles auswählen",
+  "Tout sélectionner",
+  "Seleccionar todo",
+  "Seleziona tutto",
+  "Zaznacz wszystko",
+  "Vybrat vše"
+ ],
+ "Выбрать файл…": [
+  "Choose file…",
+  "选择文件…",
+  "ファイルを選択…",
+  "파일 선택…",
+  "Datei wählen…",
+  "Choisir un fichier…",
+  "Elegir archivo…",
+  "Scegli file…",
+  "Wybierz plik…",
+  "Vybrat soubor…"
+ ],
+ "Готово. Все проверяемые файлы совпадают с прошивкой.": [
+  "Done. All checked files match the firmware.",
+  "完成。所有检查的文件与固件一致。",
+  "完了。確認した全ファイルがファームウェアと一致します。",
+  "완료. 확인한 모든 파일이 펌웨어와 일치합니다.",
+  "Fertig. Alle geprüften Dateien stimmen überein.",
+  "Terminé. Tous les fichiers vérifiés concordent.",
+  "Listo. Todos los archivos comprobados coinciden.",
+  "Fatto. Tutti i file controllati corrispondono.",
+  "Gotowe. Wszystkie sprawdzone pliki się zgadzają.",
+  "Hotovo. Všechny kontrolované soubory se shodují."
+ ],
+ "Дамп устройства": [
+  "Device dump",
+  "设备转储",
+  "デバイスダンプ",
+  "장치 덤프",
+  "Geräte-Dump",
+  "Dump de l’appareil",
+  "Volcado del dispositivo",
+  "Dump del dispositivo",
+  "Zrzut urządzenia",
+  "Výpis zařízení"
+ ],
+ "Диагностика": [
+  "Diagnostics",
+  "诊断",
+  "診断",
+  "진단",
+  "Diagnose",
+  "Diagnostic",
+  "Diagnóstico",
+  "Diagnostica",
+  "Diagnostyka",
+  "Diagnostika"
+ ],
+ "Для этих очков или версии системы нет сборки. Обновите очки на сайте XREAL или сохраните дамп.": [
+  "There is no build for these glasses or system version. Update the glasses on the XREAL site or save a dump.",
+  "没有适用于此眼镜或系统版本的固件。请在 XREAL 网站更新眼镜或保存转储。",
+  "このグラスやシステム版に対応するビルドがありません。XREALのサイトで更新するか、ダンプを保存してください。",
+  "이 안경이나 시스템 버전용 빌드가 없습니다. XREAL 사이트에서 업데이트하거나 덤프를 저장하세요.",
+  "Für diese Brille oder Systemversion gibt es keine Version. Auf der XREAL-Seite aktualisieren oder Dump speichern.",
+  "Aucune version pour ces lunettes ou ce système. Mettez-les à jour sur le site XREAL ou enregistrez un dump.",
+  "No hay versión para estas gafas o sistema. Actualízalas en la web de XREAL o guarda un volcado.",
+  "Nessuna versione per questi occhiali o sistema. Aggiornali sul sito XREAL o salva un dump.",
+  "Brak wersji dla tych okularów lub systemu. Zaktualizuj je na stronie XREAL albo zapisz zrzut.",
+  "Pro tyto brýle nebo verzi systému není sestavení. Aktualizujte na webu XREAL nebo uložte výpis."
+ ],
+ "Для этих очков сверка не поддерживается.": [
+  "Comparison is not supported for these glasses.",
+  "此眼镜不支持比对。",
+  "このグラスでは照合できません。",
+  "이 안경은 비교를 지원하지 않습니다.",
+  "Der Vergleich wird für diese Brille nicht unterstützt.",
+  "La comparaison n’est pas prise en charge pour ces lunettes.",
+  "La comparación no es compatible con estas gafas.",
+  "Il confronto non è supportato per questi occhiali.",
+  "Porównanie nie jest obsługiwane dla tych okularów.",
+  "Porovnání pro tyto brýle není podporováno."
+ ],
+ "Дождитесь завершения текущей операции.": [
+  "Wait for the current operation to finish.",
+  "请等待当前操作完成。",
+  "現在の操作が終わるまでお待ちください。",
+  "현재 작업이 끝날 때까지 기다리세요.",
+  "Bitte das Ende des laufenden Vorgangs abwarten.",
+  "Attendez la fin de l’opération en cours.",
+  "Espera a que termine la operación actual.",
+  "Attendi la fine dell’operazione in corso.",
+  "Poczekaj na koniec bieżącej operacji.",
+  "Počkejte na dokončení operace."
+ ],
+ "Достигнут лимит данных.": [
+  "Data limit reached.",
+  "已达到数据上限。",
+  "データ上限に達しました。",
+  "데이터 한도에 도달했습니다.",
+  "Datenlimit erreicht.",
+  "Limite de données atteinte.",
+  "Se alcanzó el límite de datos.",
+  "Limite dati raggiunto.",
+  "Osiągnięto limit danych.",
+  "Dosažen limit dat."
+ ],
+ "Завершить XREAL Updater": [
+  "Quit XREAL Updater",
+  "退出 XREAL Updater",
+  "XREAL Updaterを終了",
+  "XREAL Updater 종료",
+  "XREAL Updater beenden",
+  "Quitter XREAL Updater",
+  "Salir de XREAL Updater",
+  "Esci da XREAL Updater",
+  "Zakończ XREAL Updater",
+  "Ukončit XREAL Updater"
+ ],
+ "Заводская прошивка без русского языка и Liquid Glass.": [
+  "Factory firmware without Liquid Glass.",
+  "不含 Liquid Glass 的原厂固件。",
+  "Liquid Glassのない純正ファームウェア。",
+  "Liquid Glass가 없는 순정 펌웨어.",
+  "Werksfirmware ohne Liquid Glass.",
+  "Firmware d’origine sans Liquid Glass.",
+  "Firmware de fábrica sin Liquid Glass.",
+  "Firmware di fabbrica senza Liquid Glass.",
+  "Fabryczne oprogramowanie bez Liquid Glass.",
+  "Původní firmware bez Liquid Glass."
+ ],
+ "Заводской Pilot 2.1": [
+  "Factory Pilot 2.1",
+  "原厂 Pilot 2.1",
+  "純正 Pilot 2.1",
+  "순정 Pilot 2.1",
+  "Werks-Pilot 2.1",
+  "Pilot 2.1 d’origine",
+  "Pilot 2.1 de fábrica",
+  "Pilot 2.1 di fabbrica",
+  "Fabryczny Pilot 2.1",
+  "Původní Pilot 2.1"
+ ],
+ "Заводской Pilot 2.1 для One, One Pro и 1S. Только загрузка на Mac.": [
+  "Factory Pilot 2.1 for One, One Pro and 1S. Download to the Mac only.",
+  "适用于 One、One Pro、1S 的原厂 Pilot 2.1，仅下载到 Mac。",
+  "One、One Pro、1S用の純正Pilot 2.1。Macへの保存のみ。",
+  "One, One Pro, 1S용 순정 Pilot 2.1. Mac에 저장만 합니다.",
+  "Werks-Pilot 2.1 für One, One Pro und 1S. Nur Download auf den Mac.",
+  "Pilot 2.1 d’origine pour One, One Pro et 1S. Téléchargement sur le Mac uniquement.",
+  "Pilot 2.1 de fábrica para One, One Pro y 1S. Solo descarga en el Mac.",
+  "Pilot 2.1 di fabbrica per One, One Pro e 1S. Solo download sul Mac.",
+  "Fabryczny Pilot 2.1 dla One, One Pro i 1S. Tylko pobranie na Maca.",
+  "Původní Pilot 2.1 pro One, One Pro a 1S. Pouze stažení do Macu."
+ ],
+ "Загрузка заводского Pilot 2.1 с сервера XREAL…": [
+  "Downloading the factory Pilot 2.1 from XREAL…",
+  "正在从 XREAL 服务器下载原厂 Pilot 2.1…",
+  "XREALから純正Pilot 2.1をダウンロード中…",
+  "XREAL 서버에서 순정 Pilot 2.1 다운로드 중…",
+  "Werks-Pilot 2.1 von XREAL herunterladen…",
+  "Téléchargement du Pilot 2.1 d’origine depuis XREAL…",
+  "Descargando el Pilot 2.1 de fábrica desde XREAL…",
+  "Download del Pilot 2.1 di fabbrica da XREAL…",
+  "Pobieranie fabrycznego Pilot 2.1 z XREAL…",
+  "Stahování původního Pilot 2.1 ze serveru XREAL…"
+ ],
+ "Загрузка оригинала XREAL…": [
+  "Downloading the XREAL original…",
+  "正在下载 XREAL 原厂固件…",
+  "XREAL純正をダウンロード中…",
+  "XREAL 순정 다운로드 중…",
+  "XREAL-Original wird geladen…",
+  "Téléchargement de l’original XREAL…",
+  "Descargando el original de XREAL…",
+  "Download dell’originale XREAL…",
+  "Pobieranie oryginału XREAL…",
+  "Stahování originálu XREAL…"
+ ],
+ "Закройте страницу обновления XREAL. Не отключайте очки до конца проверки.": [
+  "Close the XREAL update page. Do not disconnect the glasses until the check ends.",
+  "请关闭 XREAL 更新网页。检查结束前请勿断开眼镜。",
+  "XREALの更新ページを閉じてください。確認が終わるまで外さないでください。",
+  "XREAL 업데이트 페이지를 닫으세요. 확인이 끝날 때까지 분리하지 마세요.",
+  "XREAL-Update-Seite schließen. Brille bis zum Ende nicht trennen.",
+  "Fermez la page de mise à jour XREAL. Ne débranchez pas avant la fin.",
+  "Cierra la web de actualización de XREAL. No desconectes hasta el final.",
+  "Chiudi la pagina di aggiornamento XREAL. Non scollegare fino alla fine.",
+  "Zamknij stronę aktualizacji XREAL. Nie odłączaj do końca sprawdzania.",
+  "Zavřete aktualizační stránku XREAL. Neodpojujte do konce kontroly."
+ ],
+ "Закрыть": [
+  "Close",
+  "关闭",
+  "閉じる",
+  "닫기",
+  "Schließen",
+  "Fermer",
+  "Cerrar",
+  "Chiudi",
+  "Zamknij",
+  "Zavřít"
+ ],
+ "Запись доступна только из окна программы.": [
+  "Writing is available only in the app window.",
+  "只能在程序窗口中写入。",
+  "書き込みはアプリの画面からのみ可能です。",
+  "쓰기는 앱 창에서만 가능합니다.",
+  "Schreiben ist nur im Programmfenster möglich.",
+  "L’écriture n’est possible que depuis la fenêtre.",
+  "Solo se puede escribir desde la ventana de la app.",
+  "La scrittura è possibile solo dalla finestra.",
+  "Zapis dostępny tylko z okna programu.",
+  "Zápis je možný jen z okna aplikace."
+ ],
+ "Запись не начата.": [
+  "Writing did not start.",
+  "未开始写入。",
+  "書き込みは開始していません。",
+  "쓰기를 시작하지 않았습니다.",
+  "Schreiben nicht gestartet.",
+  "Écriture non commencée.",
+  "No se empezó a escribir.",
+  "Scrittura non avviata.",
+  "Zapis nie rozpoczęty.",
+  "Zápis nezačal."
+ ],
+ "Карта видеопамяти отличается от проверенного профиля. Запись не начата.": [
+  "The video memory map differs from the verified profile. Writing did not start.",
+  "显存布局与已验证配置不同。未开始写入。",
+  "ビデオメモリ配置が確認済みと異なります。書き込みは開始していません。",
+  "비디오 메모리 맵이 확인된 프로필과 다릅니다. 쓰기를 시작하지 않았습니다.",
+  "Videospeicher weicht vom geprüften Profil ab. Schreiben nicht gestartet.",
+  "La carte mémoire vidéo diffère du profil vérifié. Écriture non commencée.",
+  "El mapa de memoria de vídeo es distinto. No se empezó a escribir.",
+  "La mappa della memoria video è diversa. Scrittura non avviata.",
+  "Mapa pamięci wideo się różni. Zapis nie rozpoczęty.",
+  "Mapa videopaměti se liší. Zápis nezačal."
+ ],
+ "Команда записи запрещена при чтении.": [
+  "A write command is not allowed while reading."
+ ],
+ "Копировать": [
+  "Copy",
+  "复制",
+  "コピー",
+  "복사",
+  "Kopieren",
+  "Copier",
+  "Copiar",
+  "Copia",
+  "Kopiuj",
+  "Kopírovat"
+ ],
+ "Можно выбрать новый PID или неизвестный SKU. В папке появятся report.json, архивы и извлечённые файлы. Полнота зависит от устройства. Дамп может содержать идентификаторы и настройки.": [
+  "You can pick a new PID or an unknown SKU. The folder gets report.json, archives and extracted files. Completeness depends on the device. The dump may contain identifiers and settings.",
+  "可选择新的 PID 或未知 SKU。文件夹中会生成 report.json、压缩包和解出的文件。完整度取决于设备。转储可能包含标识和设置。",
+  "新しいPIDや未知のSKUも選べます。フォルダにreport.json、アーカイブ、展開ファイルが作られます。内容は機器次第で、識別子や設定を含む場合があります。",
+  "새 PID나 알 수 없는 SKU도 선택할 수 있습니다. 폴더에 report.json, 압축 파일, 추출 파일이 생깁니다. 완전성은 장치에 따라 다르며 식별자와 설정이 포함될 수 있습니다.",
+  "Auch neue PID oder unbekannte SKU wählbar. Im Ordner: report.json, Archive und entpackte Dateien. Vollständigkeit hängt vom Gerät ab. Der Dump kann Kennungen und Einstellungen enthalten.",
+  "Vous pouvez choisir un nouveau PID ou un SKU inconnu. Le dossier recevra report.json, les archives et les fichiers. Le dump peut contenir des identifiants et réglages.",
+  "Puedes elegir un PID nuevo o SKU desconocido. La carpeta tendrá report.json, archivos comprimidos y extraídos. Puede contener identificadores y ajustes.",
+  "Puoi scegliere un nuovo PID o SKU sconosciuto. Nella cartella: report.json, archivi e file estratti. Può contenere identificativi e impostazioni.",
+  "Można wybrać nowy PID lub nieznane SKU. W folderze pojawią się report.json, archiwa i pliki. Zrzut może zawierać identyfikatory i ustawienia.",
+  "Lze vybrat nové PID nebo neznámé SKU. Ve složce bude report.json, archivy a soubory. Výpis může obsahovat identifikátory a nastavení."
+ ],
+ "На XREAL 1S её ещё никто не запускал, очки могут не включиться. ": [
+  "Nobody has run it on XREAL 1S yet; the glasses may not start. ",
+  "尚无人在 XREAL 1S 上运行过，眼镜可能无法启动。",
+  "XREAL 1Sではまだ誰も動かしていません。起動しない可能性があります。",
+  "XREAL 1S에서는 아직 실행된 적이 없어 안경이 켜지지 않을 수 있습니다. ",
+  "Auf der XREAL 1S wurde sie noch nie ausgeführt; die Brille startet eventuell nicht. ",
+  "Personne ne l’a encore lancée sur XREAL 1S ; les lunettes pourraient ne pas démarrer. ",
+  "Nadie la ha ejecutado aún en XREAL 1S; las gafas podrían no arrancar. ",
+  "Nessuno l’ha ancora provata su XREAL 1S; gli occhiali potrebbero non avviarsi. ",
+  "Nikt jej jeszcze nie uruchomił na XREAL 1S; okulary mogą się nie włączyć. ",
+  "Na XREAL 1S ji ještě nikdo nespustil; brýle se nemusí zapnout. "
+ ],
+ "На XREAL 1S эту сборку ещё не запускали.": [
+  "This build has not been run on XREAL 1S yet.",
+  "此版本尚未在 XREAL 1S 上运行过。",
+  "このビルドはXREAL 1Sでまだ動かしていません。",
+  "이 빌드는 아직 XREAL 1S에서 실행되지 않았습니다.",
+  "Diese Version lief noch nicht auf der XREAL 1S.",
+  "Cette version n’a pas encore été lancée sur XREAL 1S.",
+  "Esta versión aún no se ha ejecutado en XREAL 1S.",
+  "Questa versione non è ancora stata provata su XREAL 1S.",
+  "Tej wersji nie uruchamiano jeszcze na XREAL 1S.",
+  "Toto sestavení na XREAL 1S ještě neběželo."
+ ],
+ "На очках другая версия Pilot. Выберите соответствующую прошивку.": [
+  "The glasses run a different Pilot version. Choose the matching firmware.",
+  "眼镜上是另一版本的 Pilot。请选择匹配的固件。",
+  "グラスのPilotバージョンが異なります。対応するファームウェアを選んでください。",
+  "안경의 Pilot 버전이 다릅니다. 맞는 펌웨어를 선택하세요.",
+  "Auf der Brille läuft eine andere Pilot-Version. Wähle die passende Firmware.",
+  "Les lunettes ont une autre version de Pilot. Choisissez le firmware correspondant.",
+  "Las gafas tienen otra versión de Pilot. Elige el firmware correspondiente.",
+  "Gli occhiali hanno un’altra versione di Pilot. Scegli il firmware corrispondente.",
+  "Okulary mają inną wersję Pilot. Wybierz pasujące oprogramowanie.",
+  "Brýle mají jinou verzi Pilot. Zvolte odpovídající firmware."
+ ],
+ "На очках неизвестная сборка Pilot 2.0. Восстановление не начато.": [
+  "The glasses have an unknown Pilot 2.0 build. Restore was not started.",
+  "眼镜上是未知的 Pilot 2.0 版本，未开始恢复。",
+  "グラスのPilot 2.0ビルドは不明です。復元は開始していません。",
+  "안경의 Pilot 2.0 빌드를 알 수 없습니다. 복원을 시작하지 않았습니다.",
+  "Unbekannter Pilot-2.0-Stand auf der Brille. Wiederherstellung nicht gestartet.",
+  "Version Pilot 2.0 inconnue sur les lunettes. Restauration non lancée.",
+  "Versión Pilot 2.0 desconocida en las gafas. No se inició la restauración.",
+  "Versione Pilot 2.0 sconosciuta sugli occhiali. Ripristino non avviato.",
+  "Nieznana wersja Pilot 2.0 w okularach. Nie rozpoczęto przywracania.",
+  "Na brýlích je neznámé sestavení Pilot 2.0. Obnova nezačala."
+ ],
+ "На очках сейчас: %1. Прямой переход на «%2» не предусмотрен. Сначала восстановите оригинал XREAL. Запись не начата.": [
+  "The glasses have: %1. Direct change to «%2» is not supported. Restore the XREAL original first. Writing did not start.",
+  "眼镜当前为：%1。不支持直接切换到“%2”。请先恢复 XREAL 原厂固件。未开始写入。",
+  "グラスの現在の状態：%1。「%2」への直接の移行はできません。先にXREAL純正に戻してください。書き込みは開始していません。",
+  "현재 안경: %1. «%2»(으)로 바로 전환할 수 없습니다. 먼저 XREAL 순정을 복원하세요. 쓰기를 시작하지 않았습니다.",
+  "Auf der Brille: %1. Direkter Wechsel zu «%2» nicht möglich. Zuerst das XREAL-Original wiederherstellen. Schreiben nicht gestartet.",
+  "Sur les lunettes : %1. Passage direct à «%2» impossible. Restaurez d’abord l’original XREAL. Écriture non commencée.",
+  "En las gafas: %1. No se puede pasar directamente a «%2». Restaura primero el original de XREAL. No se empezó a escribir.",
+  "Sugli occhiali: %1. Passaggio diretto a «%2» non previsto. Ripristina prima l’originale XREAL. Scrittura non avviata.",
+  "W okularach: %1. Bezpośrednie przejście na «%2» niemożliwe. Najpierw przywróć oryginał XREAL. Zapis nie rozpoczęty.",
+  "V brýlích je: %1. Přímý přechod na «%2» není možný. Nejprve obnovte originál XREAL. Zápis nezačal."
+ ],
+ "На очках уже стоит эта сборка. Выполните проверку без записи.": [
+  "This build is already on the glasses. Use the check without writing.",
+  "眼镜上已是此版本。请使用“仅检查不写入”。",
+  "このビルドはすでに入っています。書き込みなしの確認を使ってください。",
+  "이 빌드는 이미 설치되어 있습니다. 쓰기 없이 확인을 사용하세요.",
+  "Diese Version ist bereits auf der Brille. Nutze die Prüfung ohne Schreiben.",
+  "Cette version est déjà installée. Utilisez la vérification sans écriture.",
+  "Esta versión ya está en las gafas. Usa la comprobación sin escritura.",
+  "Questa versione è già installata. Usa il controllo senza scrittura.",
+  "Ta wersja jest już w okularach. Użyj sprawdzania bez zapisu.",
+  "Toto sestavení už v brýlích je. Použijte kontrolu bez zápisu."
+ ],
+ "Нажмите «Проверить сейчас». Для проверки подключения файл не требуется.": [
+  "Click «Check now». No file is needed to check the connection.",
+  "点击“立即检查”。检查连接无需文件。",
+  "「今すぐ確認」を押してください。接続確認にファイルは不要です。",
+  "«지금 확인»을 누르세요. 연결 확인에는 파일이 필요 없습니다.",
+  "«Jetzt prüfen» wählen. Für die Verbindung ist keine Datei nötig.",
+  "Cliquez «Vérifier». Aucun fichier requis pour la connexion.",
+  "Pulsa «Comprobar ahora». No hace falta archivo.",
+  "Premi «Controlla ora». Non serve un file.",
+  "Kliknij «Sprawdź teraz». Plik niepotrzebny.",
+  "Klikněte na «Zkontrolovat». Soubor není potřeba."
+ ],
+ "Начинается запись. Не отключайте очки.": [
+  "Writing starts now. Do not disconnect the glasses.",
+  "开始写入，请勿断开眼镜。",
+  "書き込みを開始します。グラスを外さないでください。",
+  "쓰기를 시작합니다. 안경을 분리하지 마세요.",
+  "Schreiben beginnt. Brille nicht trennen.",
+  "L’écriture commence. Ne débranchez pas les lunettes.",
+  "Comienza la escritura. No desconectes las gafas.",
+  "Inizio scrittura. Non scollegare gli occhiali.",
+  "Rozpoczyna się zapis. Nie odłączaj okularów.",
+  "Začíná zápis. Neodpojujte brýle."
+ ],
+ "Не все файлы BIN перечислены в checksums.sha256.": [
+  "Not all BIN files are listed in checksums.sha256."
+ ],
+ "Не удалось определить идентификатор очков.": [
+  "Could not identify the glasses.",
+  "无法识别眼镜标识。",
+  "グラスの識別子を取得できません。",
+  "안경 식별자를 확인할 수 없습니다.",
+  "Brillenkennung konnte nicht ermittelt werden.",
+  "Impossible d’identifier les lunettes.",
+  "No se pudo identificar las gafas.",
+  "Impossibile identificare gli occhiali.",
+  "Nie udało się zidentyfikować okularów.",
+  "Brýle se nepodařilo identifikovat."
+ ],
+ "Не удалось открыть очки.": [
+  "Could not open the glasses.",
+  "无法打开眼镜设备。",
+  "グラスを開けませんでした。",
+  "안경을 열 수 없습니다.",
+  "Die Brille konnte nicht geöffnet werden.",
+  "Impossible d’ouvrir les lunettes.",
+  "No se pudieron abrir las gafas.",
+  "Impossibile aprire gli occhiali.",
+  "Nie udało się otworzyć okularów.",
+  "Brýle se nepodařilo otevřít."
+ ],
+ "Не удалось получить файл с сервера XREAL. ": [
+  "Could not get the file from the XREAL server. ",
+  "无法从 XREAL 服务器获取文件。",
+  "XREALサーバーからファイルを取得できません。",
+  "XREAL 서버에서 파일을 받을 수 없습니다. ",
+  "Datei konnte nicht vom XREAL-Server geladen werden. ",
+  "Impossible d’obtenir le fichier du serveur XREAL. ",
+  "No se pudo obtener el archivo del servidor XREAL. ",
+  "Impossibile scaricare il file dal server XREAL. ",
+  "Nie udało się pobrać pliku z serwera XREAL. ",
+  "Soubor se ze serveru XREAL nepodařilo získat. "
+ ],
+ "Не удалось прочитать файл с очков: ": [
+  "Could not read a file from the glasses: "
+ ],
+ "Не удалось сохранить BIN. Выберите локальную папку на Mac.": [
+  "Could not save the BIN. Choose a local folder on the Mac.",
+  "无法保存 BIN，请选择 Mac 上的本地文件夹。",
+  "BINを保存できません。Mac内のフォルダを選んでください。",
+  "BIN을 저장할 수 없습니다. Mac의 로컬 폴더를 선택하세요.",
+  "BIN konnte nicht gespeichert werden. Lokalen Ordner wählen.",
+  "Impossible d’enregistrer le BIN. Choisissez un dossier local.",
+  "No se pudo guardar el BIN. Elige una carpeta local.",
+  "Impossibile salvare il BIN. Scegli una cartella locale.",
+  "Nie można zapisać BIN. Wybierz folder lokalny.",
+  "BIN nelze uložit. Vyberte místní složku."
+ ],
+ "Неверная длина ответа очков.": [
+  "Wrong reply length from the glasses."
+ ],
+ "Неверная контрольная сумма контейнера BIN.": [
+  "Wrong BIN container checksum.",
+  "BIN 文件校验和错误。",
+  "BINコンテナのチェックサムが不正です。",
+  "BIN 컨테이너 체크섬이 잘못되었습니다.",
+  "Falsche Prüfsumme des BIN-Containers.",
+  "Somme de contrôle du BIN incorrecte.",
+  "Suma de comprobación del BIN incorrecta.",
+  "Checksum del contenitore BIN errato.",
+  "Błędna suma kontrolna pliku BIN.",
+  "Chybný kontrolní součet souboru BIN."
+ ],
+ "Неверная контрольная сумма ответа очков.": [
+  "Wrong reply checksum from the glasses."
+ ],
+ "Неверная строка checksums.sha256.": [
+  "Invalid line in checksums.sha256."
+ ],
+ "Неверный заголовок прошивки.": [
+  "Invalid firmware header."
+ ],
+ "Неверный размер файла.": [
+  "Wrong file size."
+ ],
+ "Неверный список файлов.": [
+  "Invalid file list."
+ ],
+ "Неверный файл ": [
+  "Invalid file "
+ ],
+ "Недопустимое имя или ссылка в ответе очков": [
+  "Invalid name or link in the glasses reply"
+ ],
+ "Недопустимый путь внутри BIN: ": [
+  "Invalid path inside the BIN: "
+ ],
+ "Недопустимый путь: ": [
+  "Invalid path: "
+ ],
+ "Недопустимый размер ответа.": [
+  "Invalid response size.",
+  "响应大小无效。",
+  "応答サイズが不正です。",
+  "응답 크기가 잘못되었습니다.",
+  "Ungültige Antwortgröße.",
+  "Taille de réponse non valide.",
+  "Tamaño de respuesta no válido.",
+  "Dimensione della risposta non valida.",
+  "Nieprawidłowy rozmiar odpowiedzi.",
+  "Neplatná velikost odpovědi."
+ ],
+ "Неизвестная операция.": [
+  "Unknown operation."
+ ],
+ "Неожиданный ответ при чтении ": [
+  "Unexpected reply while reading "
+ ],
+ "Неподдерживаемая библиотека сравнения Real3D.": [
+  "Unsupported Real3D comparison library."
+ ],
+ "Неподдерживаемая версия Pilot в BIN.": [
+  "Unsupported Pilot version in the BIN.",
+  "BIN 中的 Pilot 版本不受支持。",
+  "BINのPilotバージョンは非対応です。",
+  "BIN의 Pilot 버전은 지원되지 않습니다.",
+  "Nicht unterstützte Pilot-Version in der BIN.",
+  "Version de Pilot non prise en charge dans le BIN.",
+  "Versión de Pilot no compatible en el BIN.",
+  "Versione di Pilot nel BIN non supportata.",
+  "Nieobsługiwana wersja Pilot w BIN.",
+  "Nepodporovaná verze Pilot v BIN."
+ ],
+ "Неподдерживаемый метод сжатия BIN.": [
+  "Unsupported compression method in the BIN."
+ ],
+ "Неподдерживаемый метод сжатия в архиве.": [
+  "Unsupported compression method in the archive."
+ ],
+ "Неподдерживаемый профиль или ABI в manifest BIN.": [
+  "Unsupported profile or ABI in the BIN manifest."
+ ],
+ "Нет загружаемых сегментов ELF: ": [
+  "No loadable ELF segments: "
+ ],
+ "Нет обязательных файлов прошивки.": [
+  "Required firmware files are missing."
+ ],
+ "Нет однозначного совпадения очков после перезапуска.": [
+  "The glasses could not be uniquely matched after the restart.",
+  "重启后无法唯一匹配眼镜。",
+  "再起動後にグラスを特定できません。",
+  "재시작 후 안경을 특정할 수 없습니다.",
+  "Brille nach dem Neustart nicht eindeutig erkennbar.",
+  "Lunettes impossibles à identifier après le redémarrage.",
+  "No se pudo identificar las gafas tras reiniciar.",
+  "Impossibile identificare gli occhiali dopo il riavvio.",
+  "Nie można jednoznacznie rozpoznać okularów po restarcie.",
+  "Po restartu nelze brýle jednoznačně určit."
+ ],
+ "Нет секции display в конфигурации: ": [
+  "No display section in the configuration: "
+ ],
+ "Нужен OnePro-2.1-Liquid-Glass-099.9.bin. ": [
+  "You need OnePro-2.1-Liquid-Glass-099.9.bin. ",
+  "需要 OnePro-2.1-Liquid-Glass-099.9.bin。",
+  "OnePro-2.1-Liquid-Glass-099.9.bin が必要です。",
+  "OnePro-2.1-Liquid-Glass-099.9.bin이 필요합니다. ",
+  "Benötigt wird OnePro-2.1-Liquid-Glass-099.9.bin. ",
+  "Il faut OnePro-2.1-Liquid-Glass-099.9.bin. ",
+  "Necesitas OnePro-2.1-Liquid-Glass-099.9.bin. ",
+  "Serve OnePro-2.1-Liquid-Glass-099.9.bin. ",
+  "Potrzebny OnePro-2.1-Liquid-Glass-099.9.bin. ",
+  "Potřebujete OnePro-2.1-Liquid-Glass-099.9.bin. "
+ ],
+ "Нужен XREAL-One-1S-Liquid-Glass-0.9.9.9.bin. ": [
+  "You need XREAL-One-1S-Liquid-Glass-0.9.9.9.bin. ",
+  "需要 XREAL-One-1S-Liquid-Glass-0.9.9.9.bin。",
+  "XREAL-One-1S-Liquid-Glass-0.9.9.9.bin が必要です。",
+  "XREAL-One-1S-Liquid-Glass-0.9.9.9.bin이 필요합니다. ",
+  "Benötigt wird XREAL-One-1S-Liquid-Glass-0.9.9.9.bin. ",
+  "Il faut XREAL-One-1S-Liquid-Glass-0.9.9.9.bin. ",
+  "Necesitas XREAL-One-1S-Liquid-Glass-0.9.9.9.bin. ",
+  "Serve XREAL-One-1S-Liquid-Glass-0.9.9.9.bin. ",
+  "Potrzebny XREAL-One-1S-Liquid-Glass-0.9.9.9.bin. ",
+  "Potřebujete XREAL-One-1S-Liquid-Glass-0.9.9.9.bin. "
+ ],
+ "Нужны XREAL One, One Pro или 1S с системой %1 и Pilot %2. ": [
+  "XREAL One, One Pro or 1S with system %1 and Pilot %2 is required. ",
+  "需要系统 %1、Pilot %2 的 XREAL One、One Pro 或 1S。",
+  "システム %1、Pilot %2 の XREAL One、One Pro、1S が必要です。",
+  "시스템 %1, Pilot %2의 XREAL One, One Pro 또는 1S가 필요합니다. ",
+  "XREAL One, One Pro oder 1S mit System %1 und Pilot %2 erforderlich. ",
+  "Il faut des XREAL One, One Pro ou 1S avec le système %1 et Pilot %2. ",
+  "Se necesitan XREAL One, One Pro o 1S con sistema %1 y Pilot %2. ",
+  "Servono XREAL One, One Pro o 1S con sistema %1 e Pilot %2. ",
+  "Wymagane XREAL One, One Pro lub 1S z systemem %1 i Pilot %2. ",
+  "Je potřeba XREAL One, One Pro nebo 1S se systémem %1 a Pilot %2. "
+ ],
+ "Нужны система %1 и Pilot %2. ": [
+  "System %1 and Pilot %2 are required. ",
+  "需要系统 %1 和 Pilot %2。",
+  "システム %1 と Pilot %2 が必要です。",
+  "시스템 %1과 Pilot %2가 필요합니다. ",
+  "System %1 und Pilot %2 erforderlich. ",
+  "Système %1 et Pilot %2 requis. ",
+  "Se requieren sistema %1 y Pilot %2. ",
+  "Servono sistema %1 e Pilot %2. ",
+  "Wymagane: system %1 i Pilot %2. ",
+  "Je potřeba systém %1 a Pilot %2. "
+ ],
+ "Обнаружены: USB %1, SKU %2, SoC %3, Pilot %4%5. Запись не начата.": [
+  "Found: USB %1, SKU %2, SoC %3, Pilot %4%5. Writing did not start.",
+  "检测到：USB %1，SKU %2，SoC %3，Pilot %4%5。未开始写入。",
+  "検出：USB %1、SKU %2、SoC %3、Pilot %4%5。書き込みは開始していません。",
+  "감지됨: USB %1, SKU %2, SoC %3, Pilot %4%5. 쓰기를 시작하지 않았습니다.",
+  "Gefunden: USB %1, SKU %2, SoC %3, Pilot %4%5. Schreiben nicht gestartet.",
+  "Détecté : USB %1, SKU %2, SoC %3, Pilot %4%5. Écriture non commencée.",
+  "Detectado: USB %1, SKU %2, SoC %3, Pilot %4%5. No se empezó a escribir.",
+  "Rilevato: USB %1, SKU %2, SoC %3, Pilot %4%5. Scrittura non avviata.",
+  "Wykryto: USB %1, SKU %2, SoC %3, Pilot %4%5. Zapis nie rozpoczęty.",
+  "Zjištěno: USB %1, SKU %2, SoC %3, Pilot %4%5. Zápis nezačal."
+ ],
+ "Обновить список": [
+  "Refresh list",
+  "刷新列表",
+  "一覧を更新",
+  "목록 새로 고침",
+  "Liste aktualisieren",
+  "Actualiser la liste",
+  "Actualizar lista",
+  "Aggiorna elenco",
+  "Odśwież listę",
+  "Obnovit seznam"
+ ],
+ "Ожидание перезапуска очков…": [
+  "Waiting for the glasses to restart…",
+  "等待眼镜重启…",
+  "グラスの再起動を待っています…",
+  "안경 재시작 대기 중…",
+  "Warten auf den Neustart der Brille…",
+  "Attente du redémarrage des lunettes…",
+  "Esperando el reinicio de las gafas…",
+  "Attesa del riavvio degli occhiali…",
+  "Oczekiwanie na restart okularów…",
+  "Čekání na restart brýlí…"
+ ],
+ "Окно": [
+  "Window",
+  "窗口",
+  "ウインドウ",
+  "윈도우",
+  "Fenster",
+  "Fenêtre",
+  "Ventana",
+  "Finestra",
+  "Okno",
+  "Okno"
+ ],
+ "Оригинал XREAL": [
+  "Original XREAL",
+  "XREAL 原厂固件",
+  "XREAL 純正",
+  "XREAL 순정",
+  "XREAL-Original",
+  "XREAL d’origine",
+  "Original de XREAL",
+  "Originale XREAL",
+  "Oryginał XREAL",
+  "Originál XREAL"
+ ],
+ "Оригинал XREAL восстановлен и проверен.": [
+  "The XREAL original is restored and verified.",
+  "XREAL 原厂固件已恢复并验证。",
+  "XREAL純正を復元して確認しました。",
+  "XREAL 순정을 복원하고 확인했습니다.",
+  "XREAL-Original wiederhergestellt und geprüft.",
+  "Original XREAL restauré et vérifié.",
+  "Original de XREAL restaurado y verificado.",
+  "Originale XREAL ripristinato e verificato.",
+  "Przywrócono i sprawdzono oryginał XREAL.",
+  "Originál XREAL obnoven a ověřen."
+ ],
+ "Оригинал XREAL загружен и проверен. Записи в очки не было.": [
+  "The XREAL original is downloaded and verified. Nothing was written to the glasses.",
+  "XREAL 原厂固件已下载并验证，未写入眼镜。",
+  "XREAL純正を取得して確認しました。グラスには書き込んでいません。",
+  "XREAL 순정을 받아 확인했습니다. 안경에는 쓰지 않았습니다.",
+  "XREAL-Original geladen und geprüft. Nichts auf die Brille geschrieben.",
+  "Original XREAL téléchargé et vérifié. Rien n’a été écrit dans les lunettes.",
+  "Original de XREAL descargado y verificado. No se escribió en las gafas.",
+  "Originale XREAL scaricato e verificato. Nulla scritto sugli occhiali.",
+  "Pobrano i sprawdzono oryginał XREAL. Nic nie zapisano w okularach.",
+  "Originál XREAL stažen a ověřen. Do brýlí se nezapisovalo."
+ ],
+ "Оригинальная прошивка XREAL заменит текущую. Русский язык и Liquid Glass исчезнут.\n\n": [
+  "The original XREAL firmware will replace the current one. Liquid Glass will be removed.\n\n",
+  "XREAL 原厂固件将替换当前固件，Liquid Glass 会消失。\n\n",
+  "XREAL純正ファームウェアに置き換わり、Liquid Glassはなくなります。\n\n",
+  "XREAL 순정 펌웨어가 현재 펌웨어를 대체하고 Liquid Glass가 사라집니다.\n\n",
+  "Die XREAL-Originalfirmware ersetzt die aktuelle. Liquid Glass verschwindet.\n\n",
+  "Le firmware XREAL d’origine remplacera l’actuel. Liquid Glass disparaîtra.\n\n",
+  "El firmware original de XREAL sustituirá al actual. Liquid Glass desaparecerá.\n\n",
+  "Il firmware originale XREAL sostituirà quello attuale. Liquid Glass sparirà.\n\n",
+  "Oryginalne oprogramowanie XREAL zastąpi obecne. Liquid Glass zniknie.\n\n",
+  "Původní firmware XREAL nahradí současný. Liquid Glass zmizí.\n\n"
+ ],
+ "Оставьте USB-кабель подключённым до завершения проверки.": [
+  "Keep the USB cable connected until the check finishes.",
+  "检查完成前请保持 USB 线连接。",
+  "確認が終わるまでUSBケーブルを抜かないでください。",
+  "확인이 끝날 때까지 USB 케이블을 연결해 두세요.",
+  "USB-Kabel bis zum Ende der Prüfung stecken lassen.",
+  "Laissez le câble USB branché jusqu’à la fin.",
+  "Mantén el cable USB conectado hasta el final.",
+  "Lascia il cavo USB collegato fino alla fine.",
+  "Nie odłączaj kabla USB do końca sprawdzania.",
+  "Nechte kabel USB připojený do konce kontroly."
+ ],
+ "Остановите сбор в разделе «Дамп устройства» и дождитесь завершения чтения.": [
+  "Stop the collection in «Device dump» and wait for reading to finish.",
+  "请在“设备转储”中停止采集并等待读取结束。",
+  "「デバイスダンプ」で収集を停止し、読み取りの終了を待ってください。",
+  "«장치 덤프»에서 수집을 중지하고 읽기가 끝날 때까지 기다리세요.",
+  "Sammlung unter «Geräte-Dump» stoppen und Ende abwarten.",
+  "Arrêtez la collecte dans «Dump» et attendez la fin de la lecture.",
+  "Detén la recopilación en «Volcado» y espera a que termine.",
+  "Ferma la raccolta in «Dump» e attendi la fine della lettura.",
+  "Zatrzymaj zbieranie w «Zrzut» i poczekaj na koniec odczytu.",
+  "Zastavte sběr v «Výpis» a počkejte na dokončení čtení."
+ ],
+ "Остановить": [
+  "Stop",
+  "停止",
+  "停止",
+  "중지",
+  "Stopp",
+  "Arrêter",
+  "Detener",
+  "Ferma",
+  "Zatrzymaj",
+  "Zastavit"
+ ],
+ "Остановка после текущего чтения…": [
+  "Stopping after the current read…",
+  "当前读取完成后停止…",
+  "現在の読み取り後に停止します…",
+  "현재 읽기 후 중지합니다…",
+  "Stoppt nach dem aktuellen Lesevorgang…",
+  "Arrêt après la lecture en cours…",
+  "Se detendrá tras la lectura actual…",
+  "Arresto dopo la lettura corrente…",
+  "Zatrzymanie po bieżącym odczycie…",
+  "Zastaví se po aktuálním čtení…"
+ ],
+ "Ответ %1.": [
+  "Response %1.",
+  "响应 %1。",
+  "応答 %1。",
+  "응답 %1.",
+  "Antwort %1.",
+  "Réponse %1.",
+  "Respuesta %1.",
+  "Risposta %1.",
+  "Odpowiedź %1.",
+  "Odpověď %1."
+ ],
+ "Ответ сервера не соответствует обновлению One Pro.": [
+  "The server reply does not match the One Pro update."
+ ],
+ "Отмена": [
+  "Cancel",
+  "取消",
+  "キャンセル",
+  "취소",
+  "Abbrechen",
+  "Annuler",
+  "Cancelar",
+  "Annulla",
+  "Anuluj",
+  "Zrušit"
+ ],
+ "Отчёт": [
+  "Report",
+  "报告",
+  "レポート",
+  "보고서",
+  "Bericht",
+  "Rapport",
+  "Informe",
+  "Rapporto",
+  "Raport",
+  "Zpráva"
+ ],
+ "Очки ещё не запустили выбранную версию Pilot.": [
+  "The glasses have not started the selected Pilot version yet.",
+  "眼镜尚未启动所选的 Pilot 版本。",
+  "選択したPilotバージョンはまだ起動していません。",
+  "선택한 Pilot 버전이 아직 시작되지 않았습니다.",
+  "Die gewählte Pilot-Version läuft noch nicht.",
+  "La version de Pilot choisie n’a pas encore démarré.",
+  "La versión de Pilot elegida aún no ha arrancado.",
+  "La versione di Pilot scelta non è ancora avviata.",
+  "Wybrana wersja Pilot jeszcze się nie uruchomiła.",
+  "Zvolená verze Pilot ještě neběží."
+ ],
+ "Очки заняты другой программой. Закройте страницу обновления XREAL. Код %1.": [
+  "The glasses are in use by another program. Close the XREAL update page. Code %1.",
+  "眼镜正被其他程序占用。请关闭 XREAL 更新网页。代码 %1。",
+  "グラスは別のプログラムが使用中です。XREALの更新ページを閉じてください。コード %1。",
+  "다른 프로그램이 안경을 사용 중입니다. XREAL 업데이트 페이지를 닫으세요. 코드 %1.",
+  "Die Brille wird von einem anderen Programm benutzt. Schließe die XREAL-Update-Seite. Code %1.",
+  "Les lunettes sont utilisées par un autre programme. Fermez la page de mise à jour XREAL. Code %1.",
+  "Otro programa está usando las gafas. Cierra la página de actualización de XREAL. Código %1.",
+  "Gli occhiali sono usati da un altro programma. Chiudi la pagina di aggiornamento XREAL. Codice %1.",
+  "Okulary są używane przez inny program. Zamknij stronę aktualizacji XREAL. Kod %1.",
+  "Brýle používá jiný program. Zavřete aktualizační stránku XREAL. Kód %1."
+ ],
+ "Очки не найдены": [
+  "No glasses found",
+  "未找到眼镜",
+  "グラスが見つかりません",
+  "안경을 찾을 수 없음",
+  "Keine Brille gefunden",
+  "Aucune lunette détectée",
+  "No se encontraron gafas",
+  "Nessun occhiale trovato",
+  "Nie znaleziono okularów",
+  "Brýle nenalezeny"
+ ],
+ "Очки не найдены по USB.": [
+  "No glasses found on USB.",
+  "未通过 USB 找到眼镜。",
+  "USBでグラスが見つかりません。",
+  "USB에서 안경을 찾을 수 없습니다.",
+  "Keine Brille über USB gefunden.",
+  "Aucune lunette détectée en USB.",
+  "No se encontraron gafas por USB.",
+  "Nessun occhiale trovato via USB.",
+  "Nie znaleziono okularów przez USB.",
+  "Na USB nebyly nalezeny žádné brýle."
+ ],
+ "Очки не ответили на команду %1.": [
+  "The glasses did not answer command %1.",
+  "眼镜未响应命令 %1。",
+  "グラスがコマンド %1 に応答しません。",
+  "안경이 명령 %1에 응답하지 않습니다.",
+  "Die Brille antwortet nicht auf Befehl %1.",
+  "Les lunettes n’ont pas répondu à la commande %1.",
+  "Las gafas no respondieron al comando %1.",
+  "Gli occhiali non hanno risposto al comando %1.",
+  "Okulary nie odpowiedziały na polecenie %1.",
+  "Brýle neodpověděly na příkaz %1."
+ ],
+ "Очки не приняли команду %1. Код %2.": [
+  "The glasses did not accept command %1. Code %2.",
+  "眼镜未接受命令 %1。代码 %2。",
+  "グラスがコマンド %1 を受け付けません。コード %2。",
+  "안경이 명령 %1을(를) 받지 않았습니다. 코드 %2.",
+  "Die Brille hat Befehl %1 nicht angenommen. Code %2.",
+  "Les lunettes n’ont pas accepté la commande %1. Code %2.",
+  "Las gafas no aceptaron el comando %1. Código %2.",
+  "Gli occhiali non hanno accettato il comando %1. Codice %2.",
+  "Okulary nie przyjęły polecenia %1. Kod %2.",
+  "Brýle nepřijaly příkaz %1. Kód %2."
+ ],
+ "Очки отклонили команду %1: код %2.": [
+  "The glasses rejected command %1: code %2.",
+  "眼镜拒绝了命令 %1：代码 %2。",
+  "グラスがコマンド %1 を拒否しました：コード %2。",
+  "안경이 명령 %1을(를) 거부했습니다: 코드 %2.",
+  "Die Brille hat Befehl %1 abgelehnt: Code %2.",
+  "Les lunettes ont refusé la commande %1 : code %2.",
+  "Las gafas rechazaron el comando %1: código %2.",
+  "Gli occhiali hanno rifiutato il comando %1: codice %2.",
+  "Okulary odrzuciły polecenie %1: kod %2.",
+  "Brýle odmítly příkaz %1: kód %2."
+ ],
+ "Очки отключены или заменены. Обновите список.": [
+  "The glasses were disconnected or replaced. Refresh the list.",
+  "眼镜已断开或更换。请刷新列表。",
+  "グラスが外れたか交換されました。一覧を更新してください。",
+  "안경이 분리되었거나 바뀌었습니다. 목록을 새로 고치세요.",
+  "Brille getrennt oder getauscht. Liste aktualisieren.",
+  "Lunettes déconnectées ou remplacées. Actualisez la liste.",
+  "Las gafas se desconectaron o cambiaron. Actualiza la lista.",
+  "Occhiali scollegati o sostituiti. Aggiorna l’elenco.",
+  "Okulary odłączono lub zmieniono. Odśwież listę.",
+  "Brýle byly odpojeny nebo vyměněny. Obnovte seznam."
+ ],
+ "Очки отключились.": [
+  "The glasses disconnected.",
+  "眼镜已断开连接。",
+  "グラスが切断されました。",
+  "안경 연결이 끊겼습니다.",
+  "Die Brille wurde getrennt.",
+  "Les lunettes se sont déconnectées.",
+  "Las gafas se han desconectado.",
+  "Gli occhiali si sono scollegati.",
+  "Okulary się rozłączyły.",
+  "Brýle se odpojily."
+ ],
+ "Очки переподключаются. Проверка продолжится сама…": [
+  "The glasses are reconnecting. The check will continue by itself…",
+  "眼镜正在重新连接，检查会自动继续…",
+  "グラスが再接続中です。確認は自動で続きます…",
+  "안경이 다시 연결되는 중입니다. 확인은 자동으로 계속됩니다…",
+  "Die Brille verbindet sich neu. Die Prüfung läuft von selbst weiter…",
+  "Les lunettes se reconnectent. La vérification reprendra toute seule…",
+  "Las gafas se están reconectando. La comprobación seguirá sola…",
+  "Gli occhiali si stanno ricollegando. Il controllo continuerà da solo…",
+  "Okulary łączą się ponownie. Sprawdzanie będzie kontynuowane samo…",
+  "Brýle se znovu připojují. Kontrola bude pokračovat sama…"
+ ],
+ "Очки приняли пакет, но проверка файлов не завершена. Переподключите очки и нажмите «Проверить без записи». Повторная прошивка пока не нужна. Причина: ": [
+  "The glasses accepted the package, but the file check did not finish. Reconnect them and click «Check without writing». No need to flash again yet. Reason: ",
+  "眼镜已接收固件，但文件检查未完成。请重新连接并点击“仅检查不写入”，暂时无需重新刷写。原因：",
+  "グラスはパッケージを受け取りましたが、ファイル確認が終わっていません。接続し直して「書き込まずに確認」を押してください。再書き込みはまだ不要です。理由：",
+  "안경이 패키지를 받았지만 파일 확인이 끝나지 않았습니다. 다시 연결해 «쓰기 없이 확인»을 누르세요. 아직 다시 쓸 필요는 없습니다. 원인: ",
+  "Die Brille hat das Paket angenommen, die Prüfung ist aber nicht fertig. Neu verbinden und «Ohne Schreiben prüfen» wählen. Noch nicht erneut flashen. Grund: ",
+  "Les lunettes ont accepté le paquet, mais la vérification n’est pas finie. Rebranchez et cliquez «Vérifier sans écrire». Inutile de reflasher pour l’instant. Cause : ",
+  "Las gafas aceptaron el paquete, pero no terminó la comprobación. Reconéctalas y pulsa «Comprobar sin escribir». No hace falta reinstalar aún. Motivo: ",
+  "Gli occhiali hanno accettato il pacchetto, ma il controllo non è finito. Ricollega e premi «Controlla senza scrivere». Non serve riscrivere. Motivo: ",
+  "Okulary przyjęły pakiet, ale sprawdzanie nie zostało ukończone. Podłącz ponownie i kliknij «Sprawdź bez zapisu». Nie trzeba jeszcze flashować. Powód: ",
+  "Brýle balíček přijaly, ale kontrola nedoběhla. Připojte je znovu a klikněte na «Zkontrolovat bez zápisu». Zatím netřeba flashovat. Důvod: "
+ ],
+ "Пакет": [
+  "Package",
+  "固件包",
+  "パッケージ",
+  "패키지",
+  "Paket",
+  "Paquet",
+  "Paquete",
+  "Pacchetto",
+  "Pakiet",
+  "Balíček"
+ ],
+ "Пакет для старой системы 603 несовместим с системой 714. Запись не начата.": [
+  "A package for the old system 603 does not work with system 714. Writing did not start.",
+  "旧系统 603 的固件包与系统 714 不兼容。未开始写入。",
+  "旧システム603用のパッケージはシステム714に使えません。書き込みは開始していません。",
+  "이전 시스템 603용 패키지는 시스템 714와 호환되지 않습니다. 쓰기를 시작하지 않았습니다.",
+  "Ein Paket für das alte System 603 passt nicht zu System 714. Schreiben nicht gestartet.",
+  "Un paquet pour l’ancien système 603 est incompatible avec le système 714. Écriture non commencée.",
+  "Un paquete del sistema antiguo 603 no es compatible con el sistema 714. No se empezó a escribir.",
+  "Un pacchetto per il vecchio sistema 603 non è compatibile col 714. Scrittura non avviata.",
+  "Pakiet dla starego systemu 603 nie pasuje do systemu 714. Zapis nie rozpoczęty.",
+  "Balíček pro starý systém 603 není kompatibilní se systémem 714. Zápis nezačal."
+ ],
+ "Пакет не подходит для выбранной модели или версии очков.": [
+  "The package does not fit the selected model or glasses version.",
+  "固件包与所选型号或眼镜版本不匹配。",
+  "パッケージは選択したモデルやバージョンに合いません。",
+  "패키지가 선택한 모델이나 버전에 맞지 않습니다.",
+  "Das Paket passt nicht zum Modell oder zur Version.",
+  "Le paquet ne convient pas au modèle ou à la version.",
+  "El paquete no es adecuado para el modelo o la versión.",
+  "Il pacchetto non è adatto al modello o alla versione.",
+  "Pakiet nie pasuje do modelu lub wersji okularów.",
+  "Balíček neodpovídá modelu nebo verzi brýlí."
+ ],
+ "Пакет передан, но очки не вернулись для проверки. Успех установки не подтверждён. Переподключите очки и проверьте меню. Причина: ": [
+  "The package was sent, but the glasses did not come back for the check. Success is not confirmed. Reconnect the glasses and check the menu. Reason: ",
+  "固件已发送，但眼镜未返回进行检查，无法确认安装成功。请重新连接并查看菜单。原因：",
+  "パッケージは送信しましたが、確認のためのグラスが戻りません。成功は未確認です。接続し直してメニューを確認してください。理由：",
+  "패키지를 보냈지만 안경이 확인을 위해 돌아오지 않았습니다. 성공이 확인되지 않았습니다. 다시 연결해 메뉴를 확인하세요. 원인: ",
+  "Paket gesendet, aber die Brille kam nicht zur Prüfung zurück. Erfolg nicht bestätigt. Neu verbinden und das Menü prüfen. Grund: ",
+  "Le paquet est envoyé, mais les lunettes ne sont pas revenues. Succès non confirmé. Rebranchez-les et vérifiez le menu. Cause : ",
+  "El paquete se envió, pero las gafas no volvieron. No se confirma el éxito. Reconéctalas y revisa el menú. Motivo: ",
+  "Pacchetto inviato, ma gli occhiali non sono tornati. Esito non confermato. Ricollegali e controlla il menu. Motivo: ",
+  "Pakiet wysłany, ale okulary nie wróciły. Powodzenie niepotwierdzone. Podłącz ponownie i sprawdź menu. Powód: ",
+  "Balíček byl odeslán, ale brýle se nevrátily. Úspěch není potvrzen. Připojte je znovu a zkontrolujte menu. Důvod: "
+ ],
+ "Передача прошивки. Не отключайте очки.": [
+  "Sending firmware. Do not disconnect the glasses.",
+  "正在传输固件，请勿断开眼镜。",
+  "ファームウェア転送中。グラスを外さないでください。",
+  "펌웨어 전송 중. 안경을 분리하지 마세요.",
+  "Firmware wird übertragen. Brille nicht trennen.",
+  "Envoi du firmware. Ne débranchez pas les lunettes.",
+  "Enviando firmware. No desconectes las gafas.",
+  "Invio del firmware. Non scollegare gli occhiali.",
+  "Przesyłanie oprogramowania. Nie odłączaj okularów.",
+  "Přenos firmwaru. Neodpojujte brýle."
+ ],
+ "Перейти к сбору дампа": [
+  "Go to device dump",
+  "前往设备转储",
+  "ダンプ収集へ",
+  "덤프 수집으로 이동",
+  "Zum Geräte-Dump",
+  "Aller au dump",
+  "Ir al volcado",
+  "Vai al dump",
+  "Przejdź do zrzutu",
+  "Přejít na výpis"
+ ],
+ "Повреждены заголовки ELF: ": [
+  "Damaged ELF headers: "
+ ],
+ "Повторяющийся путь внутри BIN.": [
+  "Duplicate path inside the BIN."
+ ],
+ "Подготовка папки…": [
+  "Preparing the folder…",
+  "正在准备文件夹…",
+  "フォルダを準備中…",
+  "폴더 준비 중…",
+  "Ordner wird vorbereitet…",
+  "Préparation du dossier…",
+  "Preparando la carpeta…",
+  "Preparazione della cartella…",
+  "Przygotowywanie folderu…",
+  "Příprava složky…"
+ ],
+ "Подключены другие очки. Выберите очки заново.": [
+  "Different glasses are connected. Select the glasses again.",
+  "连接的是另一副眼镜。请重新选择。",
+  "別のグラスが接続されています。選び直してください。",
+  "다른 안경이 연결되었습니다. 다시 선택하세요.",
+  "Eine andere Brille ist verbunden. Bitte neu auswählen.",
+  "D’autres lunettes sont connectées. Sélectionnez-les à nouveau.",
+  "Hay otras gafas conectadas. Vuelve a seleccionarlas.",
+  "Sono collegati altri occhiali. Selezionali di nuovo.",
+  "Podłączono inne okulary. Wybierz ponownie.",
+  "Jsou připojeny jiné brýle. Vyberte je znovu."
+ ],
+ "Подключите USB-кабель с передачей данных.": [
+  "Connect a USB-C data cable.",
+  "请连接支持数据传输的 USB 线。",
+  "データ通信対応のUSBケーブルを接続してください。",
+  "데이터 전송이 가능한 USB 케이블을 연결하세요.",
+  "USB-Datenkabel anschließen.",
+  "Branchez un câble USB de données.",
+  "Conecta un cable USB de datos.",
+  "Collega un cavo USB dati.",
+  "Podłącz kabel USB do transmisji danych.",
+  "Připojte datový kabel USB."
+ ],
+ "Подробнее": [
+  "Details",
+  "详情",
+  "詳細",
+  "자세히",
+  "Details",
+  "Détails",
+  "Detalles",
+  "Dettagli",
+  "Szczegóły",
+  "Podrobnosti"
+ ],
+ "Поиск устройств…": [
+  "Searching for devices…",
+  "正在查找设备…",
+  "デバイスを検索中…",
+  "장치 검색 중…",
+  "Geräte werden gesucht…",
+  "Recherche d’appareils…",
+  "Buscando dispositivos…",
+  "Ricerca dispositivi…",
+  "Wyszukiwanie urządzeń…",
+  "Hledání zařízení…"
+ ],
+ "Показать папку в Finder": [
+  "Show folder in Finder",
+  "在访达中显示文件夹",
+  "Finderで表示",
+  "Finder에서 폴더 보기",
+  "Ordner im Finder zeigen",
+  "Afficher dans le Finder",
+  "Mostrar en Finder",
+  "Mostra nel Finder",
+  "Pokaż w Finderze",
+  "Zobrazit ve Finderu"
+ ],
+ "Полученный BIN не совпал с проверенным оригиналом. Файл не сохранён.": [
+  "The downloaded BIN does not match the verified original. Not saved.",
+  "下载的 BIN 与已验证的原厂文件不一致，未保存。",
+  "取得したBINが確認済みの純正と一致しません。保存していません。",
+  "받은 BIN이 확인된 순정과 일치하지 않아 저장하지 않았습니다.",
+  "Die BIN stimmt nicht mit dem geprüften Original überein. Nicht gespeichert.",
+  "Le BIN reçu ne correspond pas à l’original vérifié. Non enregistré.",
+  "El BIN no coincide con el original verificado. No se guardó.",
+  "Il BIN non corrisponde all’originale verificato. Non salvato.",
+  "Pobrany BIN nie zgadza się z oryginałem. Nie zapisano.",
+  "Stažený BIN neodpovídá ověřenému originálu. Neuložen."
+ ],
+ "После перезапуска обнаружены другие очки.": [
+  "Different glasses appeared after the restart.",
+  "重启后检测到另一副眼镜。",
+  "再起動後に別のグラスが検出されました。",
+  "재시작 후 다른 안경이 감지되었습니다.",
+  "Nach dem Neustart wurde eine andere Brille erkannt.",
+  "D’autres lunettes sont apparues après le redémarrage.",
+  "Tras reiniciar aparecieron otras gafas.",
+  "Dopo il riavvio sono comparsi altri occhiali.",
+  "Po restarcie wykryto inne okulary.",
+  "Po restartu byly nalezeny jiné brýle."
+ ],
+ "Правка": [
+  "Edit",
+  "编辑",
+  "編集",
+  "편집",
+  "Bearbeiten",
+  "Édition",
+  "Edición",
+  "Modifica",
+  "Edycja",
+  "Úpravy"
+ ],
+ "Превышен допустимый размер файла внутри BIN.": [
+  "A file inside the BIN exceeds the size limit."
+ ],
+ "Применение прошивки. Не отключайте очки.": [
+  "Applying firmware. Do not disconnect the glasses.",
+  "正在应用固件，请勿断开眼镜。",
+  "ファームウェア適用中。グラスを外さないでください。",
+  "펌웨어 적용 중. 안경을 분리하지 마세요.",
+  "Firmware wird angewendet. Brille nicht trennen.",
+  "Application du firmware. Ne débranchez pas les lunettes.",
+  "Aplicando firmware. No desconectes las gafas.",
+  "Applicazione del firmware. Non scollegare gli occhiali.",
+  "Instalowanie oprogramowania. Nie odłączaj okularów.",
+  "Firmware se instaluje. Neodpojujte brýle."
+ ],
+ "Проверить без записи": [
+  "Check without writing",
+  "仅检查不写入",
+  "書き込まずに確認",
+  "쓰기 없이 확인",
+  "Ohne Schreiben prüfen",
+  "Vérifier sans écrire",
+  "Comprobar sin escribir",
+  "Controlla senza scrivere",
+  "Sprawdź bez zapisu",
+  "Zkontrolovat bez zápisu"
+ ],
+ "Проверить сейчас": [
+  "Check now",
+  "立即检查",
+  "今すぐ確認",
+  "지금 확인",
+  "Jetzt prüfen",
+  "Vérifier",
+  "Comprobar ahora",
+  "Controlla ora",
+  "Sprawdź teraz",
+  "Zkontrolovat"
+ ],
+ "Проверка USB и совместимости…": [
+  "Checking USB and compatibility…",
+  "正在检查 USB 与兼容性…",
+  "USBと互換性を確認中…",
+  "USB 및 호환성 확인 중…",
+  "USB und Kompatibilität prüfen…",
+  "Vérification USB et compatibilité…",
+  "Comprobando USB y compatibilidad…",
+  "Controllo USB e compatibilità…",
+  "Sprawdzanie USB i zgodności…",
+  "Kontrola USB a kompatibility…"
+ ],
+ "Проверка версий в XREAL OTA…": [
+  "Checking versions on XREAL OTA…",
+  "正在查询 XREAL OTA 版本…",
+  "XREAL OTAのバージョンを確認中…",
+  "XREAL OTA 버전 확인 중…",
+  "Versionen bei XREAL OTA prüfen…",
+  "Vérification des versions sur XREAL OTA…",
+  "Consultando versiones en XREAL OTA…",
+  "Controllo versioni su XREAL OTA…",
+  "Sprawdzanie wersji w XREAL OTA…",
+  "Kontrola verzí na XREAL OTA…"
+ ],
+ "Проверка выбранного пакета…": [
+  "Checking the selected package…",
+  "正在检查所选固件包…",
+  "選択したパッケージを確認中…",
+  "선택한 패키지 확인 중…",
+  "Ausgewähltes Paket prüfen…",
+  "Vérification du paquet choisi…",
+  "Comprobando el paquete elegido…",
+  "Controllo del pacchetto scelto…",
+  "Sprawdzanie wybranego pakietu…",
+  "Kontrola vybraného balíčku…"
+ ],
+ "Проверка завершена.": [
+  "Check finished.",
+  "检查完成。",
+  "確認が完了しました。",
+  "확인이 끝났습니다.",
+  "Prüfung abgeschlossen.",
+  "Vérification terminée.",
+  "Comprobación terminada.",
+  "Controllo completato.",
+  "Sprawdzanie zakończone.",
+  "Kontrola dokončena."
+ ],
+ "Проверка модели и версии очков…": [
+  "Checking the glasses model and version…",
+  "正在检查眼镜型号和版本…",
+  "グラスのモデルとバージョンを確認中…",
+  "안경 모델과 버전 확인 중…",
+  "Modell und Version der Brille prüfen…",
+  "Vérification du modèle et de la version…",
+  "Comprobando modelo y versión…",
+  "Controllo modello e versione…",
+  "Sprawdzanie modelu i wersji…",
+  "Kontrola modelu a verze…"
+ ],
+ "Проверка перед записью…": [
+  "Check before writing…",
+  "写入前检查…",
+  "書き込み前の確認…",
+  "쓰기 전 확인…",
+  "Prüfung vor dem Schreiben…",
+  "Vérification avant écriture…",
+  "Comprobación previa…",
+  "Controllo prima della scrittura…",
+  "Sprawdzanie przed zapisem…",
+  "Kontrola před zápisem…"
+ ],
+ "Проверка системных библиотек: %1 из %2": [
+  "Checking system libraries: %1 of %2",
+  "检查系统库：%1 / %2",
+  "システムライブラリを確認中：%1 / %2",
+  "시스템 라이브러리 확인: %1 / %2",
+  "Systembibliotheken prüfen: %1 von %2",
+  "Vérification des bibliothèques : %1 sur %2",
+  "Comprobando bibliotecas: %1 de %2",
+  "Controllo librerie: %1 di %2",
+  "Sprawdzanie bibliotek: %1 z %2",
+  "Kontrola knihoven: %1 z %2"
+ ],
+ "Проверка содержимого пакета…": [
+  "Checking package contents…",
+  "正在检查固件包内容…",
+  "パッケージの内容を確認中…",
+  "패키지 내용 확인 중…",
+  "Paketinhalt wird geprüft…",
+  "Vérification du contenu du paquet…",
+  "Comprobando el contenido del paquete…",
+  "Controllo del contenuto del pacchetto…",
+  "Sprawdzanie zawartości pakietu…",
+  "Kontrola obsahu balíčku…"
+ ],
+ "Проверка установленного файла не пройдена: ": [
+  "An installed file failed the check: ",
+  "已安装文件检查未通过：",
+  "インストール済みファイルの確認に失敗：",
+  "설치된 파일 확인 실패: ",
+  "Prüfung einer installierten Datei fehlgeschlagen: ",
+  "Un fichier installé a échoué à la vérification : ",
+  "Un archivo instalado no superó la comprobación: ",
+  "Un file installato non ha superato il controllo: ",
+  "Zainstalowany plik nie przeszedł kontroli: ",
+  "Nainstalovaný soubor neprošel kontrolou: "
+ ],
+ "Проверка установленных файлов: %1 из %2": [
+  "Checking installed files: %1 of %2",
+  "正在检查已安装文件：%1 / %2",
+  "インストール済みファイルを確認中：%1 / %2",
+  "설치된 파일 확인 중: %1 / %2",
+  "Installierte Dateien prüfen: %1 von %2",
+  "Vérification des fichiers installés : %1 sur %2",
+  "Comprobando archivos instalados: %1 de %2",
+  "Controllo dei file installati: %1 di %2",
+  "Sprawdzanie zainstalowanych plików: %1 z %2",
+  "Kontrola nainstalovaných souborů: %1 z %2"
+ ],
+ "Проверка установленных файлов…": [
+  "Checking installed files…",
+  "正在检查已安装文件…",
+  "インストール済みファイルを確認中…",
+  "설치된 파일 확인 중…",
+  "Installierte Dateien prüfen…",
+  "Vérification des fichiers installés…",
+  "Comprobando archivos instalados…",
+  "Controllo dei file installati…",
+  "Sprawdzanie zainstalowanych plików…",
+  "Kontrola nainstalovaných souborů…"
+ ],
+ "Проверьте подключение, версии и совместимость пакета.": [
+  "Check the connection, versions and package compatibility.",
+  "检查连接、版本和固件兼容性。",
+  "接続、バージョン、互換性を確認します。",
+  "연결, 버전, 패키지 호환성을 확인합니다.",
+  "Verbindung, Versionen und Kompatibilität prüfen.",
+  "Vérifiez la connexion, les versions et la compatibilité.",
+  "Comprueba conexión, versiones y compatibilidad.",
+  "Controlla connessione, versioni e compatibilità.",
+  "Sprawdź połączenie, wersje i zgodność.",
+  "Zkontrolujte připojení, verze a kompatibilitu."
+ ],
+ "Прошивка": [
+  "Firmware",
+  "固件",
+  "ファームウェア",
+  "펌웨어",
+  "Firmware",
+  "Firmware",
+  "Firmware",
+  "Firmware",
+  "Oprogramowanie",
+  "Firmware"
+ ],
+ "Прошивка Pilot": [
+  "Pilot firmware",
+  "Pilot 固件",
+  "Pilotファームウェア",
+  "Pilot 펌웨어",
+  "Pilot-Firmware",
+  "Firmware Pilot",
+  "Firmware Pilot",
+  "Firmware Pilot",
+  "Oprogramowanie Pilot",
+  "Firmware Pilot"
+ ],
+ "Раздел": [
+  "Section",
+  "分区",
+  "セクション",
+  "섹션",
+  "Bereich",
+  "Section",
+  "Sección",
+  "Sezione",
+  "Sekcja",
+  "Sekce"
+ ],
+ "Распакованный ответ превышает лимит": [
+  "The unpacked reply exceeds the limit"
+ ],
+ "Ресурсы RU": [
+  "Modified resources"
+ ],
+ "Сбор доступных файлов завершён.": [
+  "All available files collected.",
+  "可用文件采集完成。",
+  "利用可能なファイルの収集が完了しました。",
+  "사용 가능한 파일 수집을 마쳤습니다.",
+  "Alle verfügbaren Dateien gesammelt.",
+  "Tous les fichiers disponibles ont été collectés.",
+  "Se recopilaron todos los archivos disponibles.",
+  "Raccolti tutti i file disponibili.",
+  "Zebrano dostępne pliki.",
+  "Dostupné soubory shromážděny."
+ ],
+ "Сбор завершён.": [
+  "Collection finished.",
+  "采集完成。",
+  "収集が終わりました。",
+  "수집이 끝났습니다.",
+  "Sammlung beendet.",
+  "Collecte terminée.",
+  "Recopilación terminada.",
+  "Raccolta terminata.",
+  "Zbieranie zakończone.",
+  "Sběr dokončen."
+ ],
+ "Сбор остановлен.": [
+  "Collection stopped.",
+  "已停止采集。",
+  "収集を停止しました。",
+  "수집을 중단했습니다.",
+  "Sammlung angehalten.",
+  "Collecte arrêtée.",
+  "Recopilación detenida.",
+  "Raccolta interrotta.",
+  "Zbieranie zatrzymane.",
+  "Sběr zastaven."
+ ],
+ "Сверить файлы очков": [
+  "Compare glasses files",
+  "比对眼镜文件",
+  "グラスのファイルを照合",
+  "안경 파일 비교",
+  "Brillendateien vergleichen",
+  "Comparer les fichiers",
+  "Comparar archivos",
+  "Confronta i file",
+  "Porównaj pliki okularów",
+  "Porovnat soubory brýlí"
+ ],
+ "Сверка файлов · %1 из %2": [
+  "Comparing files · %1 of %2",
+  "比对文件 · %1 / %2",
+  "ファイル照合 · %1 / %2",
+  "파일 비교 · %1 / %2",
+  "Dateien vergleichen · %1 von %2",
+  "Comparaison des fichiers · %1 sur %2",
+  "Comparando archivos · %1 de %2",
+  "Confronto file · %1 di %2",
+  "Porównywanie plików · %1 z %2",
+  "Porovnávání souborů · %1 z %2"
+ ],
+ "Свернуть": [
+  "Minimize",
+  "最小化",
+  "しまう",
+  "최소화",
+  "Im Dock ablegen",
+  "Réduire",
+  "Minimizar",
+  "Contrai",
+  "Zminimalizuj",
+  "Minimalizovat"
+ ],
+ "Связь прервана.": [
+  "Connection lost.",
+  "连接中断。",
+  "接続が中断されました。",
+  "연결이 끊겼습니다.",
+  "Verbindung unterbrochen.",
+  "Connexion interrompue.",
+  "Conexión interrumpida.",
+  "Connessione interrotta.",
+  "Połączenie przerwane.",
+  "Spojení přerušeno."
+ ],
+ "Сегмент ELF выходит за границы файла: ": [
+  "An ELF segment is outside the file: "
+ ],
+ "Системная библиотека отличается от проверенной: %1. Запись не начата.": [
+  "A system library differs from the verified one: %1. Writing did not start.",
+  "系统库与已验证版本不同：%1。未开始写入。",
+  "システムライブラリが確認済みのものと異なります：%1。書き込みは開始していません。",
+  "시스템 라이브러리가 확인된 것과 다릅니다: %1. 쓰기를 시작하지 않았습니다.",
+  "Eine Systembibliothek weicht ab: %1. Schreiben nicht gestartet.",
+  "Une bibliothèque système diffère : %1. Écriture non commencée.",
+  "Una biblioteca del sistema es distinta: %1. No se empezó a escribir.",
+  "Una libreria di sistema è diversa: %1. Scrittura non avviata.",
+  "Biblioteka systemowa się różni: %1. Zapis nie rozpoczęty.",
+  "Systémová knihovna se liší: %1. Zápis nezačal."
+ ],
+ "Скачать оригинал XREAL OTA": [
+  "Download XREAL original OTA",
+  "下载 XREAL 原厂固件",
+  "XREAL純正OTAを取得",
+  "XREAL 순정 OTA 다운로드",
+  "XREAL-Original laden",
+  "Télécharger l’original XREAL",
+  "Descargar original XREAL",
+  "Scarica l’originale XREAL",
+  "Pobierz oryginał XREAL",
+  "Stáhnout originál XREAL"
+ ],
+ "Скачать сюда": [
+  "Download here",
+  "下载到此处",
+  "ここに保存",
+  "여기에 다운로드",
+  "Hierher laden",
+  "Télécharger ici",
+  "Descargar aquí",
+  "Scarica qui",
+  "Pobierz tutaj",
+  "Stáhnout sem"
+ ],
+ "Скопировать": [
+  "Copy",
+  "复制",
+  "コピー",
+  "복사",
+  "Kopieren",
+  "Copier",
+  "Copiar",
+  "Copia",
+  "Kopiuj",
+  "Kopírovat"
+ ],
+ "Слишком большой архив внутри BIN.": [
+  "The archive inside the BIN is too large."
+ ],
+ "Содержимое дампа": [
+  "Dump contents",
+  "转储内容",
+  "ダンプの内容",
+  "덤프 내용",
+  "Inhalt des Dumps",
+  "Contenu du dump",
+  "Contenido del volcado",
+  "Contenuto del dump",
+  "Zawartość zrzutu",
+  "Obsah výpisu"
+ ],
+ "Содержимое пакета проверено": [
+  "Package contents verified",
+  "固件包内容已验证",
+  "パッケージの内容を確認済み",
+  "패키지 내용 확인됨",
+  "Paketinhalt geprüft",
+  "Contenu du paquet vérifié",
+  "Contenido del paquete verificado",
+  "Contenuto del pacchetto verificato",
+  "Zawartość pakietu sprawdzona",
+  "Obsah balíčku ověřen"
+ ],
+ "Состав Pilot изменился во время сверки. Результат недействителен.": [
+  "The Pilot files changed during the comparison. The result is invalid.",
+  "比对期间 Pilot 文件发生变化，结果无效。",
+  "照合中にPilotの内容が変化しました。結果は無効です。",
+  "비교 중 Pilot 구성이 바뀌었습니다. 결과는 무효입니다.",
+  "Die Pilot-Dateien änderten sich während des Vergleichs. Ergebnis ungültig.",
+  "Les fichiers Pilot ont changé pendant la comparaison. Résultat non valide.",
+  "Los archivos de Pilot cambiaron durante la comparación. Resultado no válido.",
+  "I file di Pilot sono cambiati durante il confronto. Risultato non valido.",
+  "Pliki Pilot zmieniły się w trakcie porównania. Wynik nieważny.",
+  "Soubory Pilot se během porovnání změnily. Výsledek je neplatný."
+ ],
+ "Сохраните доступные файлы и идентификаторы очков.": [
+  "Save the available files and identifiers of the glasses.",
+  "保存眼镜的可用文件和标识信息。",
+  "グラスのファイルと識別情報を保存します。",
+  "안경의 파일과 식별 정보를 저장합니다.",
+  "Verfügbare Dateien und Kennungen der Brille sichern.",
+  "Enregistrez les fichiers et identifiants des lunettes.",
+  "Guarda los archivos e identificadores de las gafas.",
+  "Salva file e identificativi degli occhiali.",
+  "Zapisz dostępne pliki i identyfikatory okularów.",
+  "Uložte dostupné soubory a identifikátory brýlí."
+ ],
+ "Сохранить TXT…": [
+  "Save TXT…",
+  "保存 TXT…",
+  "TXTで保存…",
+  "TXT 저장…",
+  "TXT speichern…",
+  "Enregistrer en TXT…",
+  "Guardar TXT…",
+  "Salva TXT…",
+  "Zapisz TXT…",
+  "Uložit TXT…"
+ ],
+ "Сохранить дамп…": [
+  "Save dump…",
+  "保存转储…",
+  "ダンプを保存…",
+  "덤프 저장…",
+  "Dump speichern…",
+  "Enregistrer le dump…",
+  "Guardar volcado…",
+  "Salva dump…",
+  "Zapisz zrzut…",
+  "Uložit výpis…"
+ ],
+ "Сохранить здесь": [
+  "Save here",
+  "保存到此处",
+  "ここに保存",
+  "여기에 저장",
+  "Hier speichern",
+  "Enregistrer ici",
+  "Guardar aquí",
+  "Salva qui",
+  "Zapisz tutaj",
+  "Uložit sem"
+ ],
+ "Сравнение с очками · %1 из %2": [
+  "Comparing with the glasses · %1 of %2",
+  "与眼镜比对 · %1 / %2",
+  "グラスと照合 · %1 / %2",
+  "안경과 비교 · %1 / %2",
+  "Vergleich mit der Brille · %1 von %2",
+  "Comparaison avec les lunettes · %1 sur %2",
+  "Comparando con las gafas · %1 de %2",
+  "Confronto con gli occhiali · %1 di %2",
+  "Porównanie z okularami · %1 z %2",
+  "Porovnání s brýlemi · %1 z %2"
+ ],
+ "Сравнение файлов с очками…": [
+  "Comparing files with the glasses…",
+  "正在与眼镜比对文件…",
+  "グラスとファイルを照合中…",
+  "안경과 파일 비교 중…",
+  "Dateien werden mit der Brille verglichen…",
+  "Comparaison avec les lunettes…",
+  "Comparando archivos con las gafas…",
+  "Confronto dei file con gli occhiali…",
+  "Porównywanie plików z okularami…",
+  "Porovnávání souborů s brýlemi…"
+ ],
+ "Сравнено 5 файлов. Заводских — %1, из русского архива — %2, других — %3. Записи не было.": [
+  "5 files compared. Factory: %1, from the modified archive: %2, other: %3. Nothing was written.",
+  "已比对 5 个文件。原厂：%1，修改版：%2，其他：%3。未写入。",
+  "5ファイルを照合。純正：%1、改変版：%2、その他：%3。書き込みなし。",
+  "파일 5개 비교. 순정: %1, 수정본: %2, 기타: %3. 쓰기 없음.",
+  "5 Dateien verglichen. Werk: %1, aus dem Mod-Archiv: %2, andere: %3. Nichts geschrieben.",
+  "5 fichiers comparés. D’origine : %1, de l’archive modifiée : %2, autres : %3. Rien n’a été écrit.",
+  "5 archivos comparados. De fábrica: %1, del archivo modificado: %2, otros: %3. No se escribió nada.",
+  "Confrontati 5 file. Di fabbrica: %1, dall’archivio modificato: %2, altri: %3. Nulla scritto.",
+  "Porównano 5 plików. Fabryczne: %1, z archiwum moda: %2, inne: %3. Nic nie zapisano.",
+  "Porovnáno 5 souborů. Původní: %1, z upraveného archivu: %2, jiné: %3. Nic se nezapsalo."
+ ],
+ "Сравнить с очками": [
+  "Compare with glasses",
+  "与眼镜比对",
+  "グラスと照合",
+  "안경과 비교",
+  "Mit Brille vergleichen",
+  "Comparer aux lunettes",
+  "Comparar con las gafas",
+  "Confronta con gli occhiali",
+  "Porównaj z okularami",
+  "Porovnat s brýlemi"
+ ],
+ "Ссылки, специальные и зашифрованные файлы в BIN запрещены.": [
+  "Links, special and encrypted files are not allowed in a BIN."
+ ],
+ "Ставится поверх: ": [
+  "Installs over: ",
+  "可覆盖安装于：",
+  "上書きできる版：",
+  "다음 위에 설치 가능: ",
+  "Installierbar über: ",
+  "S’installe sur : ",
+  "Se instala sobre: ",
+  "Si installa sopra: ",
+  "Instaluje się na: ",
+  "Instaluje se přes: "
+ ],
+ "Требуется Linux AArch64 ELF64: ": [
+  "Linux AArch64 ELF64 required: "
+ ],
+ "Установить ": [
+  "Install ",
+  "安装 ",
+  "インストール ",
+  "설치 ",
+  "Installieren: ",
+  "Installer ",
+  "Instalar ",
+  "Installa ",
+  "Zainstaluj ",
+  "Instalovat "
+ ],
+ "Установить «%1»?": [
+  "Install «%1»?",
+  "安装“%1”？",
+  "「%1」をインストールしますか？",
+  "«%1»을(를) 설치할까요?",
+  "«%1» installieren?",
+  "Installer «%1» ?",
+  "¿Instalar «%1»?",
+  "Installare «%1»?",
+  "Zainstalować «%1»?",
+  "Instalovat «%1»?"
+ ],
+ "Установить прошивку": [
+  "Install firmware",
+  "安装固件",
+  "ファームウェアを入れる",
+  "펌웨어 설치",
+  "Firmware installieren",
+  "Installer le firmware",
+  "Instalar firmware",
+  "Installa firmware",
+  "Zainstaluj oprogramowanie",
+  "Instalovat firmware"
+ ],
+ "Установленный список файлов неизвестен. Сверка остановлена без записи.": [
+  "The installed file list is unknown. The comparison stopped without writing.",
+  "已安装的文件清单未知，比对已停止，未写入。",
+  "インストール済みのファイル一覧が不明です。書き込まずに照合を中止しました。",
+  "설치된 파일 목록을 알 수 없습니다. 쓰기 없이 비교를 중단했습니다.",
+  "Unbekannte Dateiliste. Vergleich ohne Schreiben abgebrochen.",
+  "Liste des fichiers installés inconnue. Comparaison arrêtée sans écriture.",
+  "Lista de archivos desconocida. Comparación detenida sin escribir.",
+  "Elenco dei file installati sconosciuto. Confronto interrotto senza scrivere.",
+  "Nieznana lista plików. Porównanie przerwane bez zapisu.",
+  "Neznámý seznam souborů. Porovnání zastaveno bez zápisu."
+ ],
+ "Установлено: %1. Файлы проверены.": [
+  "Installed: %1. Files verified.",
+  "已安装：%1。文件已验证。",
+  "インストール完了：%1。ファイルを確認しました。",
+  "설치됨: %1. 파일을 확인했습니다.",
+  "Installiert: %1. Dateien geprüft.",
+  "Installé : %1. Fichiers vérifiés.",
+  "Instalado: %1. Archivos verificados.",
+  "Installato: %1. File verificati.",
+  "Zainstalowano: %1. Pliki sprawdzone.",
+  "Nainstalováno: %1. Soubory ověřeny."
+ ],
+ "Устройство": [
+  "Device",
+  "设备",
+  "デバイス",
+  "장치",
+  "Gerät",
+  "Appareil",
+  "Dispositivo",
+  "Dispositivo",
+  "Urządzenie",
+  "Zařízení"
+ ],
+ "Файл изменился после выбора. Повторно выберите BIN.": [
+  "The file changed after selection. Choose the BIN again.",
+  "文件在选择后发生变化，请重新选择 BIN。",
+  "選択後にファイルが変化しました。BINを選び直してください。",
+  "선택 후 파일이 바뀌었습니다. BIN을 다시 선택하세요.",
+  "Die Datei wurde nach der Auswahl geändert. BIN erneut wählen.",
+  "Le fichier a changé après sa sélection. Choisissez à nouveau le BIN.",
+  "El archivo cambió tras elegirlo. Elige de nuevo el BIN.",
+  "Il file è cambiato dopo la selezione. Scegli di nuovo il BIN.",
+  "Plik zmienił się po wybraniu. Wybierz BIN ponownie.",
+  "Soubor se po výběru změnil. Vyberte BIN znovu."
+ ],
+ "Файл используется как каталог внутри BIN.": [
+  "A file is used as a folder inside the BIN."
+ ],
+ "Файл на очках больше допустимого.": [
+  "A file on the glasses is larger than allowed."
+ ],
+ "Файл не выбран": [
+  "No file selected",
+  "未选择文件",
+  "ファイル未選択",
+  "선택한 파일 없음",
+  "Keine Datei gewählt",
+  "Aucun fichier choisi",
+  "Ningún archivo elegido",
+  "Nessun file scelto",
+  "Nie wybrano pliku",
+  "Nevybrán žádný soubor"
+ ],
+ "Файл, модель и версии.": [
+  "File, model and versions.",
+  "文件、型号与版本。",
+  "ファイル、モデル、バージョン。",
+  "파일, 모델 및 버전.",
+  "Datei, Modell und Versionen.",
+  "Fichier, modèle et versions.",
+  "Archivo, modelo y versiones.",
+  "File, modello e versioni.",
+  "Plik, model i wersje.",
+  "Soubor, model a verze."
+ ],
+ "Чтение %1 (%2/%3)": [
+  "Reading %1 (%2/%3)",
+  "读取 %1（%2/%3）",
+  "読み取り中 %1（%2/%3）",
+  "읽는 중 %1 (%2/%3)",
+  "Lese %1 (%2/%3)",
+  "Lecture de %1 (%2/%3)",
+  "Leyendo %1 (%2/%3)",
+  "Lettura di %1 (%2/%3)",
+  "Odczyt %1 (%2/%3)",
+  "Čtení %1 (%2/%3)"
+ ],
+ "Чтение без записи. Выбирать файл не нужно.": [
+  "Read only. No file needed.",
+  "仅读取，无需选择文件。",
+  "読み取りのみ。ファイル選択は不要です。",
+  "읽기만 합니다. 파일 선택 불필요.",
+  "Nur Lesen. Keine Datei nötig.",
+  "Lecture seule. Aucun fichier requis.",
+  "Solo lectura. No hace falta archivo.",
+  "Sola lettura. Nessun file necessario.",
+  "Tylko odczyt. Plik niepotrzebny.",
+  "Pouze čtení. Soubor není potřeba."
+ ],
+ "Чтение идентификаторов…": [
+  "Reading identifiers…",
+  "正在读取标识…",
+  "識別情報を読み取り中…",
+  "식별 정보 읽는 중…",
+  "Kennungen werden gelesen…",
+  "Lecture des identifiants…",
+  "Leyendo identificadores…",
+  "Lettura identificativi…",
+  "Odczyt identyfikatorów…",
+  "Čtení identifikátorů…"
+ ],
+ "Чтение файла прервано: код %1.": [
+  "Reading the file was interrupted: code %1."
+ ],
+ "Чтение файла с очков заняло слишком много времени.": [
+  "Reading a file from the glasses took too long."
+ ],
+ "Чтение файлов Pilot с очков…": [
+  "Reading Pilot files from the glasses…",
+  "正在从眼镜读取 Pilot 文件…",
+  "グラスからPilotファイルを読み取り中…",
+  "안경에서 Pilot 파일 읽는 중…",
+  "Pilot-Dateien werden von der Brille gelesen…",
+  "Lecture des fichiers Pilot des lunettes…",
+  "Leyendo archivos Pilot de las gafas…",
+  "Lettura dei file Pilot dagli occhiali…",
+  "Odczyt plików Pilot z okularów…",
+  "Čtení souborů Pilot z brýlí…"
+ ],
+ "Эта сборка не подходит к версии или модели очков. ": [
+  "This build does not fit the glasses version or model. ",
+  "此版本与眼镜的版本或型号不匹配。",
+  "このビルドはグラスのバージョンまたはモデルに合いません。",
+  "이 빌드는 안경의 버전이나 모델에 맞지 않습니다. ",
+  "Diese Version passt nicht zu Brillenversion oder Modell. ",
+  "Cette version ne correspond pas à la version ou au modèle des lunettes. ",
+  "Esta versión no corresponde a la versión o modelo de las gafas. ",
+  "Questa versione non è adatta alla versione o al modello degli occhiali. ",
+  "Ta wersja nie pasuje do wersji lub modelu okularów. ",
+  "Toto sestavení neodpovídá verzi nebo modelu brýlí. "
+ ],
+ "Это имя уже занято другим файлом. Выберите другую папку.": [
+  "That name is taken by another file. Choose another folder.",
+  "该名称已被其他文件占用，请选择其他文件夹。",
+  "同名の別ファイルがあります。別のフォルダを選んでください。",
+  "같은 이름의 다른 파일이 있습니다. 다른 폴더를 선택하세요.",
+  "Der Name ist von einer anderen Datei belegt. Anderen Ordner wählen.",
+  "Ce nom est pris par un autre fichier. Choisissez un autre dossier.",
+  "Ese nombre lo usa otro archivo. Elige otra carpeta.",
+  "Il nome è usato da un altro file. Scegli un’altra cartella.",
+  "Nazwa zajęta przez inny plik. Wybierz inny folder.",
+  "Název už má jiný soubor. Vyberte jinou složku."
+ ],
+ "Это неофициальная сборка. ": [
+  "This is an unofficial build. ",
+  "这是非官方版本。",
+  "非公式ビルドです。",
+  "비공식 빌드입니다. ",
+  "Dies ist eine inoffizielle Version. ",
+  "C’est une version non officielle. ",
+  "Es una versión no oficial. ",
+  "È una versione non ufficiale. ",
+  "To nieoficjalna wersja. ",
+  "Jde o neoficiální sestavení. "
+ ],
+ "Это стендовая сборка Pilot 2.0. Запись запрещена.": [
+  "This is a Pilot 2.0 bench build. Writing is not allowed."
+ ],
+ "Этот BIN Pilot 2.1 не входит в список проверенных сборок. Запись запрещена.": [
+  "This Pilot 2.1 BIN is not in the list of verified builds. Writing is not allowed.",
+  "此 Pilot 2.1 BIN 不在已验证版本列表中，禁止写入。",
+  "このPilot 2.1 BINは確認済みビルドの一覧にありません。書き込みは禁止です。",
+  "이 Pilot 2.1 BIN은 확인된 빌드 목록에 없습니다. 쓰기가 금지됩니다.",
+  "Diese Pilot-2.1-BIN steht nicht in der Liste geprüfter Versionen. Schreiben ist nicht erlaubt.",
+  "Ce BIN Pilot 2.1 ne figure pas dans la liste des versions vérifiées. Écriture interdite.",
+  "Este BIN de Pilot 2.1 no está en la lista de versiones verificadas. No se permite escribir.",
+  "Questo BIN Pilot 2.1 non è nell’elenco delle versioni verificate. Scrittura non consentita.",
+  "Tego BIN Pilot 2.1 nie ma na liście sprawdzonych wersji. Zapis zabroniony.",
+  "Tento BIN Pilot 2.1 není v seznamu ověřených sestavení. Zápis není povolen."
+ ],
+ "Этот BIN собран не для %1. ": [
+  "This BIN was not built for %1. ",
+  "此 BIN 不适用于 %1。",
+  "このBINは %1 用ではありません。",
+  "이 BIN은 %1용이 아닙니다. ",
+  "Diese BIN ist nicht für %1. ",
+  "Ce BIN n’est pas prévu pour %1. ",
+  "Este BIN no es para %1. ",
+  "Questo BIN non è per %1. ",
+  "Ten BIN nie jest dla %1. ",
+  "Tento BIN není pro %1. "
+ ],
+ "Этот файл доступен только для сравнения. Запись не начата.": [
+  "This file can only be compared. Writing did not start.",
+  "此文件只能用于比对。未开始写入。",
+  "このファイルは照合専用です。書き込みは開始していません。",
+  "이 파일은 비교 전용입니다. 쓰기를 시작하지 않았습니다.",
+  "Diese Datei dient nur zum Vergleich. Schreiben nicht gestartet.",
+  "Ce fichier sert uniquement à comparer. Écriture non commencée.",
+  "Este archivo solo sirve para comparar. No se empezó a escribir.",
+  "Questo file serve solo per il confronto. Scrittura non avviata.",
+  "Ten plik służy tylko do porównania. Zapis nie rozpoczęty.",
+  "Tento soubor slouží jen k porovnání. Zápis nezačal."
+ ],
+ "Этот файл не для %1. Откройте «%2».": [
+  "This file is not for %1. Open «%2».",
+  "此文件不适用于 %1。请打开“%2”。",
+  "このファイルは %1 用ではありません。「%2」を開いてください。",
+  "이 파일은 %1용이 아닙니다. «%2»을(를) 여세요.",
+  "Diese Datei ist nicht für %1. Öffne «%2».",
+  "Ce fichier n’est pas pour %1. Ouvrez «%2».",
+  "Este archivo no es para %1. Abre «%2».",
+  "Questo file non è per %1. Apri «%2».",
+  "Ten plik nie jest dla %1. Otwórz «%2».",
+  "Tento soubor není pro %1. Otevřete «%2»."
+ ],
+ "Язык": [
+  "Language",
+  "语言",
+  "言語",
+  "언어",
+  "Sprache",
+  "Langue",
+  "Idioma",
+  "Lingua",
+  "Język",
+  "Jazyk"
+ ],
+ "неизвестная сборка": [
+  "unknown build",
+  "未知版本",
+  "不明なビルド",
+  "알 수 없는 빌드",
+  "unbekannter Stand",
+  "version inconnue",
+  "versión desconocida",
+  "versione sconosciuta",
+  "nieznana wersja",
+  "neznámé sestavení"
+ ],
+ "оригинал XREAL 2.1": [
+  "XREAL original 2.1",
+  "XREAL 原厂 2.1",
+  "XREAL純正 2.1",
+  "XREAL 순정 2.1",
+  "XREAL-Original 2.1",
+  "original XREAL 2.1",
+  "original XREAL 2.1",
+  "originale XREAL 2.1",
+  "oryginał XREAL 2.1",
+  "originál XREAL 2.1"
+ ]
+}

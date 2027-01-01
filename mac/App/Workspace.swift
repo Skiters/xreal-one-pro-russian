@@ -37,26 +37,28 @@ struct Workspace: View {
                         Text("XREAL Updater").font(.headline).padding(.leading,8).padding(.bottom,14)
                         ForEach(pages.indices,id:\.self) { i in
                             Button { m.section = pages[i] } label: {
-                                HStack { Image(systemName:icons[i]).frame(width:21); Text(pages[i]).fixedSize(horizontal:true,vertical:false); Spacer(minLength:0) }.padding(8).contentShape(Rectangle())
+                                HStack { Image(systemName:icons[i]).frame(width:21); Text(tr(pages[i])).fixedSize(horizontal:true,vertical:false); Spacer(minLength:0) }.padding(8).contentShape(Rectangle())
                             }.buttonStyle(.plain).foregroundColor(m.section == pages[i] ? accent : .primary)
                                 .background(m.section == pages[i] ? accent.opacity(0.12) : Color.clear).cornerRadius(8)
                                 .accessibilityAddTraits(m.section == pages[i] ? .isSelected : [])
                         }
                         Spacer()
-                        Text("Версия " + version).font(.caption).foregroundColor(.secondary).padding(.leading,8)
+                        languagePicker.padding(.leading,8).padding(.bottom,6)
+                        Text(tr("Версия ") + version).font(.caption).foregroundColor(.secondary).padding(.leading,8)
                     }.padding(12).frame(width:196).background { if solid { Color(nsColor:.windowBackgroundColor) } else { Rectangle().fill(.regularMaterial) } }
                     Divider()
                 }
                 VStack(alignment:.leading,spacing:0) {
                     if geo.size.width < 710 {
-                        Picker("Раздел",selection:$m.section) { ForEach(pages,id:\.self){ Text($0).tag($0) } }.pickerStyle(.menu).padding(.horizontal,16).padding(.vertical,8)
+                        Picker(tr("Раздел"),selection:$m.section) { ForEach(pages,id:\.self){ Text(tr($0)).tag($0) } }.pickerStyle(.menu).padding(.horizontal,16).padding(.vertical,8)
+                        languagePicker.padding(.horizontal,16).padding(.bottom,8)
                         Divider()
                     }
                     ScrollView {
                         VStack(alignment:.leading,spacing:16) {
                             VStack(alignment:.leading,spacing:4) {
-                                Text(m.section == pages[0] ? "Прошивка Pilot" : m.section).font(.system(size:26,weight:.semibold))
-                                Text(["Выберите очки для сверки или файл BIN для установки.","Проверьте подключение, версии и совместимость пакета.","Сохраните доступные файлы и идентификаторы очков."][pages.firstIndex(of:m.section) ?? 0]).foregroundColor(.secondary)
+                                Text(m.section == pages[0] ? tr("Прошивка Pilot") : tr(m.section)).font(.system(size:26,weight:.semibold))
+                                Text([tr("Выберите очки для сверки или файл BIN для установки."),tr("Проверьте подключение, версии и совместимость пакета."),tr("Сохраните доступные файлы и идентификаторы очков.")][pages.firstIndex(of:m.section) ?? 0]).foregroundColor(.secondary)
                             }
                             deviceRow
                             Divider()
@@ -72,7 +74,7 @@ struct Workspace: View {
                                 Text(m.status).lineLimit(3).textSelection(.enabled)
                                     .foregroundColor(m.failure ? (scheme == .dark ? Color(red:1,green:0.65,blue:0.6) : Color(red:0.65,green:0.18,blue:0.14)) : .primary)
                                 if m.status.count > 85 {
-                                    Button("Подробнее"){fullStatus = true}
+                                    Button(tr("Подробнее")){fullStatus = true}
                                         .popover(isPresented:$fullStatus) {
                                             ScrollView { Text(m.status).textSelection(.enabled).padding() }.frame(width:320,height:180)
                                         }
@@ -86,36 +88,40 @@ struct Workspace: View {
             }
         }.accentColor(accent)
         .alert(m.installationPrompt, isPresented:$confirm) {
-            Button("Отмена",role:.cancel) {}
+            Button(tr("Отмена"),role:.cancel) {}
             if m.stock {
-                Button("Восстановить оригинал",role:.destructive) { install() }
+                Button(tr("Восстановить оригинал"),role:.destructive) { install() }
             } else {
                 Button(m.installationLabel) { install() }
             }
         } message: {
             Text("\(m.modelName)\n\(m.bin?.lastPathComponent ?? "")\n\n" +
-                 (m.stock ? "Оригинальная прошивка XREAL заменит текущую. Русский язык и Liquid Glass исчезнут.\n\n" : "") +
-                 (m.row != nil ? "Это неофициальная сборка. " + (m.neverTried ? "На XREAL 1S её ещё никто не запускал, очки могут не включиться. " : "") + "Вернуть оригинал можно здесь же или на сайте XREAL.\n\n" : "") +
-                 "Оставьте USB-кабель подключённым до завершения проверки.")
+                 (m.stock ? tr("Оригинальная прошивка XREAL заменит текущую. Русский язык и Liquid Glass исчезнут.\n\n") : "") +
+                 (m.row != nil ? tr("Это неофициальная сборка. ") + (m.neverTried ? tr("На XREAL 1S её ещё никто не запускал, очки могут не включиться. ") : "") + tr("Вернуть оригинал можно здесь же или на сайте XREAL.\n\n") : "") +
+                 tr("Оставьте USB-кабель подключённым до завершения проверки."))
         }
     }
     private func install() {
-        if m.canInstall { m.run("update",message:"Проверка перед записью…") }
+        if m.canInstall { m.run("update",message:tr("Проверка перед записью…")) }
+    }
+    var languagePicker: some View {
+        Picker(selection:$m.language) { ForEach(Language.names,id:\.0){ Text($0.1).tag($0.0) } } label: { Image(systemName:"globe").accessibilityLabel(tr("Язык")) }
+            .pickerStyle(.menu).fixedSize().help(tr("Язык")).disabled(busy)
     }
     var deviceRow: some View {
         VStack(alignment:.leading,spacing:8) {
-            Text("Устройство").font(.headline)
+            Text(tr("Устройство")).font(.headline)
             HStack {
                 Image(systemName:"eyeglasses").font(.title2).foregroundColor(accent).accessibilityHidden(true)
                 VStack(alignment:.leading,spacing:3) {
-                    Text(m.current != nil && !m.modelName.isEmpty ? m.modelName : m.current?.label ?? (m.devices.isEmpty ? "Очки не найдены" : "Выберите очки")).fontWeight(.medium)
-                    Text(m.current == nil ? "Подключите USB-кабель с передачей данных." : (m.identity["sku"].map{"SKU " + $0} ?? "USB HID")).font(.caption).foregroundColor(.secondary).textSelection(.enabled)
+                    Text(m.current != nil && !m.modelName.isEmpty ? m.modelName : m.current?.label ?? (m.devices.isEmpty ? tr("Очки не найдены") : tr("Выберите очки"))).fontWeight(.medium)
+                    Text(m.current == nil ? tr("Подключите USB-кабель с передачей данных.") : (m.identity["sku"].map{"SKU " + $0} ?? "USB HID")).font(.caption).foregroundColor(.secondary).textSelection(.enabled)
                 }
                 Spacer()
                 if !m.devices.isEmpty {
-                    Menu("Выбрать") { ForEach(Array(m.devices.enumerated()),id:\.element.id) { i,d in Button("\(d.label) · №\(i+1)"){m.select(d)} } }.fixedSize().disabled(busy)
+                    Menu(tr("Выбрать")) { ForEach(Array(m.devices.enumerated()),id:\.element.id) { i,d in Button("\(d.label) · №\(i+1)"){m.select(d)} } }.fixedSize().disabled(busy)
                 }
-                Button { m.refresh() } label:{Image(systemName:"arrow.clockwise")}.help("Обновить список").accessibilityLabel("Обновить список").keyboardShortcut("r").disabled(busy)
+                Button { m.refresh() } label:{Image(systemName:"arrow.clockwise")}.help(tr("Обновить список")).accessibilityLabel(tr("Обновить список")).keyboardShortcut("r").disabled(busy)
             }
             if let soc = m.identity["soc"], let pilot = m.identity["pilot"] {
                 Text("SoC \(soc)  ·  Pilot \(pilot)").font(.caption).foregroundColor(.secondary).textSelection(.enabled)
@@ -125,8 +131,8 @@ struct Workspace: View {
             }
             if m.supportsInstalledCheck && m.section != pages[2] {
                 HStack(spacing:12) {
-                    Button("Сверить файлы очков"){m.verifyInstalled()}.fixedSize().disabled(busy)
-                    Text("Чтение без записи. Выбирать файл не нужно.")
+                    Button(tr("Сверить файлы очков")){m.verifyInstalled()}.fixedSize().disabled(busy)
+                    Text(tr("Чтение без записи. Выбирать файл не нужно."))
                         .font(.caption).foregroundColor(.secondary).fixedSize(horizontal:false,vertical:true)
                 }
                 if let check = m.installedCheck {
@@ -136,29 +142,29 @@ struct Workspace: View {
                 }
             }
             if m.current != nil && !m.known && !busy && m.section != pages[2] {
-                Button("Перейти к сбору дампа"){m.section = pages[2]}
+                Button(tr("Перейти к сбору дампа")){m.section = pages[2]}
             }
         }
     }
     var firmware: some View {
         VStack(alignment:.leading,spacing:9) {
-            Text("Пакет").font(.headline)
+            Text(tr("Пакет")).font(.headline)
             HStack {
                 Image(systemName:m.resources ? "doc.zipper" : "doc").font(.title2).foregroundColor(accent)
                 VStack(alignment:.leading,spacing:3) {
-                    Text(m.title.isEmpty ? "Файл не выбран" : m.title).fontWeight(.medium)
-                    Text(m.bin?.lastPathComponent ?? "BIN для установки или ZIP для сравнения").font(.caption).foregroundColor(.secondary).lineLimit(2).truncationMode(.middle).textSelection(.enabled)
+                    Text(m.title.isEmpty ? tr("Файл не выбран") : tr(m.title)).fontWeight(.medium)
+                    Text(m.bin?.lastPathComponent ?? tr("BIN для установки или ZIP для сравнения")).font(.caption).foregroundColor(.secondary).lineLimit(2).truncationMode(.middle).textSelection(.enabled)
                 }
                 Spacer()
-                Button("Выбрать файл…"){m.choose()}.fixedSize().disabled(busy).keyboardShortcut("o")
+                Button(tr("Выбрать файл…")){m.choose()}.fixedSize().disabled(busy).keyboardShortcut("o")
             }
             if m.bin != nil {
-                Label("Содержимое пакета проверено",systemImage:"checkmark.circle").foregroundColor(accent).font(.caption)
+                Label(tr("Содержимое пакета проверено"),systemImage:"checkmark.circle").foregroundColor(accent).font(.caption)
                 if !m.hint.isEmpty {
                     Label(m.hint,systemImage:"info.circle").font(.callout).foregroundColor(.secondary).fixedSize(horizontal:false,vertical:true)
                 }
                 if m.neverTried && m.compatible {
-                    Label("На XREAL 1S эту сборку ещё не запускали.",systemImage:"exclamationmark.triangle").font(.callout)
+                    Label(tr("На XREAL 1S эту сборку ещё не запускали."),systemImage:"exclamationmark.triangle").font(.callout)
                 }
                 if m.current != nil && m.known && !m.compatible {
                     Label(m.mismatch,systemImage:"exclamationmark.triangle").font(.callout).fixedSize(horizontal:false,vertical:true)
@@ -167,48 +173,48 @@ struct Workspace: View {
             if m.offersOTA {
                 HStack(spacing:12) {
                     Button { m.downloadOTA() } label: {
-                        Label("Скачать оригинал XREAL OTA",systemImage:"arrow.down.circle")
+                        Label(tr("Скачать оригинал XREAL OTA"),systemImage:"arrow.down.circle")
                     }.fixedSize().disabled(busy)
-                    Text("Заводской Pilot 2.1 для One, One Pro и 1S. Только загрузка на Mac.")
+                    Text(tr("Заводской Pilot 2.1 для One, One Pro и 1S. Только загрузка на Mac."))
                         .font(.caption).foregroundColor(.secondary).fixedSize(horizontal:false,vertical:true)
                 }.padding(.top,4)
             }
-            Label("Закройте страницу обновления XREAL. Не отключайте очки до конца проверки.",systemImage:"cable.connector").foregroundColor(.secondary).font(.callout).padding(.top,4)
+            Label(tr("Закройте страницу обновления XREAL. Не отключайте очки до конца проверки."),systemImage:"cable.connector").foregroundColor(.secondary).font(.callout).padding(.top,4)
         }
     }
     var diagnostic: some View {
         VStack(alignment:.leading,spacing:8) {
-            Text("Отчёт").font(.headline)
-            if m.report.isEmpty { Text("Нажмите «Проверить сейчас». Для проверки подключения файл не требуется.").foregroundColor(.secondary) }
+            Text(tr("Отчёт")).font(.headline)
+            if m.report.isEmpty { Text(tr("Нажмите «Проверить сейчас». Для проверки подключения файл не требуется.")).foregroundColor(.secondary) }
             else { Text(m.report).font(.system(.caption,design:.monospaced)).textSelection(.enabled).frame(maxWidth:.infinity,alignment:.leading) }
         }
     }
     var dump: some View {
         VStack(alignment:.leading,spacing:8) {
-            Text("Содержимое дампа").font(.headline)
-            Text("Версии SoC, DSP и Pilot, исходные байты SKU и файлы, доступные через протокол экспорта XREAL.")
-            Text("Можно выбрать новый PID или неизвестный SKU. В папке появятся report.json, архивы и извлечённые файлы. Полнота зависит от устройства. Дамп может содержать идентификаторы и настройки.").foregroundColor(.secondary)
-            if let folder = m.folder { Button("Показать папку в Finder"){ NSWorkspace.shared.activateFileViewerSelecting([folder]) } }
+            Text(tr("Содержимое дампа")).font(.headline)
+            Text(tr("Версии SoC, DSP и Pilot, исходные байты SKU и файлы, доступные через протокол экспорта XREAL."))
+            Text(tr("Можно выбрать новый PID или неизвестный SKU. В папке появятся report.json, архивы и извлечённые файлы. Полнота зависит от устройства. Дамп может содержать идентификаторы и настройки.")).foregroundColor(.secondary)
+            if let folder = m.folder { Button(tr("Показать папку в Finder")){ NSWorkspace.shared.activateFileViewerSelecting([folder]) } }
         }
     }
     @ViewBuilder var footer: some View {
         if m.section == pages[0] {
-            Button(m.resources ? "Сравнить с очками" : "Проверить без записи") {
-                m.run("verify",message:m.resources ? "Сравнение файлов с очками…" : "Проверка установленных файлов…")
+            Button(m.resources ? tr("Сравнить с очками") : tr("Проверить без записи")) {
+                m.run("verify",message:m.resources ? tr("Сравнение файлов с очками…") : tr("Проверка установленных файлов…"))
             }.disabled(!m.ready || m.restoreOnly)
             Spacer()
             Button(m.installationLabel){confirm=true}.buttonStyle(Primary()).disabled(!m.canInstall)
         } else if m.section == pages[1] {
-            Menu("Отчёт") {
-                Button("Скопировать"){let p = NSPasteboard.general;p.clearContents();p.setString(m.report,forType:.string)}
-                Button("Сохранить TXT…"){m.saveReport()}
+            Menu(tr("Отчёт")) {
+                Button(tr("Скопировать")){let p = NSPasteboard.general;p.clearContents();p.setString(m.report,forType:.string)}
+                Button(tr("Сохранить TXT…")){m.saveReport()}
             }.fixedSize().disabled(m.report.isEmpty || busy)
             Spacer()
-            Button("Проверить сейчас"){m.diagnostic()}.buttonStyle(Primary()).disabled(busy)
+            Button(tr("Проверить сейчас")){m.diagnostic()}.buttonStyle(Primary()).disabled(busy)
         } else {
-            if m.activity == "dump" {Button("Остановить"){m.stop()}.disabled(!m.canStop)}
+            if m.activity == "dump" {Button(tr("Остановить")){m.stop()}.disabled(!m.canStop)}
             Spacer()
-            Button("Сохранить дамп…"){m.dump()}.buttonStyle(Primary()).disabled(busy || m.current == nil)
+            Button(tr("Сохранить дамп…")){m.dump()}.buttonStyle(Primary()).disabled(busy || m.current == nil)
         }
     }
 }

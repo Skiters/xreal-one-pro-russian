@@ -6,7 +6,7 @@
 
 A firmware mod for XREAL glasses. It lets the 21:9 screen follow your head and replaces the menu with an animated Liquid Glass one. Everything runs on the glasses; a Mac is needed only to install it.
 
-**[Download: XREAL Updater 1.0.1 with the firmware for all models (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.0.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+**[Download: XREAL Updater 1.1 with the firmware for all models (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## What's new
 
@@ -30,15 +30,17 @@ Requirements: system **15.1.03.714_20261119**, Pilot 2.1 (stock or Liquid Glass)
 
 ## Installation
 
-The installer interface is in Russian, so the buttons are shown below as they appear on screen.
+The installer follows the language of your Mac; you can switch it with the globe menu at the bottom left.
+
+![XREAL Updater 1.1](docs/images/updater-en.png)
 
 1. Open the DMG and connect the glasses with a USB-C data cable.
-2. Click «Скачать оригинал XREAL OTA» (download the original XREAL firmware) and keep that file for going back.
-3. Click «Выбрать файл…» (choose file) and pick the file for your model.
-4. Click «Установить 0.9.9.9» (install) and keep the cable connected until the check finishes.
+2. Click «Download XREAL original OTA» and keep that file for going back.
+3. Click «Choose file…» and pick the file for your model.
+4. Click «Install 0.9.9.9» and keep the cable connected until the check finishes.
 5. In the glasses press X twice, then open the format page → UltraWide → 21:9 → Follow.
 
-**Going back:** choose the original file and click «Восстановить оригинал» (restore original), or use the XREAL update website.
+**Going back:** choose the original file and click «Restore original», or use the XREAL update website.
 
 > This is an experimental, unofficial mod, not affiliated with XREAL. You install it at your own risk. Not supported: HDR10 input, 21:9 at 120 Hz, 240 Hz.
 

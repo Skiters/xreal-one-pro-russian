@@ -6,7 +6,7 @@
 
 Un mod du firmware des lunettes XREAL. L’écran 21:9 peut suivre votre tête et le menu devient un menu Liquid Glass animé. Tout fonctionne dans les lunettes ; le Mac ne sert qu’à l’installation.
 
-**[Télécharger : XREAL Updater 1.0.1 avec le firmware pour tous les modèles (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.0.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+**[Télécharger : XREAL Updater 1.1 avec le firmware pour tous les modèles (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## Nouveautés
 
@@ -30,15 +30,17 @@ Prérequis : système **15.1.03.714_20261119**, Pilot 2.1 (d’origine ou Liquid
 
 ## Installation
 
-L’interface de l’installateur est en russe : les boutons sont indiqués tels qu’ils apparaissent.
+L’installateur suit la langue de votre Mac ; le menu globe en bas à gauche permet d’en changer.
+
+![XREAL Updater 1.1](../images/updater-fr.png)
 
 1. Ouvrez le DMG et branchez les lunettes avec un câble USB-C de données.
-2. Cliquez sur «Скачать оригинал XREAL OTA» (télécharger le firmware XREAL d’origine) et conservez ce fichier pour revenir en arrière.
-3. Cliquez sur «Выбрать файл…» (choisir un fichier) et prenez celui de votre modèle.
-4. Cliquez sur «Установить 0.9.9.9» (installer) et laissez le câble branché jusqu’à la fin de la vérification.
+2. Cliquez sur «Télécharger l’original XREAL» et conservez ce fichier pour revenir en arrière.
+3. Cliquez sur «Choisir un fichier…» et prenez celui de votre modèle.
+4. Cliquez sur «Installer 0.9.9.9» et laissez le câble branché jusqu’à la fin de la vérification.
 5. Dans les lunettes, appuyez deux fois sur X puis Format → Ultralarge → 21:9 → Follow.
 
-**Retour à l’origine :** choisissez le fichier d’origine et cliquez sur «Восстановить оригинал» (restaurer), ou utilisez le site de mise à jour XREAL.
+**Retour à l’origine :** choisissez le fichier d’origine et cliquez sur «Restaurer l’original», ou utilisez le site de mise à jour XREAL.
 
 > Mod expérimental et non officiel, sans lien avec XREAL. Installation à vos risques. Non pris en charge : entrée HDR10, 21:9 à 120 Hz, 240 Hz.
 
