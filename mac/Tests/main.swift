@@ -5,7 +5,7 @@ final class Fake: Bus {
     var pid = 0x436, sku = "X1112010", soc = "15.1.03.714_20261119", dsp = "15.A.01.103_20260710", pilot = "2.1.0.20261111160643"
     var serial: String?, unique: [UInt8] = Array("UNIT-0001".utf8), files = [String: [UInt8]](), generation = 1, connected = true
     var writes = 0, incoming = [UInt8](), finished = 0, comeBackAfter = 0, polls = 0
-    var breakRead = 0, corrupt: String?, swapAfterWrite = false, failChunk = -1, utf16 = false, secondPair = false
+    var breakRead = 0, corrupt: String?, swapAfterWrite = false, failChunk = -1, utf16 = false, secondPair = false, again = true, reads = 0
     func list() -> [Glasses] {
         if comeBackAfter > 0 { comeBackAfter -= 1; return [] }
         guard connected else { return [] }
@@ -45,6 +45,7 @@ final class FakeLink: Link {
         case 4627: precondition(p == [2]); return s(f.pilot)
         case 207:
             let path = String(decoding: p, as: UTF8.self)
+            if f.finished > 0 { f.reads += 1 }
             guard var d = f.files[path] else { return (1, []) }
             if path == f.corrupt { d[d.count/2] ^= 1 }
             out = zip(path.split(separator: "/").last.map(String.init)!, d); at = 0
@@ -66,7 +67,11 @@ final class FakeLink: Link {
         default: preconditionFailure("command \(c)")
         }
     }
-    override func close() { if f.restart { f.restart = false; f.generation += 1 } }
+    override func close() { 
+        if f.restart { f.restart = false; f.generation += 1 }
+        // Real glasses drop off USB once more shortly after coming back.
+        else if f.finished > 0 && f.again { f.again = false; f.generation += 1; f.comeBackAfter = 4 }
+    }
 }
 private var restarts = [ObjectIdentifier: Bool]()
 extension Fake {
@@ -165,6 +170,7 @@ for (model, from, to) in [("pro", nil, pro9), ("pro", pro8, pro9), ("pro", pro98
     let f = glasses(model, from), (r, e) = go(f, "update", to)
     let sent = f.incoming == [UInt8](try! Data(contentsOf: URL(fileURLWithPath: to)))
     expect(r != nil && sent && f.finished == 1 && holds(f, to), "\(model): \(from.map { ($0 as NSString).lastPathComponent } ?? "factory") -> \((to as NSString).lastPathComponent) \(e)")
+    expect(f.reads > 0 && f.reads <= 12, "  files read back after writing: \(f.reads)")
     let (v, e2) = go(f, "verify", to); expect(v != nil, "  verify after " + e2)
     let (i, e3) = go(f, "verify-installed"); expect(i?["ok"] as? Bool == true && i?["matched"] as? Int == 69, "  installed: \(i?["status"] ?? e3)")
 }
@@ -199,6 +205,8 @@ f.breakRead = 3; (r, e) = go(f, "verify", pro9); expect(r == nil && f.writes == 
 f = glasses("pro", pro9); f.corrupt = "/usrdata/pilot/bin/libnr_osd.so"
 (r, e) = go(f, "verify", pro9); expect(r == nil, "a changed file is found: " + e)
 (r, e) = go(f, "verify-installed"); expect(r?["ok"] as? Bool == false && r?["matched"] as? Int == 68, "and listed: \(r?["status"] ?? e)")
+f = glasses(); f.corrupt = "/usrdata/pilot/bin/libnr_osd.so"
+(r, e) = go(f, "update", pro9); expect(r == nil && f.finished == 1, "a damaged file of ours is found right after writing: " + e)
 f = glasses(); f.utf16 = true; (r, e) = go(f, "identity"); expect(r?["group"] as? String == "pro", "UTF-16 SKU")
 f = glasses("one"); f.serial = "S1"; (r, e) = go(f, "update", multi9); expect(r != nil, "One with a USB serial " + e)
 do { let u = Updater(f, emit: { _ in }); _ = u; let l = try f.open(f.list()[0], writing: false); _ = try l.query(.begin, []); expect(false, "read link writes") } catch { expect(true, "a read link refuses write commands") }

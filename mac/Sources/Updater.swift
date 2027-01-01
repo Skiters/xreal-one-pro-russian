@@ -121,18 +121,35 @@ final class Updater {
         }
     }
     /// Reading may be repeated on a fresh connection. Writing never is.
-    private func verifyPatiently(_ g: Glasses, _ p: Package) throws {
+    /// The glasses leave USB more than once after an update, each time with a new address.
+    private func verifyPatiently(_ g: Glasses, _ p: Package, _ files: [String: String], id: [UInt8]? = nil) throws {
+        var id = id
         for attempt in 1...3 {
             do {
-                return try with(g) { l in
+                return try with(attempt == 1 ? g : awaited(g)) { l in
+                    let seen = try deviceID(l)
+                    guard id == nil || id == seen else { throw Failure("После перезапуска обнаружены другие очки.") }
+                    id = seen
                     guard try accept(l, p.kind)["pilot"] == p.pilot else { throw Failure("На очках другая версия Pilot. Выберите соответствующую прошивку.") }
-                    try verify(l, p.files)
+                    try verify(l, files)
                 }
             } catch let e as LinkError {
                 if attempt == 3 { throw e }
-                say("USB-соединение прервалось. Повторная проверка файлов без записи…", 89); sleep(5)
+                say("Очки переподключаются. Проверка продолжится сама…", 89); sleep(3)
             }
         }
+    }
+    private func awaited(_ g: Glasses) throws -> Glasses {
+        for _ in 1..<20 { if let now = try? returned(g) { return now }; sleep(2) }
+        return try returned(g)
+    }
+    /// After writing, only what differs from the build that was there before, and our own files.
+    /// Everything else was the same before and after; the full check has its own button.
+    private func toCheck(_ p: Package, before: [String: String]?) -> [String: String] {
+        guard let before = before else { return p.files }
+        var ours = Set<String>()
+        if case .row(let row) = p.kind { ours = Set(row.changes.keys) }
+        return p.files.filter { $0.key == checksums || ours.contains($0.key) || before[$0.key] != $0.value }
     }
     private func verifyInstalled(_ g: Glasses) throws -> Object {
         try with(g) { l in
@@ -211,13 +228,16 @@ final class Updater {
     }
     func update(_ g: Glasses, _ p: Package) throws -> Object {
         guard p.installable else { throw Failure("Этот файл доступен только для сравнения. Запись не начата.") }
-        var before = [String: String](), token = [UInt8]()
+        var before = [String: String](), token = [UInt8](), old: [String: String]?
         try with(g, writing: true) { l in
             say("Проверка модели и версии очков…", 0)
             before = try accept(l, p.kind, returning: true)
             token = try deviceID(l)
             if let b = p.build { try checkABI(l, b) }
             if case .row(let row) = p.kind { try checkBase(l, row) }
+            if before["pilot"] == c.pilot, let list = try? l.file("/usrdata/" + checksums, limit: 128 << 10) {
+                old = c.installed(pilot: c.pilot, soc: c.soc, manifest: sha256(list))?.1
+            }
             say("Начинается запись. Не отключайте очки.", 1)
             try transmit(l, p.data)
         }
@@ -240,13 +260,14 @@ final class Updater {
                 sleep(2)
             }
         }
-        do { try verifyPatiently(after!, p) } catch {
+        let files = toCheck(p, before: old)
+        do { try verifyPatiently(after!, p, files, id: token) } catch {
             throw Failure("Очки приняли пакет, но проверка файлов не завершена. Переподключите очки и нажмите «Проверить без записи». Повторная прошивка пока не нужна. Причина: " + error.localizedDescription)
         }
         let done: String
         if case .stock = p.kind { done = "Оригинал XREAL восстановлен и проверен." } else { done = "Установлено: \(p.title). Файлы проверены." }
         say(done, 100)
-        return ["before": before, "verified_files": p.files.count, "status": done]
+        return ["before": before, "verified_files": files.count, "status": done]
     }
     private func compareResources(_ g: Glasses, _ p: Package) throws -> Object {
         try with(g) { l in
@@ -280,7 +301,7 @@ final class Updater {
             if update { result = try self.update(g, p) }
             else if case .resources = p.kind { result = try compareResources(g, p) }
             else {
-                try verifyPatiently(g, p)
+                try verifyPatiently(g, p, p.files)
                 result = ["status": "Готово. Все проверяемые файлы совпадают с прошивкой.", "firmware_writes": 0]
             }
             finish(nil)

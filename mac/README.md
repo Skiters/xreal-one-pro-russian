@@ -7,7 +7,7 @@
 Нужны macOS и Xcode или Command Line Tools.
 
 ```sh
-bash mac/build.sh 1.0
+bash mac/build.sh 1.0.1
 ```
 
 Результат: `mac/stage/XREAL Updater.app` для Apple Silicon и Intel, macOS 12 или новее. Подпись локальная, без нотарификации Apple. На Intel приложение не запускалось.
