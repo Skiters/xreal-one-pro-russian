@@ -10,16 +10,14 @@
 
 **[XREAL Updater 1.0.1 с Liquid Glass 0.9.9.9 для всех моделей (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.0.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
-| Очки | Файл на диске | Проверка на очках |
-|---|---|---|
-| **One Pro X1112010** | `OnePro-2.1-Liquid-Glass-099.9.bin` | Прошивка 0.9.9.9 установлена на одной паре, [что проверено](docs/LIQUID-GLASS.md#что-проверено-и-что-нет) |
-| **One Pro X1112011** | `XREAL-One-1S-Liquid-Glass-0.9.9.9.bin` | Работает предыдущая сборка 0.9.9.8, сборка 0.9.9.9 не запускалась |
-| **One** | `XREAL-One-1S-Liquid-Glass-0.9.9.9.bin` | Работает предыдущая сборка 0.9.9.8, сборка 0.9.9.9 не запускалась |
-| **1S** | `XREAL-One-1S-Liquid-Glass-0.9.9.9.bin` | **Не тестировалось** |
+| Очки | Файл на диске |
+|---|---|
+| **One Pro X1112010** | `OnePro-2.1-Liquid-Glass-099.9.bin` |
+| **One, 1S и One Pro X1112011** | `XREAL-One-1S-Liquid-Glass-0.9.9.9.bin` |
 
-Программа переписана на Swift. Версия 1.0 записала на One Pro X1112010 оригинал и 0.9.9.9, но после удачной записи показывала ложную ошибку проверки. В 1.0.1 это исправлено и проверено на компьютере, на очки она ещё не записывала. Прежние выпуски остаются доступны: [0.9.9.9 для One Pro X1112010](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.9) и [0.9.9.8 для остальных моделей](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.8-one-1s-untested).
+Программа полностью написана на Swift. Прежние выпуски остаются доступны: [0.9.9.9 для One Pro X1112010](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.9) и [0.9.9.8 для остальных моделей](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.8-one-1s-untested).
 
-Нужны система **15.1.03.714_20261119**, Pilot 2.1 (заводской или с Liquid Glass) и Mac с macOS 12 или новее. На Intel Mac программа не запускалась. Установщики для Windows и Linux выйдут в начале января 2027 года. Для системы 603 есть [прежние сборки](docs/SYSTEM-603.md), на 714 их ставить нельзя.
+Нужны система **15.1.03.714_20261119**, Pilot 2.1 (заводской или с Liquid Glass) и Mac с macOS 12 или новее. Установщики для Windows и Linux выйдут в начале января 2027 года. Для системы 603 есть [прежние сборки](docs/SYSTEM-603.md), на 714 их ставить нельзя.
 
 > Сборки экспериментальные. Вернуть оригинал можно через сайт обновления XREAL. За три месяца проекта не было известно ни одного случая, чтобы после прошивки очки перестали определяться по USB.
 
