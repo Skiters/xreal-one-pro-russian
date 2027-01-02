@@ -6,6 +6,8 @@
 
 Modyfikacja oprogramowania okularów XREAL. Ekran 21:9 może podążać za głową, a menu zastępuje animowane menu Liquid Glass. Wszystko działa w okularach; Mac jest potrzebny tylko do instalacji.
 
+![21:9: zakotwiczony lub podążający](../images/en/ultrawide.png)
+
 **[Pobierz: XREAL Updater 1.1 z oprogramowaniem dla wszystkich modeli (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## Nowości
@@ -18,6 +20,16 @@ Modyfikacja oprogramowania okularów XREAL. Ekran 21:9 może podążać za głow
 - **Test odświeżania**: ile klatek na sekundę odbierają okulary.
 
 Pozycje menu XREAL są wyświetlane w wybranym języku, a nowe napisy po angielsku. Język tajski nie jest dostępny w tym oprogramowaniu.
+
+| Menu główne | Szybki panel |
+|---|---|
+| ![Menu główne](../images/en/menu.png) | ![Szybki panel](../images/en/quick-panel.png) |
+| **Zakrzywienie ekranu** | **AI HDR** |
+| ![Zakrzywienie ekranu](../images/en/curve.png) | ![AI HDR](../images/en/ai-hdr.png) |
+| **Test odświeżania** | **21:9: zakotwiczony lub podążający** |
+| ![Test odświeżania](../images/en/refresh-test.png) | ![21:9: zakotwiczony lub podążający](../images/en/ultrawide.png) |
+
+*Obrazy wygenerowane na komputerze z kodu menu 0.9.9.8, w języku angielskim. Przez soczewki kolory i jasność wyglądają inaczej.*
 
 ## Który plik
 
@@ -32,7 +44,7 @@ Wymagania: system **15.1.03.714_20261119**, Pilot 2.1 (fabryczny lub Liquid Glas
 
 Instalator używa języka Twojego Maca; można go zmienić w menu z globusem w lewym dolnym rogu.
 
-![XREAL Updater 1.1](../images/updater-pl.png)
+<img src="../images/updater-pl.png" alt="XREAL Updater 1.1" width="480">
 
 1. Otwórz DMG i podłącz okulary kablem USB-C do przesyłu danych.
 2. Kliknij «Pobierz oryginał XREAL» i zachowaj plik na wypadek powrotu.

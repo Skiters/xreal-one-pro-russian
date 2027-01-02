@@ -6,6 +6,8 @@
 
 XREALグラス用のファームウェアMODです。21:9画面が頭の動きに追従し、メニューがアニメーション付きのLiquid Glassになります。すべてグラス上で動作し、Macはインストールにのみ使います。
 
+![21:9：固定または追従](../images/en/ultrawide.png)
+
 **[ダウンロード：XREAL Updater 1.1（全モデルのファームウェア入り、DMG）](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## 新機能
@@ -18,6 +20,16 @@ XREALグラス用のファームウェアMODです。21:9画面が頭の動き�
 - グラスが毎秒受け取るフレーム数を表示する**リフレッシュテスト**。
 
 **ご注意：** 新しいメニューとアニメーションはラテン文字の言語でのみ表示されます。中国語・日本語・韓国語を選んでいる場合は純正メニューになります。新メニューを使うにはグラスの言語を English にしてください。このファームウェアではタイ語は使えません。
+
+| メインメニュー | クイックパネル |
+|---|---|
+| ![メインメニュー](../images/en/menu.png) | ![クイックパネル](../images/en/quick-panel.png) |
+| **画面の湾曲** | **AI HDR** |
+| ![画面の湾曲](../images/en/curve.png) | ![AI HDR](../images/en/ai-hdr.png) |
+| **リフレッシュレートテスト** | **21:9：固定または追従** |
+| ![リフレッシュレートテスト](../images/en/refresh-test.png) | ![21:9：固定または追従](../images/en/ultrawide.png) |
+
+*0.9.9.8のメニューコードからPCで描画した画像です（英語表示）。レンズ越しでは色や明るさが異なります。*
 
 ## ファイルの選び方
 
@@ -32,7 +44,7 @@ XREALグラス用のファームウェアMODです。21:9画面が頭の動き�
 
 インストーラはMacの言語で表示されます。左下の地球アイコンのメニューで切り替えられます。
 
-![XREAL Updater 1.1](../images/updater-ja.png)
+<img src="../images/updater-ja.png" alt="XREAL Updater 1.1" width="480">
 
 1. DMGを開き、データ通信対応のUSB-Cケーブルでグラスを接続します。
 2. 「XREAL純正OTAを取得」を押し、復元用に保存します。

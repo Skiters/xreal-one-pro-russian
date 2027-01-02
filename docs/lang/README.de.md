@@ -6,6 +6,8 @@
 
 Eine Firmware-Mod für XREAL-Brillen. Der 21:9-Bildschirm kann deinem Kopf folgen, und das Menü wird durch ein animiertes Liquid-Glass-Menü ersetzt. Alles läuft auf der Brille; der Mac wird nur zur Installation gebraucht.
 
+![21:9: fixiert oder mitbewegt](../images/en/ultrawide.png)
+
 **[Download: XREAL Updater 1.1 mit Firmware für alle Modelle (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## Neu
@@ -18,6 +20,16 @@ Eine Firmware-Mod für XREAL-Brillen. Der 21:9-Bildschirm kann deinem Kopf folge
 - **Bildratentest**: zeigt, wie viele Bilder pro Sekunde die Brille empfängt.
 
 Die Menüeinträge von XREAL erscheinen in deiner Sprache, die neuen Beschriftungen auf Englisch. Thai ist in dieser Firmware nicht verfügbar.
+
+| Hauptmenü | Schnellmenü |
+|---|---|
+| ![Hauptmenü](../images/en/menu.png) | ![Schnellmenü](../images/en/quick-panel.png) |
+| **Bildschirmkrümmung** | **AI HDR** |
+| ![Bildschirmkrümmung](../images/en/curve.png) | ![AI HDR](../images/en/ai-hdr.png) |
+| **Bildratentest** | **21:9: fixiert oder mitbewegt** |
+| ![Bildratentest](../images/en/refresh-test.png) | ![21:9: fixiert oder mitbewegt](../images/en/ultrawide.png) |
+
+*Am Computer aus dem Menücode von 0.9.9.8 gerendert, Menüsprache Englisch. Durch die Linsen wirken Farben und Helligkeit anders.*
 
 ## Welche Datei
 
@@ -32,7 +44,7 @@ Voraussetzungen: System **15.1.03.714_20261119**, Pilot 2.1 (original oder Liqui
 
 Der Installer nutzt die Sprache deines Mac; unten links lässt sie sich über das Globus-Menü ändern.
 
-![XREAL Updater 1.1](../images/updater-de.png)
+<img src="../images/updater-de.png" alt="XREAL Updater 1.1" width="480">
 
 1. DMG öffnen und die Brille mit einem USB-C-Datenkabel verbinden.
 2. Auf «XREAL-Original laden» klicken (originale XREAL-Firmware laden) und die Datei für die Rückkehr aufbewahren.

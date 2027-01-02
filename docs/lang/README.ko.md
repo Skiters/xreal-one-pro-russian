@@ -6,6 +6,8 @@
 
 XREAL 안경용 펌웨어 모드입니다. 21:9 화면이 머리를 따라 움직이고, 메뉴가 애니메이션이 있는 Liquid Glass로 바뀝니다. 모든 기능은 안경에서 작동하며 Mac은 설치할 때만 필요합니다.
 
+![21:9: 고정 또는 따라가기](../images/en/ultrawide.png)
+
 **[다운로드: XREAL Updater 1.1 (모든 모델 펌웨어 포함, DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## 새로운 기능
@@ -18,6 +20,16 @@ XREAL 안경용 펌웨어 모드입니다. 21:9 화면이 머리를 따라 움�
 - 안경이 초당 받는 프레임 수를 보여주는 **주사율 테스트**.
 
 **참고:** 새 메뉴와 애니메이션은 라틴 문자 언어에서만 표시됩니다. 중국어, 일본어, 한국어를 선택하면 순정 메뉴가 나타납니다. 새 메뉴를 사용하려면 안경 언어를 English로 설정하세요. 이 펌웨어에서는 태국어를 사용할 수 없습니다.
+
+| 메인 메뉴 | 빠른 패널 |
+|---|---|
+| ![메인 메뉴](../images/en/menu.png) | ![빠른 패널](../images/en/quick-panel.png) |
+| **화면 곡률** | **AI HDR** |
+| ![화면 곡률](../images/en/curve.png) | ![AI HDR](../images/en/ai-hdr.png) |
+| **주사율 테스트** | **21:9: 고정 또는 따라가기** |
+| ![주사율 테스트](../images/en/refresh-test.png) | ![21:9: 고정 또는 따라가기](../images/en/ultrawide.png) |
+
+*0.9.9.8 메뉴 코드를 컴퓨터에서 렌더링한 이미지입니다(영어 메뉴). 렌즈로 보면 색과 밝기가 다릅니다.*
 
 ## 파일 선택
 
@@ -32,7 +44,7 @@ XREAL 안경용 펌웨어 모드입니다. 21:9 화면이 머리를 따라 움�
 
 설치 프로그램은 Mac의 언어를 따르며, 왼쪽 아래 지구본 메뉴에서 바꿀 수 있습니다.
 
-![XREAL Updater 1.1](../images/updater-ko.png)
+<img src="../images/updater-ko.png" alt="XREAL Updater 1.1" width="480">
 
 1. DMG를 열고 데이터 전송이 가능한 USB-C 케이블로 안경을 연결합니다.
 2. «XREAL 순정 OTA 다운로드»를 눌러 복원용으로 보관합니다.

@@ -6,6 +6,8 @@
 
 Un mod du firmware des lunettes XREAL. L’écran 21:9 peut suivre votre tête et le menu devient un menu Liquid Glass animé. Tout fonctionne dans les lunettes ; le Mac ne sert qu’à l’installation.
 
+![21:9 : fixe ou suivi](../images/en/ultrawide.png)
+
 **[Télécharger : XREAL Updater 1.1 avec le firmware pour tous les modèles (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## Nouveautés
@@ -18,6 +20,16 @@ Un mod du firmware des lunettes XREAL. L’écran 21:9 peut suivre votre tête e
 - **Test de fréquence** : nombre d’images par seconde reçues par les lunettes.
 
 Les éléments de menu XREAL s’affichent dans votre langue ; les nouveaux libellés sont en anglais. Le thaï n’est pas disponible dans ce firmware.
+
+| Menu principal | Panneau rapide |
+|---|---|
+| ![Menu principal](../images/en/menu.png) | ![Panneau rapide](../images/en/quick-panel.png) |
+| **Courbure de l’écran** | **AI HDR** |
+| ![Courbure de l’écran](../images/en/curve.png) | ![AI HDR](../images/en/ai-hdr.png) |
+| **Test de fréquence** | **21:9 : fixe ou suivi** |
+| ![Test de fréquence](../images/en/refresh-test.png) | ![21:9 : fixe ou suivi](../images/en/ultrawide.png) |
+
+*Rendu sur ordinateur à partir du code du menu 0.9.9.8, en anglais. Couleurs et luminosité diffèrent à travers les verres.*
 
 ## Quel fichier
 
@@ -32,7 +44,7 @@ Prérequis : système **15.1.03.714_20261119**, Pilot 2.1 (d’origine ou Liquid
 
 L’installateur suit la langue de votre Mac ; le menu globe en bas à gauche permet d’en changer.
 
-![XREAL Updater 1.1](../images/updater-fr.png)
+<img src="../images/updater-fr.png" alt="XREAL Updater 1.1" width="480">
 
 1. Ouvrez le DMG et branchez les lunettes avec un câble USB-C de données.
 2. Cliquez sur «Télécharger l’original XREAL» et conservez ce fichier pour revenir en arrière.

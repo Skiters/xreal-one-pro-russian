@@ -6,6 +6,8 @@
 
 XREAL 眼镜的固件模组。它让 21:9 屏幕跟随头部移动，并提供带动画的 Liquid Glass 菜单。所有功能都在眼镜上运行，Mac 只用于安装。
 
+![21:9：固定或跟随](../images/en/ultrawide.png)
+
 **[下载：XREAL Updater 1.1（含所有型号固件，DMG）](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## 新增内容
@@ -18,6 +20,16 @@ XREAL 眼镜的固件模组。它让 21:9 屏幕跟随头部移动，并提供�
 - **刷新率测试**，显示眼镜每秒接收的帧数。
 
 **请注意：** 新菜单及其动画仅在拉丁字母语言下显示。选择中文、日语或韩语时显示原厂菜单。要使用新菜单，请将眼镜语言设为 English。本固件不提供泰语。
+
+| 主菜单 | 快捷面板 |
+|---|---|
+| ![主菜单](../images/en/menu.png) | ![快捷面板](../images/en/quick-panel.png) |
+| **屏幕曲率** | **AI HDR** |
+| ![屏幕曲率](../images/en/curve.png) | ![AI HDR](../images/en/ai-hdr.png) |
+| **刷新率测试** | **21:9：固定或跟随** |
+| ![刷新率测试](../images/en/refresh-test.png) | ![21:9：固定或跟随](../images/en/ultrawide.png) |
+
+*图片由 0.9.9.8 菜单代码在电脑上渲染，菜单语言为英语。透过镜片观看时颜色和亮度会有所不同。*
 
 ## 选择文件
 
@@ -32,7 +44,7 @@ XREAL 眼镜的固件模组。它让 21:9 屏幕跟随头部移动，并提供�
 
 安装程序跟随 Mac 的系统语言，也可以用左下角的地球菜单切换。
 
-![XREAL Updater 1.1](../images/updater-zh.png)
+<img src="../images/updater-zh.png" alt="XREAL Updater 1.1" width="480">
 
 1. 打开 DMG，用支持数据传输的 USB-C 线连接眼镜。
 2. 点击「下载 XREAL 原厂固件」并保存该文件以便恢复。

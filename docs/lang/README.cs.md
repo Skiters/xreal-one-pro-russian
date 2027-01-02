@@ -6,6 +6,8 @@
 
 Úprava firmwaru brýlí XREAL. Obrazovka 21:9 může sledovat pohyb hlavy a menu nahrazuje animované menu Liquid Glass. Vše běží přímo v brýlích, Mac je potřeba jen k instalaci.
 
+![21:9: ukotvený nebo sledující](../images/en/ultrawide.png)
+
 **[Stáhnout: XREAL Updater 1.1 s firmwarem pro všechny modely (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## Co je nového
@@ -18,6 +20,16 @@
 - **Test obnovovací frekvence**: kolik snímků za sekundu brýle přijímají.
 
 Položky menu XREAL se zobrazují ve zvoleném jazyce, nové popisky anglicky. Thajština v tomto firmwaru není k dispozici.
+
+| Hlavní nabídka | Rychlý panel |
+|---|---|
+| ![Hlavní nabídka](../images/en/menu.png) | ![Rychlý panel](../images/en/quick-panel.png) |
+| **Zakřivení obrazovky** | **AI HDR** |
+| ![Zakřivení obrazovky](../images/en/curve.png) | ![AI HDR](../images/en/ai-hdr.png) |
+| **Test frekvence** | **21:9: ukotvený nebo sledující** |
+| ![Test frekvence](../images/en/refresh-test.png) | ![21:9: ukotvený nebo sledující](../images/en/ultrawide.png) |
+
+*Obrázky vykreslené na počítači z kódu nabídky 0.9.9.8, v angličtině. Přes čočky se barvy a jas liší.*
 
 ## Který soubor
 
@@ -32,7 +44,7 @@ Požadavky: systém **15.1.03.714_20261119**, Pilot 2.1 (původní nebo Liquid G
 
 Instalátor používá jazyk vašeho Macu; změnit ho lze v nabídce s glóbusem vlevo dole.
 
-![XREAL Updater 1.1](../images/updater-cs.png)
+<img src="../images/updater-cs.png" alt="XREAL Updater 1.1" width="480">
 
 1. Otevřete DMG a připojte brýle datovým kabelem USB-C.
 2. Klikněte na «Stáhnout originál XREAL» a soubor si uschovejte pro návrat.

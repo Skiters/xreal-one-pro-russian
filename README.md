@@ -6,6 +6,8 @@
 
 A firmware mod for XREAL glasses. It lets the 21:9 screen follow your head and replaces the menu with an animated Liquid Glass one. Everything runs on the glasses; a Mac is needed only to install it.
 
+![21:9: Anchor or Follow](docs/images/en/ultrawide.png)
+
 **[Download: XREAL Updater 1.1 with the firmware for all models (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## What's new
@@ -18,6 +20,16 @@ A firmware mod for XREAL glasses. It lets the 21:9 screen follow your head and r
 - **Refresh test** showing how many frames per second the glasses receive.
 
 XREAL's own menu items appear in your chosen language; the new labels are in English. The new menu and its animations are drawn for Latin-script languages. With Chinese, Japanese or Korean selected the original menu is shown. The Thai language is not available in this firmware.
+
+| Main menu | Quick panel |
+|---|---|
+| ![Main menu](docs/images/en/menu.png) | ![Quick panel](docs/images/en/quick-panel.png) |
+| **Screen curvature** | **AI HDR** |
+| ![Screen curvature](docs/images/en/curve.png) | ![AI HDR](docs/images/en/ai-hdr.png) |
+| **Refresh test** | **21:9: Anchor or Follow** |
+| ![Refresh test](docs/images/en/refresh-test.png) | ![21:9: Anchor or Follow](docs/images/en/ultrawide.png) |
+
+*Rendered on a computer from the 0.9.9.8 menu code. Colors and brightness differ through the lenses.*
 
 ## Which file
 
@@ -32,7 +44,7 @@ Requirements: system **15.1.03.714_20261119**, Pilot 2.1 (stock or Liquid Glass)
 
 The installer follows the language of your Mac; you can switch it with the globe menu at the bottom left.
 
-![XREAL Updater 1.1](docs/images/updater-en.png)
+<img src="docs/images/updater-en.png" alt="XREAL Updater 1.1" width="480">
 
 1. Open the DMG and connect the glasses with a USB-C data cable.
 2. Click «Download XREAL original OTA» and keep that file for going back.
