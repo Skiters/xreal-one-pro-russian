@@ -8,14 +8,14 @@
 
 | Платформа | Что скачать | Как открыть |
 |---|---|---|
-| Windows x64, новый интерфейс | [XREAL Updater Windows Preview (EXE)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/windows-preview-0.7.2/XREAL-Updater-Windows-Preview.exe) | Три раздела: «Прошивка», «Диагностика», «Дамп устройства». В компактном окне раздел выбирается сверху. |
-| Windows x64, стабильная версия | [XREAL Updater 0.7.2 (EXE)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/apps-0.7.2/XREAL-Russian-Updater-0.7.2.exe) | Запустите EXE. В главном окне доступны установка, проверка без записи, диагностика и «Собрать дамп устройства…». |
-| macOS 13 Ventura и новее · Intel и Apple Silicon | [XREAL Updater 0.7.1 Universal (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/macos-universal-0.7.1/XREAL-Updater-Universal-macOS13.dmg) | Откройте образ и перетащите XREAL Updater в «Программы». В приложении доступны прошивка, диагностика и сбор дампа. |
-| Windows x64, только сбор дампа | [XREAL Dump 0.1 (ZIP)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/apps-0.7.2/XREAL-Dump-0.1-Windows.zip) | Распакуйте ZIP и запустите отдельный EXE. |
+| Windows x64, новый интерфейс | [XREAL Updater Windows Preview (EXE)](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/windows-preview-0.7.2/XREAL-Updater-Windows-Preview.exe) | Три раздела: «Прошивка», «Диагностика», «Дамп устройства». В компактном окне раздел выбирается сверху. |
+| Windows x64, стабильная версия | [XREAL Updater 0.7.2 (EXE)](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/apps-0.7.2/XREAL-Russian-Updater-0.7.2.exe) | Запустите EXE. В главном окне доступны установка, проверка без записи, диагностика и «Собрать дамп устройства…». |
+| macOS 13 Ventura и новее · Intel и Apple Silicon | [XREAL Updater 0.7.1 Universal (DMG)](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/macos-universal-0.7.1/XREAL-Updater-Universal-macOS13.dmg) | Откройте образ и перетащите XREAL Updater в «Программы». В приложении доступны прошивка, диагностика и сбор дампа. |
+| Windows x64, только сбор дампа | [XREAL Dump 0.1 (ZIP)](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/apps-0.7.2/XREAL-Dump-0.1-Windows.zip) | Распакуйте ZIP и запустите отдельный EXE. |
 
-Универсальный DMG подписан локально (ad hoc), без нотарификации Apple. Проверены обе архитектуры приложения и встроенных библиотек. Самотест выполнен на Apple Silicon. Запуск на физическом Intel Mac и прошивка очков этой сборкой ещё не проверены. [Контрольная сумма DMG (SHA-256)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/macos-universal-0.7.1/XREAL-Updater-Universal-macOS13.dmg.sha256).
+Универсальный DMG подписан локально (ad hoc), без нотарификации Apple. Проверены обе архитектуры приложения и встроенных библиотек. Самотест выполнен на Apple Silicon. Запуск на физическом Intel Mac и прошивка очков этой сборкой ещё не проверены. [Контрольная сумма DMG (SHA-256)](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/macos-universal-0.7.1/XREAL-Updater-Universal-macOS13.dmg.sha256).
 
-Для **macOS 12 Monterey на Apple Silicon** доступна [предыдущая сборка arm64](https://github.com/Skiters/xreal-one-pro-russian/releases/download/apps-0.7.2/XREAL-Updater-Native-arm64.dmg).
+Для **macOS 12 Monterey на Apple Silicon** доступна [предыдущая сборка arm64](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/apps-0.7.2/XREAL-Updater-Native-arm64.dmg).
 
 Для прошивки скачайте **один BIN для своей модели** из таблицы ниже. Для диагностики и сбора дампа достаточно приложения и USB-кабеля с передачей данных.
 
@@ -37,11 +37,11 @@ Preview проверен на Windows без записи: самотест с �
 
 | Очки и задача | Прошивка | Что проверено |
 |---|---|---|
-| **One Pro X1112010**, попробовать последние изменения HDR и Real3D | [Pilot 2.0, экспериментальная 0.7.1](https://github.com/Skiters/xreal-one-pro-russian/releases/download/one-pro-hdr-0.7.1/XREAL-One-Pro-Pilot2-RU-HDR-0.7.1.bin) | Установлена на X1112010. После перезапуска совпали все 54 файла. Плавность этой сборки на видеосигнале ещё предстоит измерить. |
-| **One Pro**, использовать ранее проверенные режимы | [Pilot 2.0, выпуск 0.7.0](https://github.com/Skiters/xreal-one-pro-russian/releases/download/v0.7.0/XREAL-one-pro-Pilot2-RU-0.7.0.bin) | На X1112010 пользователь проверял работу режимов. Для X1112011 установщик проверяет совместимость, аппаратное подтверждение ожидается. |
-| **One**, попробовать дополнительные режимы | [Pilot 2.0, экспериментальная 0.7.0](https://github.com/Skiters/xreal-one-pro-russian/releases/download/v0.7.0/XREAL-one-Pilot2-RU-0.7.0.bin) | Профиль панели One, AI HDR и вариант Real3D Pro+. На физических One результат не подтверждён. |
-| **One или One Pro**, нужен только перевод | [Русский Pilot 1.9.1](https://github.com/Skiters/xreal-one-pro-russian/releases/download/v0.7.0/XREAL-One-OnePro-RU-Pilot1.9.1.bin) | Штатное меню с переведёнными строками и кириллицей. |
-| **1S**, нужен русский язык | [Русский Pilot 1.9.1 для 1S](https://github.com/Skiters/xreal-one-pro-russian/releases/download/v0.7.0/XREAL-1S-RU-Pilot1.9.1.bin) | Проверен состав пакета. Изменены перевод и шрифты. Проверка на физических 1S ожидается. |
+| **One Pro X1112010**, попробовать последние изменения HDR и Real3D | [Pilot 2.0, экспериментальная 0.7.1](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/one-pro-hdr-0.7.1/XREAL-One-Pro-Pilot2-RU-HDR-0.7.1.bin) | Установлена на X1112010. После перезапуска совпали все 54 файла. Плавность этой сборки на видеосигнале ещё предстоит измерить. |
+| **One Pro**, использовать ранее проверенные режимы | [Pilot 2.0, выпуск 0.7.0](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/v0.7.0/XREAL-one-pro-Pilot2-RU-0.7.0.bin) | На X1112010 пользователь проверял работу режимов. Для X1112011 установщик проверяет совместимость, аппаратное подтверждение ожидается. |
+| **One**, попробовать дополнительные режимы | [Pilot 2.0, экспериментальная 0.7.0](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/v0.7.0/XREAL-one-Pilot2-RU-0.7.0.bin) | Профиль панели One, AI HDR и вариант Real3D Pro+. На физических One результат не подтверждён. |
+| **One или One Pro**, нужен только перевод | [Русский Pilot 1.9.1](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/v0.7.0/XREAL-One-OnePro-RU-Pilot1.9.1.bin) | Штатное меню с переведёнными строками и кириллицей. |
+| **1S**, нужен русский язык | [Русский Pilot 1.9.1 для 1S](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/v0.7.0/XREAL-1S-RU-Pilot1.9.1.bin) | Проверен состав пакета. Изменены перевод и шрифты. Проверка на физических 1S ожидается. |
 
 ## Что изменилось в экспериментальной One Pro 0.7.1
 
@@ -60,4 +60,4 @@ Preview проверен на Windows без записи: самотест с �
 3. Нажмите кнопку установки и оставьте кабель подключённым до окончания проверки. После передачи и перезапуска программа считывает файлы с устройства и сравнивает контрольные суммы.
 4. Подключите очки к источнику видео. Выберите русский в меню языков. При проверке AI HDR сравните одну движущуюся сцену с SDR. Для Real3D проверьте глубину на ближних и дальних предметах и возврат в обычный режим.
 
-Для сборок из таблицы выше нужна системная версия **15.1.03.603_20260914**. Для One и One Pro установщик распознаёт Pilot **1.9.1.20260914175625** и **2.0.0.20260920102250**, для 1S — первую из них. Windows EXE распространяется без цифровой подписи. Хеш последнего экспериментального BIN доступен на [странице экспериментального выпуска](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/one-pro-hdr-0.7.1). Для файлов прошивок 0.7.0 используйте [контрольные суммы базового выпуска](https://github.com/Skiters/xreal-one-pro-russian/releases/download/v0.7.0/SHA256SUMS.txt).
+Для сборок из таблицы выше нужна системная версия **15.1.03.603_20260914**. Для One и One Pro установщик распознаёт Pilot **1.9.1.20260914175625** и **2.0.0.20260920102250**, для 1S — первую из них. Windows EXE распространяется без цифровой подписи. Хеш последнего экспериментального BIN доступен на [странице экспериментального выпуска](https://github.com/Skiters/xreal-one-firmware-mod/releases/tag/one-pro-hdr-0.7.1). Для файлов прошивок 0.7.0 используйте [контрольные суммы базового выпуска](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/v0.7.0/SHA256SUMS.txt).

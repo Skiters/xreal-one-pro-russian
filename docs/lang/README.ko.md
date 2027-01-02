@@ -8,7 +8,7 @@ XREAL 안경용 펌웨어 모드입니다. 21:9 화면이 머리를 따라 움�
 
 ![21:9: 고정 또는 따라가기](../images/en/ultrawide.png)
 
-**[다운로드: XREAL Updater 1.1 (모든 모델 펌웨어 포함, DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+**[다운로드: XREAL Updater 1.1 (모든 모델 펌웨어 포함, DMG)](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## 새로운 기능
 
@@ -58,6 +58,6 @@ XREAL 안경용 펌웨어 모드입니다. 21:9 화면이 머리를 따라 움�
 
 ## 더 보기
 
-[자세한 설명(러시아어)](../LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.9-all) · [설치 프로그램 소스 코드](../../mac/README.md) · [문제 신고](https://github.com/Skiters/xreal-one-pro-russian/issues/new)
+[자세한 설명(러시아어)](../LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-firmware-mod/releases/tag/liquid-glass-0.9.9.9-all) · [설치 프로그램 소스 코드](../../mac/README.md) · [문제 신고](https://github.com/Skiters/xreal-one-firmware-mod/issues/new)
 
 [포크](https://github.com/davnozdu/xreal-one-pro-russian)에서 메뉴 그리기 구간 사이의 지연을 찾아낸 [@davnozdu](https://github.com/davnozdu) 님께 감사드립니다. 이 모드는 그 수정을 사용합니다.

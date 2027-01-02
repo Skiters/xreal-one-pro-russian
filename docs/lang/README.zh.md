@@ -8,7 +8,7 @@ XREAL 眼镜的固件模组。它让 21:9 屏幕跟随头部移动，并提供�
 
 ![21:9：固定或跟随](../images/en/ultrawide.png)
 
-**[下载：XREAL Updater 1.1（含所有型号固件，DMG）](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+**[下载：XREAL Updater 1.1（含所有型号固件，DMG）](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## 新增内容
 
@@ -58,6 +58,6 @@ XREAL 眼镜的固件模组。它让 21:9 屏幕跟随头部移动，并提供�
 
 ## 更多
 
-[详细说明（俄语）](../LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.9-all) · [安装程序源代码](../../mac/README.md) · [反馈问题](https://github.com/Skiters/xreal-one-pro-russian/issues/new)
+[详细说明（俄语）](../LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-firmware-mod/releases/tag/liquid-glass-0.9.9.9-all) · [安装程序源代码](../../mac/README.md) · [反馈问题](https://github.com/Skiters/xreal-one-firmware-mod/issues/new)
 
 感谢 [@davnozdu](https://github.com/davnozdu) 在其[分支](https://github.com/davnozdu/xreal-one-pro-russian)中发现菜单分带绘制之间的停顿，本项目采用了该修复。

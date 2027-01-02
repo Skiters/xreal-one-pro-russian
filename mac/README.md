@@ -1,6 +1,6 @@
 # XREAL Updater для Mac
 
-Установщик прошивок для XREAL One, One Pro и 1S. Написан на Swift, сторонних библиотек нет. Интерфейс на 11 языках, язык выбирается в окне. Готовое приложение: [выпуск 0.9.9.9 для всех моделей](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.9-all).
+Установщик прошивок для XREAL One, One Pro и 1S. Написан на Swift, сторонних библиотек нет. Интерфейс на 11 языках, язык выбирается в окне. Готовое приложение: [выпуск 0.9.9.9 для всех моделей](https://github.com/Skiters/xreal-one-firmware-mod/releases/tag/liquid-glass-0.9.9.9-all).
 
 ## Сборка
 

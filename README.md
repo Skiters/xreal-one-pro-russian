@@ -8,7 +8,7 @@ A firmware mod for XREAL glasses. It lets the 21:9 screen follow your head and r
 
 ![21:9: Anchor or Follow](docs/images/en/ultrawide.png)
 
-**[Download: XREAL Updater 1.1 with the firmware for all models (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+**[Download: XREAL Updater 1.1 with the firmware for all models (DMG)](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## What's new
 
@@ -58,6 +58,6 @@ The installer follows the language of your Mac; you can switch it with the globe
 
 ## More
 
-[Detailed notes (in Russian)](docs/LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.9-all) · [Installer source code](mac/README.md) · [Report a problem](https://github.com/Skiters/xreal-one-pro-russian/issues/new)
+[Detailed notes (in Russian)](docs/LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-firmware-mod/releases/tag/liquid-glass-0.9.9.9-all) · [Installer source code](mac/README.md) · [Report a problem](https://github.com/Skiters/xreal-one-firmware-mod/issues/new)
 
 Thanks to [@davnozdu](https://github.com/davnozdu) for finding the pause between menu drawing bands in their [fork](https://github.com/davnozdu/xreal-one-pro-russian); we use that fix.

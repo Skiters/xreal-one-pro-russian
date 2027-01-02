@@ -8,7 +8,7 @@ Modyfikacja oprogramowania okularów XREAL. Ekran 21:9 może podążać za głow
 
 ![21:9: zakotwiczony lub podążający](../images/en/ultrawide.png)
 
-**[Pobierz: XREAL Updater 1.1 z oprogramowaniem dla wszystkich modeli (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+**[Pobierz: XREAL Updater 1.1 z oprogramowaniem dla wszystkich modeli (DMG)](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## Nowości
 
@@ -58,6 +58,6 @@ Instalator używa języka Twojego Maca; można go zmienić w menu z globusem w l
 
 ## Więcej
 
-[Szczegółowy opis (po rosyjsku)](../LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.9-all) · [Kod źródłowy instalatora](../../mac/README.md) · [Zgłoś problem](https://github.com/Skiters/xreal-one-pro-russian/issues/new)
+[Szczegółowy opis (po rosyjsku)](../LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-firmware-mod/releases/tag/liquid-glass-0.9.9.9-all) · [Kod źródłowy instalatora](../../mac/README.md) · [Zgłoś problem](https://github.com/Skiters/xreal-one-firmware-mod/issues/new)
 
 Dziękujemy [@davnozdu](https://github.com/davnozdu) za znalezienie w swoim [forku](https://github.com/davnozdu/xreal-one-pro-russian) przerwy między pasmami rysowania menu; korzystamy z tej poprawki.

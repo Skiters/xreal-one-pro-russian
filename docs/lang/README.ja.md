@@ -8,7 +8,7 @@ XREALグラス用のファームウェアMODです。21:9画面が頭の動き�
 
 ![21:9：固定または追従](../images/en/ultrawide.png)
 
-**[ダウンロード：XREAL Updater 1.1（全モデルのファームウェア入り、DMG）](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+**[ダウンロード：XREAL Updater 1.1（全モデルのファームウェア入り、DMG）](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## 新機能
 
@@ -58,6 +58,6 @@ XREALグラス用のファームウェアMODです。21:9画面が頭の動き�
 
 ## 詳細
 
-[詳しい説明（ロシア語）](../LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.9-all) · [インストーラのソースコード](../../mac/README.md) · [不具合を報告](https://github.com/Skiters/xreal-one-pro-russian/issues/new)
+[詳しい説明（ロシア語）](../LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-firmware-mod/releases/tag/liquid-glass-0.9.9.9-all) · [インストーラのソースコード](../../mac/README.md) · [不具合を報告](https://github.com/Skiters/xreal-one-firmware-mod/issues/new)
 
 [フォーク](https://github.com/davnozdu/xreal-one-pro-russian)でメニュー描画の帯の間の待ち時間を見つけた [@davnozdu](https://github.com/davnozdu) さんに感謝します。本MODはその修正を利用しています。

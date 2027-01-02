@@ -8,7 +8,7 @@
 
 ![21:9: ukotvený nebo sledující](../images/en/ultrawide.png)
 
-**[Stáhnout: XREAL Updater 1.1 s firmwarem pro všechny modely (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+**[Stáhnout: XREAL Updater 1.1 s firmwarem pro všechny modely (DMG)](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## Co je nového
 
@@ -58,6 +58,6 @@ Instalátor používá jazyk vašeho Macu; změnit ho lze v nabídce s glóbusem
 
 ## Více
 
-[Podrobný popis (rusky)](../LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.9-all) · [Zdrojový kód instalátoru](../../mac/README.md) · [Nahlásit problém](https://github.com/Skiters/xreal-one-pro-russian/issues/new)
+[Podrobný popis (rusky)](../LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-firmware-mod/releases/tag/liquid-glass-0.9.9.9-all) · [Zdrojový kód instalátoru](../../mac/README.md) · [Nahlásit problém](https://github.com/Skiters/xreal-one-firmware-mod/issues/new)
 
 Děkujeme [@davnozdu](https://github.com/davnozdu) za nalezení prodlevy mezi pásy vykreslování menu v jeho [forku](https://github.com/davnozdu/xreal-one-pro-russian); tuto opravu používáme.

@@ -8,7 +8,7 @@ Una mod del firmware degli occhiali XREAL. Lo schermo 21:9 può seguire la testa
 
 ![21:9: fisso o al seguito](../images/en/ultrawide.png)
 
-**[Scarica: XREAL Updater 1.1 con il firmware per tutti i modelli (DMG)](https://github.com/Skiters/xreal-one-pro-russian/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
+**[Scarica: XREAL Updater 1.1 con il firmware per tutti i modelli (DMG)](https://github.com/Skiters/xreal-one-firmware-mod/releases/download/liquid-glass-0.9.9.9-all/XREAL-Updater-1.1-Liquid-Glass-0.9.9.9-macOS.dmg)**
 
 ## Novità
 
@@ -58,6 +58,6 @@ L’installer usa la lingua del tuo Mac; puoi cambiarla dal menu con il globo in
 
 ## Altro
 
-[Descrizione dettagliata (in russo)](../LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-pro-russian/releases/tag/liquid-glass-0.9.9.9-all) · [Codice sorgente dell’installer](../../mac/README.md) · [Segnala un problema](https://github.com/Skiters/xreal-one-pro-russian/issues/new)
+[Descrizione dettagliata (in russo)](../LIQUID-GLASS.md) · [Release](https://github.com/Skiters/xreal-one-firmware-mod/releases/tag/liquid-glass-0.9.9.9-all) · [Codice sorgente dell’installer](../../mac/README.md) · [Segnala un problema](https://github.com/Skiters/xreal-one-firmware-mod/issues/new)
 
 Grazie a [@davnozdu](https://github.com/davnozdu) per aver trovato nel suo [fork](https://github.com/davnozdu/xreal-one-pro-russian) la pausa tra le fasce di disegno del menu; usiamo quella correzione.
